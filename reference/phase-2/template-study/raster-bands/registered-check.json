@@ -1,0 +1,55 @@
+{
+  "frame": "164 by 230 local strip image, amber centers at columns 81 and 82. Rows express the calibrated along-edge parameter. These are not native screen pixels.",
+  "new_guide_seed": {
+    "body-side": {
+      "center_rows": [
+        125.5,
+        125.0
+      ],
+      "amber_width_rows": [
+        42,
+        43
+      ],
+      "center_gap_rows": 0.5,
+      "gap_fraction_of_narrower_stroke": 0.012
+    },
+    "left-armhole": {
+      "center_rows": [
+        109.5,
+        99.0
+      ],
+      "amber_width_rows": [
+        48,
+        41
+      ],
+      "center_gap_rows": 10.5,
+      "gap_fraction_of_narrower_stroke": 0.256
+    }
+  },
+  "previous_calibrated_control": {
+    "body-side": {
+      "center_rows": [
+        126.0,
+        126.5
+      ],
+      "amber_width_rows": [
+        41,
+        42
+      ],
+      "center_gap_rows": 0.5,
+      "gap_fraction_of_narrower_stroke": 0.012
+    },
+    "left-armhole": {
+      "center_rows": [
+        109.5,
+        110.5
+      ],
+      "amber_width_rows": [
+        62,
+        62
+      ],
+      "center_gap_rows": 1.0,
+      "gap_fraction_of_narrower_stroke": 0.016
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "checked": "2026-12-02T07:45:54.275550+00:00",
+  "products": 591,
+  "details": 5,
+  "categories": 109,
+  "guideline_products": 361,
+  "unique_assets": 343,
+  "original_bytes": 1773348271,
+  "fourthwall_catalog": 645,
+  "fourthwall_complete": true,
+  "matches": {
+    "unmatched": 447,
+    "probable": 142,
+    "verified": 2
+  },
+  "authenticated": true,
+  "errors": 0,
+  "v2_metadata_products": 5,
+  "export_unique_variants": 13040,
+  "export_regional_rows": 23150,
+  "export_associations": {
+    "title_candidate": 12820,
+    "api_verified": 47,
+    "unmatched": 173
+  },
+  "products_with_export_variants": 558,
+  "category_names": 591,
+  "missing_guideline_products": 230
+}

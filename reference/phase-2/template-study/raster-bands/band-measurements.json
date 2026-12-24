@@ -1,0 +1,165 @@
+{
+  "catalog_product_id": 320,
+  "units": "source PNG pixel centers, upper-left origin",
+  "source_archive_sha256": "7839be537ff5d7f5e8894bf90beb9fdc37b9832e99621fcec40f212bda2bc71b",
+  "native_profile_sha256": "99eaec140d687d174f4714c0196c5d8df51d8d20b9f1461808026c4044f28ee9",
+  "pdf_vectors_used_only_for_crosscheck": "../pdf-paths/findings.json",
+  "fit_window_each_side_source_px": 75,
+  "design": "Native profile supplies only the along-edge coordinate for the seed. Guide midpoint and tangent set the crossing. The accepted normal coordinate is held for comparison.",
+  "rows": [
+    {
+      "join": "body-side",
+      "panel": "front",
+      "edge": "right",
+      "png_member": "allover_print_unisex_sweatshirt_front_template.png",
+      "png_sha256": "dbfe12b3d15187e1d882ad3855fd67a816737884eb6b172151510660bdad969f",
+      "along_axis": "y",
+      "along_px": 4668.793,
+      "outer": {
+        "at_target_px": 4985.919,
+        "slope": -0.009662,
+        "scanlines": 151,
+        "fit_rms_px": 0.256
+      },
+      "safe": {
+        "at_target_px": 4243.346,
+        "slope": -0.015487,
+        "scanlines": 66,
+        "fit_rms_px": 0.146
+      },
+      "band_width_along_ray_px": 742.57,
+      "guide_seed_xy_px": [
+        4614.632,
+        4668.793
+      ],
+      "guide_unit_tangent": [
+        -0.012573505990165186,
+        0.999920950349134
+      ],
+      "native_calibrated_construction_xy_px": [
+        4456.86,
+        4668.793
+      ],
+      "prior_between_boundaries": true,
+      "prior_fraction_from_safe_toward_outer": 0.2875,
+      "midpoint_distance_to_prior_px": 157.77,
+      "pdf_safe_crossing_px": 4244.321,
+      "pdf_minus_png_safe_px": 0.975
+    },
+    {
+      "join": "body-side",
+      "panel": "back",
+      "edge": "left",
+      "png_member": "allover_print_unisex_sweatshirt_back_template.png",
+      "png_sha256": "a7bc8849d1dac15537670d34a7995197b4970711fbdaa7eb3d35cd867852f808",
+      "along_axis": "y",
+      "along_px": 4668.793,
+      "outer": {
+        "at_target_px": 47.332,
+        "slope": 0.011624,
+        "scanlines": 151,
+        "fit_rms_px": 0.306
+      },
+      "safe": {
+        "at_target_px": 790.793,
+        "slope": 0.017384,
+        "scanlines": 77,
+        "fit_rms_px": 0.139
+      },
+      "band_width_along_ray_px": 743.46,
+      "guide_seed_xy_px": [
+        419.062,
+        4668.793
+      ],
+      "guide_unit_tangent": [
+        0.014502474666306527,
+        0.999894833584289
+      ],
+      "native_calibrated_construction_xy_px": [
+        730.22,
+        4668.793
+      ],
+      "prior_between_boundaries": true,
+      "prior_fraction_from_safe_toward_outer": 0.0815,
+      "midpoint_distance_to_prior_px": 311.16
+    },
+    {
+      "join": "left-armhole",
+      "panel": "front",
+      "edge": "right",
+      "png_member": "allover_print_unisex_sweatshirt_front_template.png",
+      "png_sha256": "dbfe12b3d15187e1d882ad3855fd67a816737884eb6b172151510660bdad969f",
+      "along_axis": "y",
+      "along_px": 1870.421,
+      "outer": {
+        "at_target_px": 4719.218,
+        "slope": 0.117574,
+        "scanlines": 151,
+        "fit_rms_px": 0.511
+      },
+      "safe": {
+        "at_target_px": 4182.327,
+        "slope": -0.088838,
+        "scanlines": 79,
+        "fit_rms_px": 0.262
+      },
+      "band_width_along_ray_px": 536.89,
+      "guide_seed_xy_px": [
+        4450.773,
+        1870.421
+      ],
+      "guide_unit_tangent": [
+        0.014366517168760152,
+        0.9998967962667145
+      ],
+      "native_calibrated_construction_xy_px": [
+        4431.68,
+        1870.421
+      ],
+      "prior_between_boundaries": true,
+      "prior_fraction_from_safe_toward_outer": 0.4644,
+      "midpoint_distance_to_prior_px": 19.09,
+      "pdf_safe_crossing_px": 4183.31,
+      "pdf_minus_png_safe_px": 0.983
+    },
+    {
+      "join": "left-armhole",
+      "panel": "left_sleeve",
+      "edge": "top",
+      "png_member": "allover_print_unisex_sweatshirt_left_sleeve_template.png",
+      "png_sha256": "a281a318831914347e08e9089c765270002291434d769b4abe310d9b78b689ab",
+      "along_axis": "x",
+      "along_px": 1599.131,
+      "outer": {
+        "at_target_px": 902.836,
+        "slope": -0.419927,
+        "scanlines": 151,
+        "fit_rms_px": 0.491
+      },
+      "safe": {
+        "at_target_px": 1197.466,
+        "slope": -0.514289,
+        "scanlines": 84,
+        "fit_rms_px": 0.907
+      },
+      "band_width_along_ray_px": 294.63,
+      "guide_seed_xy_px": [
+        1599.131,
+        1050.151
+      ],
+      "guide_unit_tangent": [
+        -0.9060298490347506,
+        0.42321379072292425
+      ],
+      "native_calibrated_construction_xy_px": [
+        1599.131,
+        1170.465
+      ],
+      "prior_between_boundaries": true,
+      "prior_fraction_from_safe_toward_outer": 0.0916,
+      "midpoint_distance_to_prior_px": 120.31,
+      "pdf_safe_crossing_px": 1195.897,
+      "pdf_minus_png_safe_px": -1.569
+    }
+  ]
+}

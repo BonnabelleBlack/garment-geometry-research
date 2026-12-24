@@ -1,0 +1,54 @@
+{
+  "schema": "soundings-aop-profile-v1",
+  "design": "Soundings — Night Sea / 01",
+  "product": "Fourthwall all-over-print sweatshirt, native M editor proof",
+  "canvas": {
+    "width_px": 5037,
+    "height_px": 6600,
+    "dpi": 150,
+    "nominal_inches": [33.58, 44.0],
+    "basis": "Supplier guide PNG pixel frame; confirm final upload target in the native designer"
+  },
+  "palette": {
+    "ground": "#102D34",
+    "ink": "#10262C",
+    "sea": "#17434A",
+    "shelf": "#17434A",
+    "basin": "#20535A",
+    "aqua": "#A7D5C4",
+    "olive": "#85916F",
+    "parchment": "#E8D9B6",
+    "amber": "#F4A261",
+    "rust": "#D98262"
+  },
+  "courses": [
+    {
+      "id": "lower-body-side-course",
+      "purpose": "High-contrast body side alignment diagnostic near lower torso edge",
+      "status": "Digitally sampled Fourthwall native M preview; not a stitch-line or manufacturing guarantee",
+      "color": "#F4A261",
+      "width_px": 150,
+      "panels": {
+        "front": [[0.781,0.7075],[0.825,0.7075],[0.885,0.7075],[0.935,0.7075],[0.979,0.7075]],
+        "back": [[0.055,0.7075],[0.10,0.7075],[0.145,0.7075],[0.19,0.7075],[0.235,0.7075]]
+      }
+    },
+    {
+      "id": "wearer-left-armhole-course",
+      "purpose": "Broad wearer-left armhole/sleeve-cap crossing diagnostic course",
+      "status": "Front and sleeve digitally sampled in Fourthwall native M preview; 150 px course remains editable",
+      "color": "#F4A261",
+      "width_px": 150,
+      "panels": {
+        "front": [[0.781,0.2796],[0.830,0.2815],[0.880,0.28344],[0.930,0.2854],[0.979,0.2873]],
+        "left_sleeve": [[0.27563,0.10733],[0.29563,0.14233],[0.31754,0.17737],[0.33763,0.21233],[0.35943,0.24733]]
+      }
+    }
+  ],
+  "notes": [
+    "Course coordinates are normalized to each full artboard: [0,0] is top-left and [1,1] bottom-right.",
+    "Courses are broad preview fiducials, not inferred stitch or manufacturing paths. Body side anchors sampled at front [u=.885,v=.7075] and back [u=.145,v=.7075].",
+    "Wearer-left arm course passes front [u=.880,v=.28344] and sleeve [u=.31754,v=.17737], with measured tangent-direction extension points editable above.",
+    "Supplier guide PNGs measure 5037x6600; Fourthwall reports 33.58x44.00 native M canvas. Preview alignment does not verify cut, sew, or print registration."
+  ]
+}

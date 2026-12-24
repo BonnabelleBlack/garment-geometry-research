@@ -1,0 +1,22 @@
+# Never commit credentials or acquired vendor archives
+.env
+.env.*
+*.token
+*credentials*
+*secret*
+*.zip
+*.psd
+*.ai
+*.dxf
+*.glb
+*.fbx
+*.obj
+*.png
+*.jpg
+*.jpeg
+*.pdf
+*.svg
+__pycache__/
+.venv/
+vendor-originals/
+downloads/

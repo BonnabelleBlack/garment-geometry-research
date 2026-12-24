@@ -1,0 +1,25 @@
+{
+  "fourthwall_template_id": "pro_320",
+  "printful_product_id": 320,
+  "manufacturer_code": 141,
+  "identity_status": "verified",
+  "geometry_level": "preview_calibrated",
+  "scope": {
+    "size": "M selected",
+    "physical_validation": false
+  },
+  "source": "reference/phase-2/calibration.json",
+  "artwork_canvas": {
+    "width_px": 5037,
+    "height_px": 6600,
+    "dpi": 150
+  },
+  "panels": null,
+  "stitch_paths": null,
+  "cut_paths": null,
+  "seam_pairs": "Two local preview-derived crossings only; see calibration.json",
+  "grading": null,
+  "uv_mesh": null,
+  "production_tolerances": null,
+  "notes": "Example status record; actual existing calibration data is copied, not replaced."
+}

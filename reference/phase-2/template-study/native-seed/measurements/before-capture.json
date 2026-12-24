@@ -1,0 +1,234 @@
+{
+  "scope": "fixed-pose 1440x900 native screenshot color-center estimates; not physical seam measurements",
+  "boundary_reference_image": "evidence/coded-front-full.jpg",
+  "boundary_reference_sha256": "a5ad8275386edc218fc19f6a340b198d99602abe2b6e8346fcd7be2e91a0f573",
+  "body_roi": {
+    "front_x": "1174..1183",
+    "back_x": "1193..1202",
+    "y": "510..580",
+    "boundary_x": 1188
+  },
+  "arm_roi": {
+    "boundary_rows": "432..490 from coded-front reference",
+    "body_d": "-5..-2",
+    "sleeve_d": "2..5"
+  },
+  "amber_mask_variants": [
+    {
+      "name": "legacy",
+      "r": 125,
+      "rg": 30,
+      "gb": 26
+    },
+    {
+      "name": "lenient",
+      "r": 110,
+      "rg": 22,
+      "gb": 18
+    },
+    {
+      "name": "mid",
+      "r": 140,
+      "rg": 35,
+      "gb": 30
+    },
+    {
+      "name": "strict",
+      "r": 160,
+      "rg": 45,
+      "gb": 35
+    }
+  ],
+  "joins": {
+    "body-side": {
+      "before": {
+        "file": "template-study/native-seed/before-side.jpg",
+        "sha256": "59d8d3cefb548e7fa70dba4c54b098acf072027b912156d009a9053bcf1bd4b6",
+        "join": "body-side",
+        "signed_offset_px": -0.6787878787879436,
+        "sign_convention": "back minus front; positive means back lower",
+        "front_center_y_px": 523.4545454545455,
+        "back_center_y_px": 522.7757575757576,
+        "body_center_y_px": null,
+        "sleeve_center_y_px": null,
+        "uncertainty_px_heuristic": 1.0,
+        "uncertainty_basis": "max(1 px floor, linear-fit standard error, half sensitivity span across amber thresholds and \u00b11px arm boundary)",
+        "threshold_sensitivity_signed_range_px": {
+          "min_px": -0.7151515151514332,
+          "max_px": 0.15454545454542767,
+          "span_px": 0.8696969696968608
+        },
+        "variants": [
+          {
+            "threshold": "legacy",
+            "signed_offset_px": -0.6787878787879436,
+            "front_center_y_px": 523.4545454545455,
+            "back_center_y_px": 522.7757575757576,
+            "front_slope_y_per_x": -0.2363636363636377,
+            "back_slope_y_per_x": 0.23939393939394446
+          },
+          {
+            "threshold": "lenient",
+            "signed_offset_px": -0.7151515151514332,
+            "front_center_y_px": 523.490909090909,
+            "back_center_y_px": 522.7757575757576,
+            "front_slope_y_per_x": -0.2272727272727152,
+            "back_slope_y_per_x": 0.23939393939394446
+          },
+          {
+            "threshold": "mid",
+            "signed_offset_px": -0.6515151515149,
+            "front_center_y_px": 523.3909090909091,
+            "back_center_y_px": 522.7393939393942,
+            "front_slope_y_per_x": -0.22727272727271647,
+            "back_slope_y_per_x": 0.24848484848484073
+          },
+          {
+            "threshold": "strict",
+            "signed_offset_px": 0.15454545454542767,
+            "front_center_y_px": 522.9878787878788,
+            "back_center_y_px": 523.1424242424242,
+            "front_slope_y_per_x": -0.26969696969695633,
+            "back_slope_y_per_x": 0.20606060606061716
+          }
+        ],
+        "arm_boundary_rows_detected": null
+      },
+      "after": null,
+      "change": null
+    },
+    "armhole": {
+      "before": {
+        "file": "template-study/native-seed/before-front.jpg",
+        "sha256": "c630b203498833c5098536a0eb3ab8385ff86aa1a942709edd041a29df4d41f5",
+        "join": "armhole",
+        "signed_offset_px": -1.900000000000091,
+        "sign_convention": "sleeve minus body; positive means sleeve lower",
+        "front_center_y_px": null,
+        "back_center_y_px": null,
+        "body_center_y_px": 448.20000000000016,
+        "sleeve_center_y_px": 446.30000000000007,
+        "uncertainty_px_heuristic": 1.3999999999998636,
+        "uncertainty_basis": "max(1 px floor, linear-fit standard error, half sensitivity span across amber thresholds and \u00b11px arm boundary)",
+        "threshold_sensitivity_signed_range_px": {
+          "min_px": -3.599999999999966,
+          "max_px": -0.8000000000002387,
+          "span_px": 2.799999999999727
+        },
+        "variants": [
+          {
+            "threshold": "legacy",
+            "boundary_adjustment_px": -1,
+            "signed_offset_px": -0.8000000000002387,
+            "body_center_y_px": 446.7000000000002,
+            "sleeve_center_y_px": 445.9,
+            "body_slope_y_per_d": 0.45000000000008555,
+            "sleeve_slope_y_per_d": 0.5999999999999907
+          },
+          {
+            "threshold": "legacy",
+            "boundary_adjustment_px": 0,
+            "signed_offset_px": -1.900000000000091,
+            "body_center_y_px": 448.20000000000016,
+            "sleeve_center_y_px": 446.30000000000007,
+            "body_slope_y_per_d": 0.7000000000000798,
+            "sleeve_slope_y_per_d": 0.69999999999997
+          },
+          {
+            "threshold": "legacy",
+            "boundary_adjustment_px": 1,
+            "signed_offset_px": -3.599999999999966,
+            "body_center_y_px": 450.00000000000006,
+            "sleeve_center_y_px": 446.4000000000001,
+            "body_slope_y_per_d": 1.0000000000000235,
+            "sleeve_slope_y_per_d": 0.8499999999999639
+          },
+          {
+            "threshold": "lenient",
+            "boundary_adjustment_px": -1,
+            "signed_offset_px": -1.1000000000000796,
+            "body_center_y_px": 447.35000000000025,
+            "sleeve_center_y_px": 446.25000000000017,
+            "body_slope_y_per_d": 0.6000000000000886,
+            "sleeve_slope_y_per_d": 0.49999999999995903
+          },
+          {
+            "threshold": "lenient",
+            "boundary_adjustment_px": 0,
+            "signed_offset_px": -2.849999999999966,
+            "body_center_y_px": 448.50000000000017,
+            "sleeve_center_y_px": 445.6500000000002,
+            "body_slope_y_per_d": 0.7500000000000603,
+            "sleeve_slope_y_per_d": 0.849999999999964
+          },
+          {
+            "threshold": "lenient",
+            "boundary_adjustment_px": 1,
+            "signed_offset_px": -2.900000000000091,
+            "body_center_y_px": 449.3000000000002,
+            "sleeve_center_y_px": 446.4000000000001,
+            "body_slope_y_per_d": 0.8000000000000698,
+            "sleeve_slope_y_per_d": 0.8499999999999639
+          },
+          {
+            "threshold": "mid",
+            "boundary_adjustment_px": -1,
+            "signed_offset_px": -1.950000000000216,
+            "body_center_y_px": 447.40000000000015,
+            "sleeve_center_y_px": 445.44999999999993,
+            "body_slope_y_per_d": 0.6500000000000516,
+            "sleeve_slope_y_per_d": 0.8000000000000044
+          },
+          {
+            "threshold": "mid",
+            "boundary_adjustment_px": 0,
+            "signed_offset_px": -1.6000000000001364,
+            "body_center_y_px": 448.15000000000015,
+            "sleeve_center_y_px": 446.55,
+            "body_slope_y_per_d": 0.6500000000000485,
+            "sleeve_slope_y_per_d": 0.6999999999999803
+          },
+          {
+            "threshold": "mid",
+            "boundary_adjustment_px": 1,
+            "signed_offset_px": -2.650000000000034,
+            "body_center_y_px": 449.6000000000001,
+            "sleeve_center_y_px": 446.95000000000005,
+            "body_slope_y_per_d": 0.8500000000000302,
+            "sleeve_slope_y_per_d": 0.7999999999999751
+          },
+          {
+            "threshold": "strict",
+            "boundary_adjustment_px": -1,
+            "signed_offset_px": -1.900000000000091,
+            "body_center_y_px": 448.1000000000002,
+            "sleeve_center_y_px": 446.2000000000001,
+            "body_slope_y_per_d": 0.8500000000000891,
+            "sleeve_slope_y_per_d": 0.5499999999999606
+          },
+          {
+            "threshold": "strict",
+            "boundary_adjustment_px": 0,
+            "signed_offset_px": -3.5500000000002956,
+            "body_center_y_px": 449.5000000000001,
+            "sleeve_center_y_px": 445.9499999999998,
+            "body_slope_y_per_d": 1.0000000000000473,
+            "sleeve_slope_y_per_d": 0.8000000000000171
+          },
+          {
+            "threshold": "strict",
+            "boundary_adjustment_px": 1,
+            "signed_offset_px": -2.8000000000000114,
+            "body_center_y_px": 449.85000000000014,
+            "sleeve_center_y_px": 447.0500000000001,
+            "body_slope_y_per_d": 0.8500000000000663,
+            "sleeve_slope_y_per_d": 0.6999999999999951
+          }
+        ],
+        "arm_boundary_rows_detected": 59
+      },
+      "after": null,
+      "change": null
+    }
+  }
+}

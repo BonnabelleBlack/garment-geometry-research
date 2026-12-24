@@ -1,0 +1,46 @@
+{
+  "product": "Fourthwall pro_320 / Sublicolor 141 / Printful #141",
+  "revision": "2026-11-30",
+  "printful_catalog_product_id": 320,
+  "printful_white_m_variant_id": 9732,
+  "printful_outer_printfile_id": 151,
+  "size_selected": "M",
+  "canvas_px": [5037, 6600],
+  "dpi": 150,
+  "native_transform": {"width": 33.58, "height": 44, "rotation_deg": 0, "placement": "default full-sheet upload, centered, no flip or crop"},
+  "coordinates": "u right, v down, normalized to the whole uploaded rectangle. Wearer's left is viewer's right in the front view.",
+  "source_guides": {"provenance": "guides/SOURCE.md", "individual_hashes": "guides/SHA256SUMS.txt",
+    "source_zip_sha256": "7839be537ff5d7f5e8894bf90beb9fdc37b9832e99621fcec40f212bda2bc71b"},
+  "pieces": {"front": "Front body, front collar and bottom band", "back": "Back body, back collar and bottom band",
+    "left_sleeve": "Cap at top, front half at low u, back half at high u; separate cuff below.",
+    "right_sleeve": "Cap at top, back half at low u, front half at high u; separate cuff below."},
+  "coverage": "Two local visible crossings on the selected preview. Numerical measurements and read uncertainty are in measurements/metrics.json. Other joins, size grading and sewn placement are unmeasured.",
+  "reference_files": {"front": "evidence/coded-front-full.jpg", "side": "evidence/coded-side-low-full.jpg",
+    "art_files": "artwork/soundings-final", "api": "printful-api/authenticated-metadata.json"},
+  "camera": {"viewport_px": [1440, 900], "reset": "3D view off then on, Layers open, Front selected, split in center, 0% editor zoom", "side_low_drag_px": [[1175,535],[1063,480]], "front_drag_px": null},
+  "seams": [
+    {
+      "id": "body-side",
+      "view": "coded-side-low-full.jpg",
+      "parts": {
+        "front": {"points": [[0.885,0.625],[0.885,0.775]], "normal": -1},
+        "back": {"points": [[0.145,0.625],[0.145,0.775]], "normal": -1}
+      },
+      "order": ["front","back"],
+      "depth_px": 780, "target_s": 0.55, "width_s": 0.18, "slope": 0.00007,
+      "offset_part": "back", "offset_s": 0.36
+    },
+    {
+      "id": "left-armhole",
+      "view": "coded-front-full.jpg",
+      "parts": {
+        "front": {"points": [[0.88,0.222],[0.88,0.35]], "normal": -1},
+        "left_sleeve": {"points": [[0.443,0.154],[0.239,0.192]], "normal": -1,
+          "trial_s": 0.192, "refinement_s": 0.135, "refinement_s_per_normal_px": -0.00025}
+      },
+      "order": ["front","left_sleeve"],
+      "depth_px": 740, "target_s": 0.48, "width_s": 0.27, "slope": 0.00006,
+      "offset_part": "left_sleeve", "offset_s": 0.54
+    }
+  ]
+}

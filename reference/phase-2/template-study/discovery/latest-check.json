@@ -1,0 +1,230 @@
+{
+  "checked_at_utc": "2026-11-30T22:06:26.997983+00:00",
+  "method": "Three catalog records and product pages, 8 KiB of the listed catalog sitemap, HEAD and 64-byte ranges for the observed links. No further product pages fetched.",
+  "products": {
+    "320": {
+      "url": "https://api.printful.com/products/320",
+      "status": 200,
+      "content_type": "application/json; charset=UTF-8",
+      "content_length": null,
+      "content_range": null,
+      "etag": null,
+      "last_modified": "Mon, 30 Nov 2026 21:32:26 GMT",
+      "bytes_read": 7977,
+      "prefix_hex": null,
+      "title": "All-Over Print Recycled Unisex Sweatshirt",
+      "product_type": "CUT-SEW",
+      "variant_count": 11,
+      "file_types": [
+        "front",
+        "back",
+        "sleeve_right",
+        "sleeve_left",
+        "label_panel",
+        "label_inside",
+        "mockup"
+      ],
+      "catalog_image": "https://files.cdn.printful.com/o/upload/product-catalog-img/01/01a34ccbb207be8a07d9ee828cdc1216_l",
+      "contains_published_package_filename": false
+    },
+    "388": {
+      "url": "https://api.printful.com/products/388",
+      "status": 200,
+      "content_type": "application/json; charset=UTF-8",
+      "content_length": null,
+      "content_range": null,
+      "etag": null,
+      "last_modified": "Mon, 30 Nov 2026 21:50:27 GMT",
+      "bytes_read": 8465,
+      "prefix_hex": null,
+      "title": "All-Over Print Recycled Unisex Hoodie",
+      "product_type": "CUT-SEW",
+      "variant_count": 11,
+      "file_types": [
+        "front",
+        "back",
+        "sleeve_right",
+        "sleeve_left",
+        "pocket",
+        "hood",
+        "label_panel",
+        "label_inside",
+        "mockup"
+      ],
+      "catalog_image": "https://files.cdn.printful.com/o/upload/product-catalog-img/7c/7c6f71d3de5db0ef1f05f397fc497f0b_l",
+      "contains_published_package_filename": false
+    },
+    "257": {
+      "url": "https://api.printful.com/products/257",
+      "status": 200,
+      "content_type": "application/json; charset=UTF-8",
+      "content_length": null,
+      "content_range": null,
+      "etag": null,
+      "last_modified": "Mon, 30 Nov 2026 21:50:27 GMT",
+      "bytes_read": 5241,
+      "prefix_hex": null,
+      "title": "All-Over Print Men's Crew Neck T-Shirt",
+      "product_type": "CUT-SEW",
+      "variant_count": 6,
+      "file_types": [
+        "default",
+        "back",
+        "sleeve_left",
+        "sleeve_right",
+        "mockup"
+      ],
+      "catalog_image": "https://files.cdn.printful.com/o/upload/product-catalog-img/fd/fdb7214913fd3c6c56d683e1f8997c58_l",
+      "contains_published_package_filename": false
+    }
+  },
+  "guideline_links": {
+    "320-sweatshirt": {
+      "url": "https://printful.s3-accelerate.amazonaws.com/upload/guideline/AOP_Sweatshirt_guideline.zip",
+      "head": {
+        "status": 200,
+        "content_type": "application/zip",
+        "content_length": "10201974",
+        "content_range": null,
+        "etag": "\"9357378eedb1c32d6ac18dde225109ce\"",
+        "last_modified": "Tue, 09 Jul 2024 07:12:43 GMT",
+        "bytes_read": 0,
+        "prefix_hex": null
+      },
+      "range_0_63": {
+        "status": 206,
+        "content_type": "application/zip",
+        "content_length": "64",
+        "content_range": "bytes 0-63/10201974",
+        "etag": "\"9357378eedb1c32d6ac18dde225109ce\"",
+        "last_modified": "Tue, 09 Jul 2024 07:12:43 GMT",
+        "bytes_read": 64,
+        "prefix_hex": "504b030414000800"
+      },
+      "unchanged_conditional_head_status": 304
+    },
+    "388-hoodie": {
+      "url": "https://printful.s3-accelerate.amazonaws.com/upload/guideline/AOP_Hoodie_customer_template.zip",
+      "head": {
+        "status": 200,
+        "content_type": "application/zip",
+        "content_length": "27234763",
+        "content_range": null,
+        "etag": "\"8e3de8f9189b909d6626df539931174a\"",
+        "last_modified": "Thu, 18 Jan 2024 11:50:39 GMT",
+        "bytes_read": 0,
+        "prefix_hex": null
+      },
+      "range_0_63": {
+        "status": 206,
+        "content_type": "application/zip",
+        "content_length": "64",
+        "content_range": "bytes 0-63/27234763",
+        "etag": "\"8e3de8f9189b909d6626df539931174a\"",
+        "last_modified": "Thu, 18 Jan 2024 11:50:39 GMT",
+        "bytes_read": 64,
+        "prefix_hex": "504b030414000800"
+      },
+      "unchanged_conditional_head_status": 304
+    },
+    "257-title-control": {
+      "url": "https://printful.s3-accelerate.amazonaws.com/upload/guideline/AOP_Mens_Crew_neck_guideline.zip",
+      "head": {
+        "status": 200,
+        "content_type": "application/zip",
+        "content_length": "5206743",
+        "content_range": null,
+        "etag": "\"c97369aca6f4cde4271422a4dd35e217\"",
+        "last_modified": "Fri, 08 Mar 2024 13:09:31 GMT",
+        "bytes_read": 0,
+        "prefix_hex": null
+      },
+      "range_0_63": {
+        "status": 206,
+        "content_type": "application/zip",
+        "content_length": "64",
+        "content_range": "bytes 0-63/5206743",
+        "etag": "\"c97369aca6f4cde4271422a4dd35e217\"",
+        "last_modified": "Fri, 08 Mar 2024 13:09:31 GMT",
+        "bytes_read": 64,
+        "prefix_hex": "504b030414000800"
+      }
+    },
+    "shared-inside-label": {
+      "url": "https://printful.s3-accelerate.amazonaws.com/upload/guideline/Inside_label_2.5-1.zip",
+      "head": {
+        "status": 200,
+        "content_type": "application/zip",
+        "content_length": "69941",
+        "content_range": null,
+        "etag": "\"d95062c9171202d32b23f9e5672d4a56\"",
+        "last_modified": "Tue, 07 Dec 2021 13:28:52 GMT",
+        "bytes_read": 0,
+        "prefix_hex": null
+      },
+      "range_0_63": {
+        "status": 206,
+        "content_type": "application/zip",
+        "content_length": "64",
+        "content_range": "bytes 0-63/69941",
+        "etag": "\"d95062c9171202d32b23f9e5672d4a56\"",
+        "last_modified": "Tue, 07 Dec 2021 13:28:52 GMT",
+        "bytes_read": 64,
+        "prefix_hex": "504b030414000800"
+      }
+    }
+  },
+  "sitemap_prefix": {
+    "url": "https://www.printful.com/product-catalog.xml",
+    "status": 200,
+    "bytes_read": 8192,
+    "first_two_locations": [
+      "https://www.printful.com/custom/mens/t-shirts/unisex-garment-dyed-heavyweight-shirt-comfort-colors-1717",
+      "https://www.printful.com/custom/mens/t-shirts/unisex-basic-softstyle-t-shirt-gildan-64000"
+    ]
+  },
+  "product_pages": {
+    "320": {
+      "url": "https://www.printful.com/custom/mens/sweatshirts/all-over-print-recycled-unisex-sweatshirt?productId=320",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "content_length": null,
+      "content_range": null,
+      "etag": null,
+      "last_modified": null,
+      "bytes_read": 472842,
+      "prefix_hex": null,
+      "static_zip_anchors": [],
+      "reached_read_limit": false,
+      "contains_published_package_filename": false
+    },
+    "388": {
+      "url": "https://www.printful.com/custom/mens/hoodies/all-over-print-recycled-unisex-hoodie?productId=388",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "content_length": null,
+      "content_range": null,
+      "etag": null,
+      "last_modified": null,
+      "bytes_read": 474260,
+      "prefix_hex": null,
+      "static_zip_anchors": [],
+      "reached_read_limit": false,
+      "contains_published_package_filename": false
+    },
+    "257-title-control": {
+      "url": "https://www.printful.com/custom/mens/all/all-over-print-mens-crew-neck",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "content_length": null,
+      "content_range": null,
+      "etag": null,
+      "last_modified": null,
+      "bytes_read": 469204,
+      "prefix_hex": null,
+      "static_zip_anchors": [],
+      "reached_read_limit": false,
+      "contains_published_package_filename": false
+    }
+  }
+}

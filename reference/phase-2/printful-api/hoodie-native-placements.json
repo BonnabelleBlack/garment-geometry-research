@@ -1,0 +1,47 @@
+{
+  "size": "M",
+  "art_pixels": [
+    6000,
+    6000
+  ],
+  "supplier_embed": "www.printful.com",
+  "method": "One original square chart, default front upload, Duplicate to each outer placement, read each layer in its own tab.",
+  "placements": [
+    {
+      "placement": "Front",
+      "file": "- text: hoodie-6000.png",
+      "size": "- text: \"Width: 40.00 units Height: 40.00 units\"",
+      "quality": "- generic: Good / 150 DPI"
+    },
+    {
+      "placement": "Back",
+      "file": "- text: hoodie-6000.png",
+      "size": "- text: \"Width: 40.00 units Height: 40.00 units\"",
+      "quality": "- generic: Good / 150 DPI"
+    },
+    {
+      "placement": "Right sleeve",
+      "file": "- text: hoodie-6000.png",
+      "size": "- text: \"Width: 40.00 units Height: 40.00 units\"",
+      "quality": "- generic: Good / 150 DPI"
+    },
+    {
+      "placement": "Left sleeve",
+      "file": "- text: hoodie-6000.png",
+      "size": "- text: \"Width: 40.00 units Height: 40.00 units\"",
+      "quality": "- generic: Good / 150 DPI"
+    },
+    {
+      "placement": "Pocket",
+      "file": "- text: hoodie-6000.png",
+      "size": "- text: \"Width: 40.00 units Height: 40.00 units\"",
+      "quality": "- generic: Good / 150 DPI"
+    },
+    {
+      "placement": "Hood",
+      "file": "- text: hoodie-6000.png",
+      "size": "- text: \"Width: 40.00 units Height: 40.00 units\"",
+      "quality": "- generic: Good / 150 DPI"
+    }
+  ]
+}

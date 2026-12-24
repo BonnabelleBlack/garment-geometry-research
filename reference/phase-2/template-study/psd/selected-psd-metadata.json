@@ -1,0 +1,5149 @@
+[
+  {
+    "product": "320-sweatshirt.zip",
+    "member": "allover_print_unisex_sweatshirt_back_template.psd",
+    "canvas": {
+      "width_px": 5037,
+      "height_px": 6600,
+      "channels": 4,
+      "depth_bits": 8,
+      "color_mode": 3,
+      "psd_version": 1
+    },
+    "resources": [
+      {
+        "id": 1028,
+        "name": "",
+        "bytes": 15
+      },
+      {
+        "id": 1061,
+        "name": "",
+        "bytes": 16
+      },
+      {
+        "id": 1060,
+        "name": "",
+        "bytes": 14851
+      },
+      {
+        "id": 1082,
+        "name": "",
+        "bytes": 229
+      },
+      {
+        "id": 1083,
+        "name": "",
+        "bytes": 557
+      },
+      {
+        "id": 1005,
+        "name": "",
+        "bytes": 16
+      },
+      {
+        "id": 1062,
+        "name": "",
+        "bytes": 14
+      },
+      {
+        "id": 1006,
+        "name": "",
+        "bytes": 13
+      },
+      {
+        "id": 1045,
+        "name": "",
+        "bytes": 30
+      },
+      {
+        "id": 1077,
+        "name": "",
+        "bytes": 17
+      },
+      {
+        "id": 1053,
+        "name": "",
+        "bytes": 4
+      },
+      {
+        "id": 1010,
+        "name": "",
+        "bytes": 10
+      },
+      {
+        "id": 1037,
+        "name": "",
+        "bytes": 4
+      },
+      {
+        "id": 1049,
+        "name": "",
+        "bytes": 4
+      },
+      {
+        "id": 1011,
+        "name": "",
+        "bytes": 9
+      },
+      {
+        "id": 10000,
+        "name": "",
+        "bytes": 10
+      },
+      {
+        "id": 1013,
+        "name": "",
+        "bytes": 72
+      },
+      {
+        "id": 1016,
+        "name": "",
+        "bytes": 112
+      },
+      {
+        "id": 1024,
+        "name": "",
+        "bytes": 2
+      },
+      {
+        "id": 1026,
+        "name": "",
+        "bytes": 8
+      },
+      {
+        "id": 1072,
+        "name": "",
+        "bytes": 4
+      },
+      {
+        "id": 1069,
+        "name": "",
+        "bytes": 6
+      },
+      {
+        "id": 1032,
+        "name": "",
+        "bytes": 16,
+        "grid_version": 1,
+        "ruler_guide_count": 0
+      },
+      {
+        "id": 1092,
+        "name": "",
+        "bytes": 16
+      },
+      {
+        "id": 1054,
+        "name": "",
+        "bytes": 4
+      },
+      {
+        "id": 1050,
+        "name": "",
+        "bytes": 913
+      },
+      {
+        "id": 1064,
+        "name": "",
+        "bytes": 12
+      },
+      {
+        "id": 1039,
+        "name": "",
+        "bytes": 3144
+      },
+      {
+        "id": 1044,
+        "name": "",
+        "bytes": 4
+      },
+      {
+        "id": 1036,
+        "name": "",
+        "bytes": 3100
+      },
+      {
+        "id": 1057,
+        "name": "",
+        "bytes": 87
+      },
+      {
+        "id": 1058,
+        "name": "",
+        "bytes": 306
+      }
+    ],
+    "layers": [
+      {
+        "name": "Place your artwork here",
+        "bounds": {
+          "left": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "width": 0,
+          "height": 0
+        },
+        "opacity": 255,
+        "flags": 8,
+        "blend_mode": "norm",
+        "channel_count": 4,
+        "blocks": [
+          {
+            "key": "luni",
+            "bytes": 52
+          },
+          {
+            "key": "lyid",
+            "bytes": 4
+          },
+          {
+            "key": "clbl",
+            "bytes": 4
+          },
+          {
+            "key": "infx",
+            "bytes": 4
+          },
+          {
+            "key": "knko",
+            "bytes": 4
+          },
+          {
+            "key": "lspf",
+            "bytes": 4
+          },
+          {
+            "key": "lclr",
+            "bytes": 8
+          },
+          {
+            "key": "shmd",
+            "bytes": 72
+          },
+          {
+            "key": "fxrp",
+            "bytes": 16
+          }
+        ]
+      },
+      {
+        "name": "</Layer group>",
+        "bounds": {
+          "left": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "width": 0,
+          "height": 0
+        },
+        "opacity": 255,
+        "flags": 24,
+        "blend_mode": "norm",
+        "channel_count": 4,
+        "blocks": [
+          {
+            "key": "luni",
+            "bytes": 32
+          },
+          {
+            "key": "lnsr",
+            "bytes": 4
+          },
+          {
+            "key": "lyid",
+            "bytes": 4
+          },
+          {
+            "key": "lsct",
+            "bytes": 4
+          },
+          {
+            "key": "lspf",
+            "bytes": 4
+          },
+          {
+            "key": "lclr",
+            "bytes": 8
+          },
+          {
+            "key": "shmd",
+            "bytes": 72
+          },
+          {
+            "key": "fxrp",
+            "bytes": 16
+          }
+        ]
+      },
+      {
+        "name": "Guide",
+        "bounds": {
+          "left": -2,
+          "top": -5,
+          "right": 5038,
+          "bottom": 6604,
+          "width": 5040,
+          "height": 6609
+        },
+        "opacity": 255,
+        "flags": 8,
+        "blend_mode": "norm",
+        "channel_count": 4,
+        "blocks": [
+          {
+            "key": "luni",
+            "bytes": 16
+          },
+          {
+            "key": "lyid",
+            "bytes": 4
+          },
+          {
+            "key": "clbl",
+            "bytes": 4
+          },
+          {
+            "key": "infx",
+            "bytes": 4
+          },
+          {
+            "key": "knko",
+            "bytes": 4
+          },
+          {
+            "key": "lspf",
+            "bytes": 4
+          },
+          {
+            "key": "lclr",
+            "bytes": 8
+          },
+          {
+            "key": "shmd",
+            "bytes": 72
+          },
+          {
+            "key": "fxrp",
+            "bytes": 16
+          }
+        ]
+      },
+      {
+        "name": "Instructions (TURN OFF)",
+        "bounds": {
+          "left": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "width": 0,
+          "height": 0
+        },
+        "opacity": 255,
+        "flags": 24,
+        "blend_mode": "norm",
+        "channel_count": 4,
+        "blocks": [
+          {
+            "key": "luni",
+            "bytes": 52
+          },
+          {
+            "key": "lyid",
+            "bytes": 4
+          },
+          {
+            "key": "lsct",
+            "bytes": 16
+          },
+          {
+            "key": "lspf",
+            "bytes": 4
+          },
+          {
+            "key": "lclr",
+            "bytes": 8
+          },
+          {
+            "key": "shmd",
+            "bytes": 72
+          },
+          {
+            "key": "fxrp",
+            "bytes": 16
+          }
+        ]
+      }
+    ],
+    "global_blocks": [
+      {
+        "key": "Patt",
+        "bytes": 0
+      },
+      {
+        "key": "CAI ",
+        "bytes": 77
+      },
+      {
+        "key": "GenI",
+        "bytes": 55
+      },
+      {
+        "key": "FMsk",
+        "bytes": 12
+      },
+      {
+        "key": "cinf",
+        "bytes": 410
+      }
+    ]
+  },
+  {
+    "product": "320-sweatshirt.zip",
+    "member": "allover_print_unisex_sweatshirt_front_template.psd",
+    "canvas": {
+      "width_px": 5037,
+      "height_px": 6600,
+      "channels": 4,
+      "depth_bits": 8,
+      "color_mode": 3,
+      "psd_version": 1
+    },
+    "resources": [
+      {
+        "id": 1028,
+        "name": "",
+        "bytes": 15
+      },
+      {
+        "id": 1061,
+        "name": "",
+        "bytes": 16
+      },
+      {
+        "id": 1060,
+        "name": "",
+        "bytes": 14851
+      },
+      {
+        "id": 1082,
+        "name": "",
+        "bytes": 229
+      },
+      {
+        "id": 1083,
+        "name": "",
+        "bytes": 557
+      },
+      {
+        "id": 1005,
+        "name": "",
+        "bytes": 16
+      },
+      {
+        "id": 1062,
+        "name": "",
+        "bytes": 14
+      },
+      {
+        "id": 1006,
+        "name": "",
+        "bytes": 13
+      },
+      {
+        "id": 1045,
+        "name": "",
+        "bytes": 30
+      },
+      {
+        "id": 1077,
+        "name": "",
+        "bytes": 17
+      },
+      {
+        "id": 1053,
+        "name": "",
+        "bytes": 4
+      },
+      {
+        "id": 1010,
+        "name": "",
+        "bytes": 10
+      },
+      {
+        "id": 1037,
+        "name": "",
+        "bytes": 4
+      },
+      {
+        "id": 1049,
+        "name": "",
+        "bytes": 4
+      },
+      {
+        "id": 1011,
+        "name": "",
+        "bytes": 9
+      },
+      {
+        "id": 10000,
+        "name": "",
+        "bytes": 10
+      },
+      {
+        "id": 1013,
+        "name": "",
+        "bytes": 72
+      },
+      {
+        "id": 1016,
+        "name": "",
+        "bytes": 112
+      },
+      {
+        "id": 1024,
+        "name": "",
+        "bytes": 2
+      },
+      {
+        "id": 1026,
+        "name": "",
+        "bytes": 8
+      },
+      {
+        "id": 1072,
+        "name": "",
+        "bytes": 4
+      },
+      {
+        "id": 1069,
+        "name": "",
+        "bytes": 6
+      },
+      {
+        "id": 1032,
+        "name": "",
+        "bytes": 16,
+        "grid_version": 1,
+        "ruler_guide_count": 0
+      },
+      {
+        "id": 1092,
+        "name": "",
+        "bytes": 16
+      },
+      {
+        "id": 1054,
+        "name": "",
+        "bytes": 4
+      },
+      {
+        "id": 1050,
+        "name": "",
+        "bytes": 911
+      },
+      {
+        "id": 1064,
+        "name": "",
+        "bytes": 12
+      },
+      {
+        "id": 1039,
+        "name": "",
+        "bytes": 3144
+      },
+      {
+        "id": 1044,
+        "name": "",
+        "bytes": 4
+      },
+      {
+        "id": 1036,
+        "name": "",
+        "bytes": 3170
+      },
+      {
+        "id": 1057,
+        "name": "",
+        "bytes": 87
+      },
+      {
+        "id": 1058,
+        "name": "",
+        "bytes": 306
+      }
+    ],
+    "layers": [
+      {
+        "name": "Place your artwork here",
+        "bounds": {
+          "left": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "width": 0,
+          "height": 0
+        },
+        "opacity": 255,
+        "flags": 8,
+        "blend_mode": "norm",
+        "channel_count": 4,
+        "blocks": [
+          {
+            "key": "luni",
+            "bytes": 52
+          },
+          {
+            "key": "lyid",
+            "bytes": 4
+          },
+          {
+            "key": "clbl",
+            "bytes": 4
+          },
+          {
+            "key": "infx",
+            "bytes": 4
+          },
+          {
+            "key": "knko",
+            "bytes": 4
+          },
+          {
+            "key": "lspf",
+            "bytes": 4
+          },
+          {
+            "key": "lclr",
+            "bytes": 8
+          },
+          {
+            "key": "shmd",
+            "bytes": 72
+          },
+          {
+            "key": "fxrp",
+            "bytes": 16
+          }
+        ]
+      },
+      {
+        "name": "</Layer group>",
+        "bounds": {
+          "left": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "width": 0,
+          "height": 0
+        },
+        "opacity": 255,
+        "flags": 24,
+        "blend_mode": "norm",
+        "channel_count": 4,
+        "blocks": [
+          {
+            "key": "luni",
+            "bytes": 32
+          },
+          {
+            "key": "lnsr",
+            "bytes": 4
+          },
+          {
+            "key": "lyid",
+            "bytes": 4
+          },
+          {
+            "key": "lsct",
+            "bytes": 4
+          },
+          {
+            "key": "lspf",
+            "bytes": 4
+          },
+          {
+            "key": "lclr",
+            "bytes": 8
+          },
+          {
+            "key": "shmd",
+            "bytes": 72
+          },
+          {
+            "key": "fxrp",
+            "bytes": 16
+          }
+        ]
+      },
+      {
+        "name": "Guide",
+        "bounds": {
+          "left": -2,
+          "top": -5,
+          "right": 5038,
+          "bottom": 6604,
+          "width": 5040,
+          "height": 6609
+        },
+        "opacity": 255,
+        "flags": 8,
+        "blend_mode": "norm",
+        "channel_count": 4,
+        "blocks": [
+          {
+            "key": "luni",
+            "bytes": 16
+          },
+          {
+            "key": "lyid",
+            "bytes": 4
+          },
+          {
+            "key": "clbl",
+            "bytes": 4
+          },
+          {
+            "key": "infx",
+            "bytes": 4
+          },
+          {
+            "key": "knko",
+            "bytes": 4
+          },
+          {
+            "key": "lspf",
+            "bytes": 4
+          },
+          {
+            "key": "lclr",
+            "bytes": 8
+          },
+          {
+            "key": "shmd",
+            "bytes": 72
+          },
+          {
+            "key": "fxrp",
+            "bytes": 16
+          }
+        ]
+      },
+      {
+        "name": "Instructions (TURN OFF)",
+        "bounds": {
+          "left": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "width": 0,
+          "height": 0
+        },
+        "opacity": 255,
+        "flags": 24,
+        "blend_mode": "norm",
+        "channel_count": 4,
+        "blocks": [
+          {
+            "key": "luni",
+            "bytes": 52
+          },
+          {
+            "key": "lyid",
+            "bytes": 4
+          },
+          {
+            "key": "lsct",
+            "bytes": 16
+          },
+          {
+            "key": "lspf",
+            "bytes": 4
+          },
+          {
+            "key": "lclr",
+            "bytes": 8
+          },
+          {
+            "key": "shmd",
+            "bytes": 72
+          },
+          {
+            "key": "fxrp",
+            "bytes": 16
+          }
+        ]
+      }
+    ],
+    "global_blocks": [
+      {
+        "key": "Patt",
+        "bytes": 0
+      },
+      {
+        "key": "CAI ",
+        "bytes": 77
+      },
+      {
+        "key": "GenI",
+        "bytes": 55
+      },
+      {
+        "key": "FMsk",
+        "bytes": 12
+      },
+      {
+        "key": "cinf",
+        "bytes": 410
+      }
+    ]
+  },
+  {
+    "product": "320-sweatshirt.zip",
+    "member": "allover_print_unisex_sweatshirt_label_panel_template.psd",
+    "canvas": {
+      "width_px": 5037,
+      "height_px": 6600,
+      "channels": 4,
+      "depth_bits": 8,
+      "color_mode": 3,
+      "psd_version": 1
+    },
+    "resources": [
+      {
+        "id": 1028,
+        "name": "",
+        "bytes": 15
+      },
+      {
+        "id": 1061,
+        "name": "",
+        "bytes": 16
+      },
+      {
+        "id": 1060,
+        "name": "",
+        "bytes": 14851
+      },
+      {
+        "id": 1082,
+        "name": "",
+        "bytes": 229
+      },
+      {
+        "id": 1083,
+        "name": "",
+        "bytes": 557
+      },
+      {
+        "id": 1005,
+        "name": "",
+        "bytes": 16
+      },
+      {
+        "id": 1062,
+        "name": "",
+        "bytes": 14
+      },
+      {
+        "id": 1006,
+        "name": "",
+        "bytes": 13
+      },
+      {
+        "id": 1045,
+        "name": "",
+        "bytes": 30
+      },
+      {
+        "id": 1077,
+        "name": "",
+        "bytes": 17
+      },
+      {
+        "id": 1053,
+        "name": "",
+        "bytes": 4
+      },
+      {
+        "id": 1010,
+        "name": "",
+        "bytes": 10
+      },
+      {
+        "id": 1037,
+        "name": "",
+        "bytes": 4
+      },
+      {
+        "id": 1049,
+        "name": "",
+        "bytes": 4
+      },
+      {
+        "id": 1011,
+        "name": "",
+        "bytes": 9
+      },
+      {
+        "id": 10000,
+        "name": "",
+        "bytes": 10
+      },
+      {
+        "id": 1013,
+        "name": "",
+        "bytes": 72
+      },
+      {
+        "id": 1016,
+        "name": "",
+        "bytes": 112
+      },
+      {
+        "id": 1024,
+        "name": "",
+        "bytes": 2
+      },
+      {
+        "id": 1026,
+        "name": "",
+        "bytes": 8
+      },
+      {
+        "id": 1072,
+        "name": "",
+        "bytes": 4
+      },
+      {
+        "id": 1069,
+        "name": "",
+        "bytes": 6
+      },
+      {
+        "id": 1032,
+        "name": "",
+        "bytes": 16,
+        "grid_version": 1,
+        "ruler_guide_count": 0
+      },
+      {
+        "id": 1092,
+        "name": "",
+        "bytes": 16
+      },
+      {
+        "id": 1054,
+        "name": "",
+        "bytes": 4
+      },
+      {
+        "id": 1050,
+        "name": "",
+        "bytes": 925
+      },
+      {
+        "id": 1064,
+        "name": "",
+        "bytes": 12
+      },
+      {
+        "id": 1039,
+        "name": "",
+        "bytes": 3144
+      },
+      {
+        "id": 1044,
+        "name": "",
+        "bytes": 4
+      },
+      {
+        "id": 1036,
+        "name": "",
+        "bytes": 2432
+      },
+      {
+        "id": 1057,
+        "name": "",
+        "bytes": 87
+      },
+      {
+        "id": 1058,
+        "name": "",
+        "bytes": 306
+      }
+    ],
+    "layers": [
+      {
+        "name": "Place your artwork here",
+        "bounds": {
+          "left": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "width": 0,
+          "height": 0
+        },
+        "opacity": 255,
+        "flags": 8,
+        "blend_mode": "norm",
+        "channel_count": 4,
+        "blocks": [
+          {
+            "key": "luni",
+            "bytes": 52
+          },
+          {
+            "key": "lyid",
+            "bytes": 4
+          },
+          {
+            "key": "clbl",
+            "bytes": 4
+          },
+          {
+            "key": "infx",
+            "bytes": 4
+          },
+          {
+            "key": "knko",
+            "bytes": 4
+          },
+          {
+            "key": "lspf",
+            "bytes": 4
+          },
+          {
+            "key": "lclr",
+            "bytes": 8
+          },
+          {
+            "key": "shmd",
+            "bytes": 72
+          },
+          {
+            "key": "fxrp",
+            "bytes": 16
+          }
+        ]
+      },
+      {
+        "name": "</Layer group>",
+        "bounds": {
+          "left": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "width": 0,
+          "height": 0
+        },
+        "opacity": 255,
+        "flags": 24,
+        "blend_mode": "norm",
+        "channel_count": 4,
+        "blocks": [
+          {
+            "key": "luni",
+            "bytes": 32
+          },
+          {
+            "key": "lnsr",
+            "bytes": 4
+          },
+          {
+            "key": "lyid",
+            "bytes": 4
+          },
+          {
+            "key": "lsct",
+            "bytes": 4
+          },
+          {
+            "key": "lspf",
+            "bytes": 4
+          },
+          {
+            "key": "lclr",
+            "bytes": 8
+          },
+          {
+            "key": "shmd",
+            "bytes": 72
+          },
+          {
+            "key": "fxrp",
+            "bytes": 16
+          }
+        ]
+      },
+      {
+        "name": "Guide",
+        "bounds": {
+          "left": -2,
+          "top": -5,
+          "right": 5038,
+          "bottom": 6604,
+          "width": 5040,
+          "height": 6609
+        },
+        "opacity": 255,
+        "flags": 8,
+        "blend_mode": "norm",
+        "channel_count": 4,
+        "blocks": [
+          {
+            "key": "luni",
+            "bytes": 16
+          },
+          {
+            "key": "lyid",
+            "bytes": 4
+          },
+          {
+            "key": "clbl",
+            "bytes": 4
+          },
+          {
+            "key": "infx",
+            "bytes": 4
+          },
+          {
+            "key": "knko",
+            "bytes": 4
+          },
+          {
+            "key": "lspf",
+            "bytes": 4
+          },
+          {
+            "key": "lclr",
+            "bytes": 8
+          },
+          {
+            "key": "shmd",
+            "bytes": 72
+          },
+          {
+            "key": "fxrp",
+            "bytes": 16
+          }
+        ]
+      },
+      {
+        "name": "Instructions (TURN OFF)",
+        "bounds": {
+          "left": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "width": 0,
+          "height": 0
+        },
+        "opacity": 255,
+        "flags": 24,
+        "blend_mode": "norm",
+        "channel_count": 4,
+        "blocks": [
+          {
+            "key": "luni",
+            "bytes": 52
+          },
+          {
+            "key": "lyid",
+            "bytes": 4
+          },
+          {
+            "key": "lsct",
+            "bytes": 16
+          },
+          {
+            "key": "lspf",
+            "bytes": 4
+          },
+          {
+            "key": "lclr",
+            "bytes": 8
+          },
+          {
+            "key": "shmd",
+            "bytes": 72
+          },
+          {
+            "key": "fxrp",
+            "bytes": 16
+          }
+        ]
+      }
+    ],
+    "global_blocks": [
+      {
+        "key": "Patt",
+        "bytes": 0
+      },
+      {
+        "key": "CAI ",
+        "bytes": 77
+      },
+      {
+        "key": "GenI",
+        "bytes": 55
+      },
+      {
+        "key": "FMsk",
+        "bytes": 12
+      },
+      {
+        "key": "cinf",
+        "bytes": 410
+      }
+    ]
+  },
+  {
+    "product": "320-sweatshirt.zip",
+    "member": "allover_print_unisex_sweatshirt_left_sleeve_template.psd",
+    "canvas": {
+      "width_px": 5037,
+      "height_px": 6600,
+      "channels": 4,
+      "depth_bits": 8,
+      "color_mode": 3,
+      "psd_version": 1
+    },
+    "resources": [
+      {
+        "id": 1028,
+        "name": "",
+        "bytes": 15
+      },
+      {
+        "id": 1061,
+        "name": "",
+        "bytes": 16
+      },
+      {
+        "id": 1060,
+        "name": "",
+        "bytes": 14851
+      },
+      {
+        "id": 1082,
+        "name": "",
+        "bytes": 229
+      },
+      {
+        "id": 1083,
+        "name": "",
+        "bytes": 557
+      },
+      {
+        "id": 1005,
+        "name": "",
+        "bytes": 16
+      },
+      {
+        "id": 1062,
+        "name": "",
+        "bytes": 14
+      },
+      {
+        "id": 1006,
+        "name": "",
+        "bytes": 13
+      },
+      {
+        "id": 1045,
+        "name": "",
+        "bytes": 30
+      },
+      {
+        "id": 1077,
+        "name": "",
+        "bytes": 17
+      },
+      {
+        "id": 1053,
+        "name": "",
+        "bytes": 4
+      },
+      {
+        "id": 1010,
+        "name": "",
+        "bytes": 10
+      },
+      {
+        "id": 1037,
+        "name": "",
+        "bytes": 4
+      },
+      {
+        "id": 1049,
+        "name": "",
+        "bytes": 4
+      },
+      {
+        "id": 1011,
+        "name": "",
+        "bytes": 9
+      },
+      {
+        "id": 10000,
+        "name": "",
+        "bytes": 10
+      },
+      {
+        "id": 1013,
+        "name": "",
+        "bytes": 72
+      },
+      {
+        "id": 1016,
+        "name": "",
+        "bytes": 112
+      },
+      {
+        "id": 1024,
+        "name": "",
+        "bytes": 2
+      },
+      {
+        "id": 1026,
+        "name": "",
+        "bytes": 8
+      },
+      {
+        "id": 1072,
+        "name": "",
+        "bytes": 4
+      },
+      {
+        "id": 1069,
+        "name": "",
+        "bytes": 6
+      },
+      {
+        "id": 1032,
+        "name": "",
+        "bytes": 16,
+        "grid_version": 1,
+        "ruler_guide_count": 0
+      },
+      {
+        "id": 1092,
+        "name": "",
+        "bytes": 16
+      },
+      {
+        "id": 1054,
+        "name": "",
+        "bytes": 4
+      },
+      {
+        "id": 1050,
+        "name": "",
+        "bytes": 927
+      },
+      {
+        "id": 1064,
+        "name": "",
+        "bytes": 12
+      },
+      {
+        "id": 1039,
+        "name": "",
+        "bytes": 3144
+      },
+      {
+        "id": 1044,
+        "name": "",
+        "bytes": 4
+      },
+      {
+        "id": 1036,
+        "name": "",
+        "bytes": 2987
+      },
+      {
+        "id": 1057,
+        "name": "",
+        "bytes": 87
+      },
+      {
+        "id": 1058,
+        "name": "",
+        "bytes": 306
+      }
+    ],
+    "layers": [
+      {
+        "name": "Place your artwork here",
+        "bounds": {
+          "left": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "width": 0,
+          "height": 0
+        },
+        "opacity": 255,
+        "flags": 8,
+        "blend_mode": "norm",
+        "channel_count": 4,
+        "blocks": [
+          {
+            "key": "luni",
+            "bytes": 52
+          },
+          {
+            "key": "lyid",
+            "bytes": 4
+          },
+          {
+            "key": "clbl",
+            "bytes": 4
+          },
+          {
+            "key": "infx",
+            "bytes": 4
+          },
+          {
+            "key": "knko",
+            "bytes": 4
+          },
+          {
+            "key": "lspf",
+            "bytes": 4
+          },
+          {
+            "key": "lclr",
+            "bytes": 8
+          },
+          {
+            "key": "shmd",
+            "bytes": 72
+          },
+          {
+            "key": "fxrp",
+            "bytes": 16
+          }
+        ]
+      },
+      {
+        "name": "</Layer group>",
+        "bounds": {
+          "left": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "width": 0,
+          "height": 0
+        },
+        "opacity": 255,
+        "flags": 24,
+        "blend_mode": "norm",
+        "channel_count": 4,
+        "blocks": [
+          {
+            "key": "luni",
+            "bytes": 32
+          },
+          {
+            "key": "lnsr",
+            "bytes": 4
+          },
+          {
+            "key": "lyid",
+            "bytes": 4
+          },
+          {
+            "key": "lsct",
+            "bytes": 4
+          },
+          {
+            "key": "lspf",
+            "bytes": 4
+          },
+          {
+            "key": "lclr",
+            "bytes": 8
+          },
+          {
+            "key": "shmd",
+            "bytes": 72
+          },
+          {
+            "key": "fxrp",
+            "bytes": 16
+          }
+        ]
+      },
+      {
+        "name": "Guide",
+        "bounds": {
+          "left": -2,
+          "top": -5,
+          "right": 5038,
+          "bottom": 6604,
+          "width": 5040,
+          "height": 6609
+        },
+        "opacity": 255,
+        "flags": 8,
+        "blend_mode": "norm",
+        "channel_count": 4,
+        "blocks": [
+          {
+            "key": "luni",
+            "bytes": 16
+          },
+          {
+            "key": "lyid",
+            "bytes": 4
+          },
+          {
+            "key": "clbl",
+            "bytes": 4
+          },
+          {
+            "key": "infx",
+            "bytes": 4
+          },
+          {
+            "key": "knko",
+            "bytes": 4
+          },
+          {
+            "key": "lspf",
+            "bytes": 4
+          },
+          {
+            "key": "lclr",
+            "bytes": 8
+          },
+          {
+            "key": "shmd",
+            "bytes": 72
+          },
+          {
+            "key": "fxrp",
+            "bytes": 16
+          }
+        ]
+      },
+      {
+        "name": "Instructions (TURN OFF)",
+        "bounds": {
+          "left": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "width": 0,
+          "height": 0
+        },
+        "opacity": 255,
+        "flags": 24,
+        "blend_mode": "norm",
+        "channel_count": 4,
+        "blocks": [
+          {
+            "key": "luni",
+            "bytes": 52
+          },
+          {
+            "key": "lyid",
+            "bytes": 4
+          },
+          {
+            "key": "lsct",
+            "bytes": 16
+          },
+          {
+            "key": "lspf",
+            "bytes": 4
+          },
+          {
+            "key": "lclr",
+            "bytes": 8
+          },
+          {
+            "key": "shmd",
+            "bytes": 72
+          },
+          {
+            "key": "fxrp",
+            "bytes": 16
+          }
+        ]
+      }
+    ],
+    "global_blocks": [
+      {
+        "key": "Patt",
+        "bytes": 0
+      },
+      {
+        "key": "CAI ",
+        "bytes": 77
+      },
+      {
+        "key": "GenI",
+        "bytes": 55
+      },
+      {
+        "key": "FMsk",
+        "bytes": 12
+      },
+      {
+        "key": "cinf",
+        "bytes": 410
+      }
+    ]
+  },
+  {
+    "product": "320-sweatshirt.zip",
+    "member": "allover_print_unisex_sweatshirt_right_sleeve_template.psd",
+    "canvas": {
+      "width_px": 5037,
+      "height_px": 6600,
+      "channels": 4,
+      "depth_bits": 8,
+      "color_mode": 3,
+      "psd_version": 1
+    },
+    "resources": [
+      {
+        "id": 1028,
+        "name": "",
+        "bytes": 15
+      },
+      {
+        "id": 1061,
+        "name": "",
+        "bytes": 16
+      },
+      {
+        "id": 1060,
+        "name": "",
+        "bytes": 14851
+      },
+      {
+        "id": 1082,
+        "name": "",
+        "bytes": 229
+      },
+      {
+        "id": 1083,
+        "name": "",
+        "bytes": 557
+      },
+      {
+        "id": 1005,
+        "name": "",
+        "bytes": 16
+      },
+      {
+        "id": 1062,
+        "name": "",
+        "bytes": 14
+      },
+      {
+        "id": 1006,
+        "name": "",
+        "bytes": 13
+      },
+      {
+        "id": 1045,
+        "name": "",
+        "bytes": 30
+      },
+      {
+        "id": 1077,
+        "name": "",
+        "bytes": 17
+      },
+      {
+        "id": 1053,
+        "name": "",
+        "bytes": 4
+      },
+      {
+        "id": 1010,
+        "name": "",
+        "bytes": 10
+      },
+      {
+        "id": 1037,
+        "name": "",
+        "bytes": 4
+      },
+      {
+        "id": 1049,
+        "name": "",
+        "bytes": 4
+      },
+      {
+        "id": 1011,
+        "name": "",
+        "bytes": 9
+      },
+      {
+        "id": 10000,
+        "name": "",
+        "bytes": 10
+      },
+      {
+        "id": 1013,
+        "name": "",
+        "bytes": 72
+      },
+      {
+        "id": 1016,
+        "name": "",
+        "bytes": 112
+      },
+      {
+        "id": 1024,
+        "name": "",
+        "bytes": 2
+      },
+      {
+        "id": 1026,
+        "name": "",
+        "bytes": 8
+      },
+      {
+        "id": 1072,
+        "name": "",
+        "bytes": 4
+      },
+      {
+        "id": 1069,
+        "name": "",
+        "bytes": 6
+      },
+      {
+        "id": 1032,
+        "name": "",
+        "bytes": 16,
+        "grid_version": 1,
+        "ruler_guide_count": 0
+      },
+      {
+        "id": 1092,
+        "name": "",
+        "bytes": 16
+      },
+      {
+        "id": 1054,
+        "name": "",
+        "bytes": 4
+      },
+      {
+        "id": 1050,
+        "name": "",
+        "bytes": 913
+      },
+      {
+        "id": 1064,
+        "name": "",
+        "bytes": 12
+      },
+      {
+        "id": 1039,
+        "name": "",
+        "bytes": 3144
+      },
+      {
+        "id": 1044,
+        "name": "",
+        "bytes": 4
+      },
+      {
+        "id": 1036,
+        "name": "",
+        "bytes": 3002
+      },
+      {
+        "id": 1057,
+        "name": "",
+        "bytes": 87
+      },
+      {
+        "id": 1058,
+        "name": "",
+        "bytes": 306
+      }
+    ],
+    "layers": [
+      {
+        "name": "Place your artwork here",
+        "bounds": {
+          "left": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "width": 0,
+          "height": 0
+        },
+        "opacity": 255,
+        "flags": 8,
+        "blend_mode": "norm",
+        "channel_count": 4,
+        "blocks": [
+          {
+            "key": "luni",
+            "bytes": 52
+          },
+          {
+            "key": "lyid",
+            "bytes": 4
+          },
+          {
+            "key": "clbl",
+            "bytes": 4
+          },
+          {
+            "key": "infx",
+            "bytes": 4
+          },
+          {
+            "key": "knko",
+            "bytes": 4
+          },
+          {
+            "key": "lspf",
+            "bytes": 4
+          },
+          {
+            "key": "lclr",
+            "bytes": 8
+          },
+          {
+            "key": "shmd",
+            "bytes": 72
+          },
+          {
+            "key": "fxrp",
+            "bytes": 16
+          }
+        ]
+      },
+      {
+        "name": "</Layer group>",
+        "bounds": {
+          "left": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "width": 0,
+          "height": 0
+        },
+        "opacity": 255,
+        "flags": 24,
+        "blend_mode": "norm",
+        "channel_count": 4,
+        "blocks": [
+          {
+            "key": "luni",
+            "bytes": 32
+          },
+          {
+            "key": "lnsr",
+            "bytes": 4
+          },
+          {
+            "key": "lyid",
+            "bytes": 4
+          },
+          {
+            "key": "lsct",
+            "bytes": 4
+          },
+          {
+            "key": "lspf",
+            "bytes": 4
+          },
+          {
+            "key": "lclr",
+            "bytes": 8
+          },
+          {
+            "key": "shmd",
+            "bytes": 72
+          },
+          {
+            "key": "fxrp",
+            "bytes": 16
+          }
+        ]
+      },
+      {
+        "name": "Guide",
+        "bounds": {
+          "left": -2,
+          "top": -5,
+          "right": 5038,
+          "bottom": 6604,
+          "width": 5040,
+          "height": 6609
+        },
+        "opacity": 255,
+        "flags": 8,
+        "blend_mode": "norm",
+        "channel_count": 4,
+        "blocks": [
+          {
+            "key": "luni",
+            "bytes": 16
+          },
+          {
+            "key": "lyid",
+            "bytes": 4
+          },
+          {
+            "key": "clbl",
+            "bytes": 4
+          },
+          {
+            "key": "infx",
+            "bytes": 4
+          },
+          {
+            "key": "knko",
+            "bytes": 4
+          },
+          {
+            "key": "lspf",
+            "bytes": 4
+          },
+          {
+            "key": "lclr",
+            "bytes": 8
+          },
+          {
+            "key": "shmd",
+            "bytes": 72
+          },
+          {
+            "key": "fxrp",
+            "bytes": 16
+          }
+        ]
+      },
+      {
+        "name": "Instructions (TURN OFF)",
+        "bounds": {
+          "left": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "width": 0,
+          "height": 0
+        },
+        "opacity": 255,
+        "flags": 24,
+        "blend_mode": "norm",
+        "channel_count": 4,
+        "blocks": [
+          {
+            "key": "luni",
+            "bytes": 52
+          },
+          {
+            "key": "lyid",
+            "bytes": 4
+          },
+          {
+            "key": "lsct",
+            "bytes": 16
+          },
+          {
+            "key": "lspf",
+            "bytes": 4
+          },
+          {
+            "key": "lclr",
+            "bytes": 8
+          },
+          {
+            "key": "shmd",
+            "bytes": 72
+          },
+          {
+            "key": "fxrp",
+            "bytes": 16
+          }
+        ]
+      }
+    ],
+    "global_blocks": [
+      {
+        "key": "Patt",
+        "bytes": 0
+      },
+      {
+        "key": "CAI ",
+        "bytes": 77
+      },
+      {
+        "key": "GenI",
+        "bytes": 55
+      },
+      {
+        "key": "FMsk",
+        "bytes": 12
+      },
+      {
+        "key": "cinf",
+        "bytes": 410
+      }
+    ]
+  },
+  {
+    "product": "320-sweatshirt.zip",
+    "member": "logo_template.psd",
+    "canvas": {
+      "width_px": 375,
+      "height_px": 150,
+      "channels": 4,
+      "depth_bits": 8,
+      "color_mode": 3,
+      "psd_version": 1
+    },
+    "resources": [
+      {
+        "id": 1028,
+        "name": "",
+        "bytes": 15
+      },
+      {
+        "id": 1061,
+        "name": "",
+        "bytes": 16
+      },
+      {
+        "id": 1060,
+        "name": "",
+        "bytes": 15057
+      },
+      {
+        "id": 1082,
+        "name": "",
+        "bytes": 229
+      },
+      {
+        "id": 1083,
+        "name": "",
+        "bytes": 557
+      },
+      {
+        "id": 1005,
+        "name": "",
+        "bytes": 16
+      },
+      {
+        "id": 1062,
+        "name": "",
+        "bytes": 14
+      },
+      {
+        "id": 1006,
+        "name": "",
+        "bytes": 13
+      },
+      {
+        "id": 1045,
+        "name": "",
+        "bytes": 30
+      },
+      {
+        "id": 1077,
+        "name": "",
+        "bytes": 17
+      },
+      {
+        "id": 1053,
+        "name": "",
+        "bytes": 4
+      },
+      {
+        "id": 1010,
+        "name": "",
+        "bytes": 10
+      },
+      {
+        "id": 1037,
+        "name": "",
+        "bytes": 4
+      },
+      {
+        "id": 1049,
+        "name": "",
+        "bytes": 4
+      },
+      {
+        "id": 1011,
+        "name": "",
+        "bytes": 9
+      },
+      {
+        "id": 10000,
+        "name": "",
+        "bytes": 10
+      },
+      {
+        "id": 1013,
+        "name": "",
+        "bytes": 72
+      },
+      {
+        "id": 1016,
+        "name": "",
+        "bytes": 112
+      },
+      {
+        "id": 1024,
+        "name": "",
+        "bytes": 2
+      },
+      {
+        "id": 1026,
+        "name": "",
+        "bytes": 8
+      },
+      {
+        "id": 1072,
+        "name": "",
+        "bytes": 4
+      },
+      {
+        "id": 1069,
+        "name": "",
+        "bytes": 6
+      },
+      {
+        "id": 1032,
+        "name": "",
+        "bytes": 16,
+        "grid_version": 1,
+        "ruler_guide_count": 0
+      },
+      {
+        "id": 1092,
+        "name": "",
+        "bytes": 16
+      },
+      {
+        "id": 1054,
+        "name": "",
+        "bytes": 4
+      },
+      {
+        "id": 1050,
+        "name": "",
+        "bytes": 847
+      },
+      {
+        "id": 1064,
+        "name": "",
+        "bytes": 12
+      },
+      {
+        "id": 1039,
+        "name": "",
+        "bytes": 3144
+      },
+      {
+        "id": 1044,
+        "name": "",
+        "bytes": 4
+      },
+      {
+        "id": 1036,
+        "name": "",
+        "bytes": 4264
+      },
+      {
+        "id": 1057,
+        "name": "",
+        "bytes": 87
+      },
+      {
+        "id": 1058,
+        "name": "",
+        "bytes": 306
+      }
+    ],
+    "layers": [
+      {
+        "name": "Your artwork here",
+        "bounds": {
+          "left": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "width": 0,
+          "height": 0
+        },
+        "opacity": 255,
+        "flags": 8,
+        "blend_mode": "norm",
+        "channel_count": 4,
+        "blocks": [
+          {
+            "key": "luni",
+            "bytes": 40
+          },
+          {
+            "key": "lyid",
+            "bytes": 4
+          },
+          {
+            "key": "clbl",
+            "bytes": 4
+          },
+          {
+            "key": "infx",
+            "bytes": 4
+          },
+          {
+            "key": "knko",
+            "bytes": 4
+          },
+          {
+            "key": "lspf",
+            "bytes": 4
+          },
+          {
+            "key": "lclr",
+            "bytes": 8
+          },
+          {
+            "key": "shmd",
+            "bytes": 72
+          },
+          {
+            "key": "fxrp",
+            "bytes": 16
+          }
+        ]
+      },
+      {
+        "name": "</Layer group>",
+        "bounds": {
+          "left": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "width": 0,
+          "height": 0
+        },
+        "opacity": 255,
+        "flags": 24,
+        "blend_mode": "norm",
+        "channel_count": 4,
+        "blocks": [
+          {
+            "key": "luni",
+            "bytes": 32
+          },
+          {
+            "key": "lnsr",
+            "bytes": 4
+          },
+          {
+            "key": "lyid",
+            "bytes": 4
+          },
+          {
+            "key": "lsct",
+            "bytes": 4
+          },
+          {
+            "key": "lspf",
+            "bytes": 4
+          },
+          {
+            "key": "lclr",
+            "bytes": 8
+          },
+          {
+            "key": "shmd",
+            "bytes": 72
+          },
+          {
+            "key": "fxrp",
+            "bytes": 16
+          }
+        ]
+      },
+      {
+        "name": "Guide",
+        "bounds": {
+          "left": 0,
+          "top": 1,
+          "right": 377,
+          "bottom": 149,
+          "width": 377,
+          "height": 148
+        },
+        "opacity": 255,
+        "flags": 8,
+        "blend_mode": "norm",
+        "channel_count": 4,
+        "blocks": [
+          {
+            "key": "luni",
+            "bytes": 16
+          },
+          {
+            "key": "lyid",
+            "bytes": 4
+          },
+          {
+            "key": "clbl",
+            "bytes": 4
+          },
+          {
+            "key": "infx",
+            "bytes": 4
+          },
+          {
+            "key": "knko",
+            "bytes": 4
+          },
+          {
+            "key": "lspf",
+            "bytes": 4
+          },
+          {
+            "key": "lclr",
+            "bytes": 8
+          },
+          {
+            "key": "shmd",
+            "bytes": 72
+          },
+          {
+            "key": "fxrp",
+            "bytes": 16
+          }
+        ]
+      },
+      {
+        "name": "Guide",
+        "bounds": {
+          "left": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "width": 0,
+          "height": 0
+        },
+        "opacity": 255,
+        "flags": 24,
+        "blend_mode": "norm",
+        "channel_count": 4,
+        "blocks": [
+          {
+            "key": "luni",
+            "bytes": 16
+          },
+          {
+            "key": "lyid",
+            "bytes": 4
+          },
+          {
+            "key": "lsct",
+            "bytes": 16
+          },
+          {
+            "key": "lspf",
+            "bytes": 4
+          },
+          {
+            "key": "lclr",
+            "bytes": 8
+          },
+          {
+            "key": "shmd",
+            "bytes": 72
+          },
+          {
+            "key": "fxrp",
+            "bytes": 16
+          }
+        ]
+      }
+    ],
+    "global_blocks": [
+      {
+        "key": "Patt",
+        "bytes": 0
+      },
+      {
+        "key": "CAI ",
+        "bytes": 77
+      },
+      {
+        "key": "GenI",
+        "bytes": 55
+      },
+      {
+        "key": "FMsk",
+        "bytes": 12
+      },
+      {
+        "key": "cinf",
+        "bytes": 410
+      }
+    ]
+  },
+  {
+    "product": "388-hoodie.zip",
+    "member": "hoodie_back_template.psd",
+    "canvas": {
+      "width_px": 6000,
+      "height_px": 6000,
+      "channels": 4,
+      "depth_bits": 8,
+      "color_mode": 3,
+      "psd_version": 1
+    },
+    "resources": [
+      {
+        "id": 1028,
+        "name": "",
+        "bytes": 15
+      },
+      {
+        "id": 1061,
+        "name": "",
+        "bytes": 16
+      },
+      {
+        "id": 1060,
+        "name": "",
+        "bytes": 14851
+      },
+      {
+        "id": 1082,
+        "name": "",
+        "bytes": 229
+      },
+      {
+        "id": 1083,
+        "name": "",
+        "bytes": 557
+      },
+      {
+        "id": 1005,
+        "name": "",
+        "bytes": 16
+      },
+      {
+        "id": 1062,
+        "name": "",
+        "bytes": 14
+      },
+      {
+        "id": 1006,
+        "name": "",
+        "bytes": 13
+      },
+      {
+        "id": 1045,
+        "name": "",
+        "bytes": 30
+      },
+      {
+        "id": 1077,
+        "name": "",
+        "bytes": 17
+      },
+      {
+        "id": 1053,
+        "name": "",
+        "bytes": 4
+      },
+      {
+        "id": 1010,
+        "name": "",
+        "bytes": 10
+      },
+      {
+        "id": 1037,
+        "name": "",
+        "bytes": 4
+      },
+      {
+        "id": 1049,
+        "name": "",
+        "bytes": 4
+      },
+      {
+        "id": 1011,
+        "name": "",
+        "bytes": 9
+      },
+      {
+        "id": 10000,
+        "name": "",
+        "bytes": 10
+      },
+      {
+        "id": 1013,
+        "name": "",
+        "bytes": 72
+      },
+      {
+        "id": 1016,
+        "name": "",
+        "bytes": 112
+      },
+      {
+        "id": 1024,
+        "name": "",
+        "bytes": 2
+      },
+      {
+        "id": 1026,
+        "name": "",
+        "bytes": 8
+      },
+      {
+        "id": 1072,
+        "name": "",
+        "bytes": 4
+      },
+      {
+        "id": 1069,
+        "name": "",
+        "bytes": 6
+      },
+      {
+        "id": 1032,
+        "name": "",
+        "bytes": 16,
+        "grid_version": 1,
+        "ruler_guide_count": 0
+      },
+      {
+        "id": 1092,
+        "name": "",
+        "bytes": 16
+      },
+      {
+        "id": 1054,
+        "name": "",
+        "bytes": 4
+      },
+      {
+        "id": 1050,
+        "name": "",
+        "bytes": 861
+      },
+      {
+        "id": 1064,
+        "name": "",
+        "bytes": 12
+      },
+      {
+        "id": 1039,
+        "name": "",
+        "bytes": 3144
+      },
+      {
+        "id": 1044,
+        "name": "",
+        "bytes": 4
+      },
+      {
+        "id": 1036,
+        "name": "",
+        "bytes": 2716
+      },
+      {
+        "id": 1057,
+        "name": "",
+        "bytes": 87
+      },
+      {
+        "id": 1058,
+        "name": "",
+        "bytes": 306
+      }
+    ],
+    "layers": [
+      {
+        "name": "Place your artwork here",
+        "bounds": {
+          "left": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "width": 0,
+          "height": 0
+        },
+        "opacity": 255,
+        "flags": 8,
+        "blend_mode": "norm",
+        "channel_count": 4,
+        "blocks": [
+          {
+            "key": "luni",
+            "bytes": 52
+          },
+          {
+            "key": "lyid",
+            "bytes": 4
+          },
+          {
+            "key": "clbl",
+            "bytes": 4
+          },
+          {
+            "key": "infx",
+            "bytes": 4
+          },
+          {
+            "key": "knko",
+            "bytes": 4
+          },
+          {
+            "key": "lspf",
+            "bytes": 4
+          },
+          {
+            "key": "lclr",
+            "bytes": 8
+          },
+          {
+            "key": "shmd",
+            "bytes": 72
+          },
+          {
+            "key": "fxrp",
+            "bytes": 16
+          }
+        ]
+      },
+      {
+        "name": "</Layer group>",
+        "bounds": {
+          "left": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "width": 0,
+          "height": 0
+        },
+        "opacity": 255,
+        "flags": 24,
+        "blend_mode": "norm",
+        "channel_count": 4,
+        "blocks": [
+          {
+            "key": "luni",
+            "bytes": 32
+          },
+          {
+            "key": "lnsr",
+            "bytes": 4
+          },
+          {
+            "key": "lyid",
+            "bytes": 4
+          },
+          {
+            "key": "lsct",
+            "bytes": 4
+          },
+          {
+            "key": "lspf",
+            "bytes": 4
+          },
+          {
+            "key": "lclr",
+            "bytes": 8
+          },
+          {
+            "key": "shmd",
+            "bytes": 72
+          },
+          {
+            "key": "fxrp",
+            "bytes": 16
+          }
+        ]
+      },
+      {
+        "name": "Guide",
+        "bounds": {
+          "left": 0,
+          "top": 0,
+          "right": 6000,
+          "bottom": 6000,
+          "width": 6000,
+          "height": 6000
+        },
+        "opacity": 255,
+        "flags": 8,
+        "blend_mode": "norm",
+        "channel_count": 4,
+        "blocks": [
+          {
+            "key": "luni",
+            "bytes": 16
+          },
+          {
+            "key": "lyid",
+            "bytes": 4
+          },
+          {
+            "key": "clbl",
+            "bytes": 4
+          },
+          {
+            "key": "infx",
+            "bytes": 4
+          },
+          {
+            "key": "knko",
+            "bytes": 4
+          },
+          {
+            "key": "lspf",
+            "bytes": 4
+          },
+          {
+            "key": "lclr",
+            "bytes": 8
+          },
+          {
+            "key": "shmd",
+            "bytes": 72
+          },
+          {
+            "key": "fxrp",
+            "bytes": 16
+          }
+        ]
+      },
+      {
+        "name": "Instructions (TURN OFF)",
+        "bounds": {
+          "left": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "width": 0,
+          "height": 0
+        },
+        "opacity": 255,
+        "flags": 24,
+        "blend_mode": "norm",
+        "channel_count": 4,
+        "blocks": [
+          {
+            "key": "luni",
+            "bytes": 52
+          },
+          {
+            "key": "lyid",
+            "bytes": 4
+          },
+          {
+            "key": "lsct",
+            "bytes": 16
+          },
+          {
+            "key": "lspf",
+            "bytes": 4
+          },
+          {
+            "key": "lclr",
+            "bytes": 8
+          },
+          {
+            "key": "shmd",
+            "bytes": 72
+          },
+          {
+            "key": "fxrp",
+            "bytes": 16
+          }
+        ]
+      }
+    ],
+    "global_blocks": [
+      {
+        "key": "Patt",
+        "bytes": 0
+      },
+      {
+        "key": "FMsk",
+        "bytes": 12
+      },
+      {
+        "key": "cinf",
+        "bytes": 499
+      }
+    ]
+  },
+  {
+    "product": "388-hoodie.zip",
+    "member": "hoodie_front_pocket_template.psd",
+    "canvas": {
+      "width_px": 6000,
+      "height_px": 6000,
+      "channels": 4,
+      "depth_bits": 8,
+      "color_mode": 3,
+      "psd_version": 1
+    },
+    "resources": [
+      {
+        "id": 1028,
+        "name": "",
+        "bytes": 15
+      },
+      {
+        "id": 1061,
+        "name": "",
+        "bytes": 16
+      },
+      {
+        "id": 1060,
+        "name": "",
+        "bytes": 14851
+      },
+      {
+        "id": 1082,
+        "name": "",
+        "bytes": 229
+      },
+      {
+        "id": 1083,
+        "name": "",
+        "bytes": 557
+      },
+      {
+        "id": 1005,
+        "name": "",
+        "bytes": 16
+      },
+      {
+        "id": 1062,
+        "name": "",
+        "bytes": 14
+      },
+      {
+        "id": 1006,
+        "name": "",
+        "bytes": 13
+      },
+      {
+        "id": 1045,
+        "name": "",
+        "bytes": 30
+      },
+      {
+        "id": 1077,
+        "name": "",
+        "bytes": 17
+      },
+      {
+        "id": 1053,
+        "name": "",
+        "bytes": 4
+      },
+      {
+        "id": 1010,
+        "name": "",
+        "bytes": 10
+      },
+      {
+        "id": 1037,
+        "name": "",
+        "bytes": 4
+      },
+      {
+        "id": 1049,
+        "name": "",
+        "bytes": 4
+      },
+      {
+        "id": 1011,
+        "name": "",
+        "bytes": 9
+      },
+      {
+        "id": 10000,
+        "name": "",
+        "bytes": 10
+      },
+      {
+        "id": 1013,
+        "name": "",
+        "bytes": 72
+      },
+      {
+        "id": 1016,
+        "name": "",
+        "bytes": 112
+      },
+      {
+        "id": 1024,
+        "name": "",
+        "bytes": 2
+      },
+      {
+        "id": 1026,
+        "name": "",
+        "bytes": 8
+      },
+      {
+        "id": 1072,
+        "name": "",
+        "bytes": 4
+      },
+      {
+        "id": 1069,
+        "name": "",
+        "bytes": 6
+      },
+      {
+        "id": 1032,
+        "name": "",
+        "bytes": 16,
+        "grid_version": 1,
+        "ruler_guide_count": 0
+      },
+      {
+        "id": 1092,
+        "name": "",
+        "bytes": 16
+      },
+      {
+        "id": 1054,
+        "name": "",
+        "bytes": 4
+      },
+      {
+        "id": 1050,
+        "name": "",
+        "bytes": 875
+      },
+      {
+        "id": 1064,
+        "name": "",
+        "bytes": 12
+      },
+      {
+        "id": 1039,
+        "name": "",
+        "bytes": 3144
+      },
+      {
+        "id": 1044,
+        "name": "",
+        "bytes": 4
+      },
+      {
+        "id": 1036,
+        "name": "",
+        "bytes": 2050
+      },
+      {
+        "id": 1057,
+        "name": "",
+        "bytes": 87
+      },
+      {
+        "id": 1058,
+        "name": "",
+        "bytes": 306
+      }
+    ],
+    "layers": [
+      {
+        "name": "Place your artwork here",
+        "bounds": {
+          "left": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "width": 0,
+          "height": 0
+        },
+        "opacity": 255,
+        "flags": 8,
+        "blend_mode": "norm",
+        "channel_count": 4,
+        "blocks": [
+          {
+            "key": "luni",
+            "bytes": 52
+          },
+          {
+            "key": "lyid",
+            "bytes": 4
+          },
+          {
+            "key": "clbl",
+            "bytes": 4
+          },
+          {
+            "key": "infx",
+            "bytes": 4
+          },
+          {
+            "key": "knko",
+            "bytes": 4
+          },
+          {
+            "key": "lspf",
+            "bytes": 4
+          },
+          {
+            "key": "lclr",
+            "bytes": 8
+          },
+          {
+            "key": "shmd",
+            "bytes": 72
+          },
+          {
+            "key": "fxrp",
+            "bytes": 16
+          }
+        ]
+      },
+      {
+        "name": "</Layer group>",
+        "bounds": {
+          "left": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "width": 0,
+          "height": 0
+        },
+        "opacity": 255,
+        "flags": 24,
+        "blend_mode": "norm",
+        "channel_count": 4,
+        "blocks": [
+          {
+            "key": "luni",
+            "bytes": 32
+          },
+          {
+            "key": "lnsr",
+            "bytes": 4
+          },
+          {
+            "key": "lyid",
+            "bytes": 4
+          },
+          {
+            "key": "lsct",
+            "bytes": 4
+          },
+          {
+            "key": "lspf",
+            "bytes": 4
+          },
+          {
+            "key": "lclr",
+            "bytes": 8
+          },
+          {
+            "key": "shmd",
+            "bytes": 72
+          },
+          {
+            "key": "fxrp",
+            "bytes": 16
+          }
+        ]
+      },
+      {
+        "name": "Guide",
+        "bounds": {
+          "left": 0,
+          "top": 0,
+          "right": 6000,
+          "bottom": 6000,
+          "width": 6000,
+          "height": 6000
+        },
+        "opacity": 255,
+        "flags": 8,
+        "blend_mode": "norm",
+        "channel_count": 4,
+        "blocks": [
+          {
+            "key": "luni",
+            "bytes": 16
+          },
+          {
+            "key": "lyid",
+            "bytes": 4
+          },
+          {
+            "key": "clbl",
+            "bytes": 4
+          },
+          {
+            "key": "infx",
+            "bytes": 4
+          },
+          {
+            "key": "knko",
+            "bytes": 4
+          },
+          {
+            "key": "lspf",
+            "bytes": 4
+          },
+          {
+            "key": "lclr",
+            "bytes": 8
+          },
+          {
+            "key": "shmd",
+            "bytes": 72
+          },
+          {
+            "key": "fxrp",
+            "bytes": 16
+          }
+        ]
+      },
+      {
+        "name": "Instructions (TURN OFF)",
+        "bounds": {
+          "left": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "width": 0,
+          "height": 0
+        },
+        "opacity": 255,
+        "flags": 24,
+        "blend_mode": "norm",
+        "channel_count": 4,
+        "blocks": [
+          {
+            "key": "luni",
+            "bytes": 52
+          },
+          {
+            "key": "lyid",
+            "bytes": 4
+          },
+          {
+            "key": "lsct",
+            "bytes": 16
+          },
+          {
+            "key": "lspf",
+            "bytes": 4
+          },
+          {
+            "key": "lclr",
+            "bytes": 8
+          },
+          {
+            "key": "shmd",
+            "bytes": 72
+          },
+          {
+            "key": "fxrp",
+            "bytes": 16
+          }
+        ]
+      }
+    ],
+    "global_blocks": [
+      {
+        "key": "Patt",
+        "bytes": 0
+      },
+      {
+        "key": "FMsk",
+        "bytes": 12
+      },
+      {
+        "key": "cinf",
+        "bytes": 499
+      }
+    ]
+  },
+  {
+    "product": "388-hoodie.zip",
+    "member": "hoodie_front_template.psd",
+    "canvas": {
+      "width_px": 6000,
+      "height_px": 6000,
+      "channels": 4,
+      "depth_bits": 8,
+      "color_mode": 3,
+      "psd_version": 1
+    },
+    "resources": [
+      {
+        "id": 1028,
+        "name": "",
+        "bytes": 15
+      },
+      {
+        "id": 1061,
+        "name": "",
+        "bytes": 16
+      },
+      {
+        "id": 1060,
+        "name": "",
+        "bytes": 14851
+      },
+      {
+        "id": 1082,
+        "name": "",
+        "bytes": 229
+      },
+      {
+        "id": 1083,
+        "name": "",
+        "bytes": 557
+      },
+      {
+        "id": 1005,
+        "name": "",
+        "bytes": 16
+      },
+      {
+        "id": 1062,
+        "name": "",
+        "bytes": 14
+      },
+      {
+        "id": 1006,
+        "name": "",
+        "bytes": 13
+      },
+      {
+        "id": 1045,
+        "name": "",
+        "bytes": 30
+      },
+      {
+        "id": 1077,
+        "name": "",
+        "bytes": 17
+      },
+      {
+        "id": 1053,
+        "name": "",
+        "bytes": 4
+      },
+      {
+        "id": 1010,
+        "name": "",
+        "bytes": 10
+      },
+      {
+        "id": 1037,
+        "name": "",
+        "bytes": 4
+      },
+      {
+        "id": 1049,
+        "name": "",
+        "bytes": 4
+      },
+      {
+        "id": 1011,
+        "name": "",
+        "bytes": 9
+      },
+      {
+        "id": 10000,
+        "name": "",
+        "bytes": 10
+      },
+      {
+        "id": 1013,
+        "name": "",
+        "bytes": 72
+      },
+      {
+        "id": 1016,
+        "name": "",
+        "bytes": 112
+      },
+      {
+        "id": 1024,
+        "name": "",
+        "bytes": 2
+      },
+      {
+        "id": 1026,
+        "name": "",
+        "bytes": 8
+      },
+      {
+        "id": 1072,
+        "name": "",
+        "bytes": 4
+      },
+      {
+        "id": 1069,
+        "name": "",
+        "bytes": 6
+      },
+      {
+        "id": 1032,
+        "name": "",
+        "bytes": 16,
+        "grid_version": 1,
+        "ruler_guide_count": 0
+      },
+      {
+        "id": 1092,
+        "name": "",
+        "bytes": 16
+      },
+      {
+        "id": 1054,
+        "name": "",
+        "bytes": 4
+      },
+      {
+        "id": 1050,
+        "name": "",
+        "bytes": 863
+      },
+      {
+        "id": 1064,
+        "name": "",
+        "bytes": 12
+      },
+      {
+        "id": 1039,
+        "name": "",
+        "bytes": 3144
+      },
+      {
+        "id": 1044,
+        "name": "",
+        "bytes": 4
+      },
+      {
+        "id": 1036,
+        "name": "",
+        "bytes": 2814
+      },
+      {
+        "id": 1057,
+        "name": "",
+        "bytes": 87
+      },
+      {
+        "id": 1058,
+        "name": "",
+        "bytes": 306
+      }
+    ],
+    "layers": [
+      {
+        "name": "Place your artwork here",
+        "bounds": {
+          "left": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "width": 0,
+          "height": 0
+        },
+        "opacity": 255,
+        "flags": 8,
+        "blend_mode": "norm",
+        "channel_count": 4,
+        "blocks": [
+          {
+            "key": "luni",
+            "bytes": 52
+          },
+          {
+            "key": "lyid",
+            "bytes": 4
+          },
+          {
+            "key": "clbl",
+            "bytes": 4
+          },
+          {
+            "key": "infx",
+            "bytes": 4
+          },
+          {
+            "key": "knko",
+            "bytes": 4
+          },
+          {
+            "key": "lspf",
+            "bytes": 4
+          },
+          {
+            "key": "lclr",
+            "bytes": 8
+          },
+          {
+            "key": "shmd",
+            "bytes": 72
+          },
+          {
+            "key": "fxrp",
+            "bytes": 16
+          }
+        ]
+      },
+      {
+        "name": "</Layer group>",
+        "bounds": {
+          "left": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "width": 0,
+          "height": 0
+        },
+        "opacity": 255,
+        "flags": 24,
+        "blend_mode": "norm",
+        "channel_count": 4,
+        "blocks": [
+          {
+            "key": "luni",
+            "bytes": 32
+          },
+          {
+            "key": "lnsr",
+            "bytes": 4
+          },
+          {
+            "key": "lyid",
+            "bytes": 4
+          },
+          {
+            "key": "lsct",
+            "bytes": 4
+          },
+          {
+            "key": "lspf",
+            "bytes": 4
+          },
+          {
+            "key": "lclr",
+            "bytes": 8
+          },
+          {
+            "key": "shmd",
+            "bytes": 72
+          },
+          {
+            "key": "fxrp",
+            "bytes": 16
+          }
+        ]
+      },
+      {
+        "name": "Guide",
+        "bounds": {
+          "left": 0,
+          "top": 0,
+          "right": 6000,
+          "bottom": 6000,
+          "width": 6000,
+          "height": 6000
+        },
+        "opacity": 255,
+        "flags": 8,
+        "blend_mode": "norm",
+        "channel_count": 4,
+        "blocks": [
+          {
+            "key": "luni",
+            "bytes": 16
+          },
+          {
+            "key": "lyid",
+            "bytes": 4
+          },
+          {
+            "key": "clbl",
+            "bytes": 4
+          },
+          {
+            "key": "infx",
+            "bytes": 4
+          },
+          {
+            "key": "knko",
+            "bytes": 4
+          },
+          {
+            "key": "lspf",
+            "bytes": 4
+          },
+          {
+            "key": "lclr",
+            "bytes": 8
+          },
+          {
+            "key": "shmd",
+            "bytes": 72
+          },
+          {
+            "key": "fxrp",
+            "bytes": 16
+          }
+        ]
+      },
+      {
+        "name": "Instructions (TURN OFF)",
+        "bounds": {
+          "left": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "width": 0,
+          "height": 0
+        },
+        "opacity": 255,
+        "flags": 24,
+        "blend_mode": "norm",
+        "channel_count": 4,
+        "blocks": [
+          {
+            "key": "luni",
+            "bytes": 52
+          },
+          {
+            "key": "lyid",
+            "bytes": 4
+          },
+          {
+            "key": "lsct",
+            "bytes": 16
+          },
+          {
+            "key": "lspf",
+            "bytes": 4
+          },
+          {
+            "key": "lclr",
+            "bytes": 8
+          },
+          {
+            "key": "shmd",
+            "bytes": 72
+          },
+          {
+            "key": "fxrp",
+            "bytes": 16
+          }
+        ]
+      }
+    ],
+    "global_blocks": [
+      {
+        "key": "Patt",
+        "bytes": 0
+      },
+      {
+        "key": "CAI ",
+        "bytes": 77
+      },
+      {
+        "key": "GenI",
+        "bytes": 55
+      },
+      {
+        "key": "FMsk",
+        "bytes": 12
+      },
+      {
+        "key": "cinf",
+        "bytes": 410
+      }
+    ]
+  },
+  {
+    "product": "388-hoodie.zip",
+    "member": "hoodie_hood_template.psd",
+    "canvas": {
+      "width_px": 6000,
+      "height_px": 6000,
+      "channels": 4,
+      "depth_bits": 8,
+      "color_mode": 3,
+      "psd_version": 1
+    },
+    "resources": [
+      {
+        "id": 1028,
+        "name": "",
+        "bytes": 15
+      },
+      {
+        "id": 1061,
+        "name": "",
+        "bytes": 16
+      },
+      {
+        "id": 1060,
+        "name": "",
+        "bytes": 14851
+      },
+      {
+        "id": 1082,
+        "name": "",
+        "bytes": 229
+      },
+      {
+        "id": 1083,
+        "name": "",
+        "bytes": 557
+      },
+      {
+        "id": 1005,
+        "name": "",
+        "bytes": 16
+      },
+      {
+        "id": 1062,
+        "name": "",
+        "bytes": 14
+      },
+      {
+        "id": 1006,
+        "name": "",
+        "bytes": 13
+      },
+      {
+        "id": 1045,
+        "name": "",
+        "bytes": 30
+      },
+      {
+        "id": 1077,
+        "name": "",
+        "bytes": 17
+      },
+      {
+        "id": 1053,
+        "name": "",
+        "bytes": 4
+      },
+      {
+        "id": 1037,
+        "name": "",
+        "bytes": 4
+      },
+      {
+        "id": 1049,
+        "name": "",
+        "bytes": 4
+      },
+      {
+        "id": 1011,
+        "name": "",
+        "bytes": 9
+      },
+      {
+        "id": 10000,
+        "name": "",
+        "bytes": 10
+      },
+      {
+        "id": 1013,
+        "name": "",
+        "bytes": 72
+      },
+      {
+        "id": 1016,
+        "name": "",
+        "bytes": 112
+      },
+      {
+        "id": 1024,
+        "name": "",
+        "bytes": 2
+      },
+      {
+        "id": 1026,
+        "name": "",
+        "bytes": 8
+      },
+      {
+        "id": 1072,
+        "name": "",
+        "bytes": 4
+      },
+      {
+        "id": 1069,
+        "name": "",
+        "bytes": 6
+      },
+      {
+        "id": 1032,
+        "name": "",
+        "bytes": 16,
+        "grid_version": 1,
+        "ruler_guide_count": 0
+      },
+      {
+        "id": 1092,
+        "name": "",
+        "bytes": 16
+      },
+      {
+        "id": 1054,
+        "name": "",
+        "bytes": 4
+      },
+      {
+        "id": 1050,
+        "name": "",
+        "bytes": 877
+      },
+      {
+        "id": 1064,
+        "name": "",
+        "bytes": 12
+      },
+      {
+        "id": 1039,
+        "name": "",
+        "bytes": 3144
+      },
+      {
+        "id": 1044,
+        "name": "",
+        "bytes": 4
+      },
+      {
+        "id": 1036,
+        "name": "",
+        "bytes": 3296
+      },
+      {
+        "id": 1057,
+        "name": "",
+        "bytes": 87
+      },
+      {
+        "id": 1058,
+        "name": "",
+        "bytes": 306
+      }
+    ],
+    "layers": [
+      {
+        "name": "Place your artwork here",
+        "bounds": {
+          "left": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "width": 0,
+          "height": 0
+        },
+        "opacity": 255,
+        "flags": 8,
+        "blend_mode": "norm",
+        "channel_count": 4,
+        "blocks": [
+          {
+            "key": "luni",
+            "bytes": 52
+          },
+          {
+            "key": "lyid",
+            "bytes": 4
+          },
+          {
+            "key": "clbl",
+            "bytes": 4
+          },
+          {
+            "key": "infx",
+            "bytes": 4
+          },
+          {
+            "key": "knko",
+            "bytes": 4
+          },
+          {
+            "key": "lspf",
+            "bytes": 4
+          },
+          {
+            "key": "lclr",
+            "bytes": 8
+          },
+          {
+            "key": "shmd",
+            "bytes": 72
+          },
+          {
+            "key": "fxrp",
+            "bytes": 16
+          }
+        ]
+      },
+      {
+        "name": "</Layer group>",
+        "bounds": {
+          "left": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "width": 0,
+          "height": 0
+        },
+        "opacity": 255,
+        "flags": 24,
+        "blend_mode": "norm",
+        "channel_count": 4,
+        "blocks": [
+          {
+            "key": "luni",
+            "bytes": 32
+          },
+          {
+            "key": "lnsr",
+            "bytes": 4
+          },
+          {
+            "key": "lyid",
+            "bytes": 4
+          },
+          {
+            "key": "lsct",
+            "bytes": 4
+          },
+          {
+            "key": "lspf",
+            "bytes": 4
+          },
+          {
+            "key": "lclr",
+            "bytes": 8
+          },
+          {
+            "key": "shmd",
+            "bytes": 72
+          },
+          {
+            "key": "fxrp",
+            "bytes": 16
+          }
+        ]
+      },
+      {
+        "name": "Guide",
+        "bounds": {
+          "left": 0,
+          "top": 0,
+          "right": 6000,
+          "bottom": 6000,
+          "width": 6000,
+          "height": 6000
+        },
+        "opacity": 255,
+        "flags": 8,
+        "blend_mode": "norm",
+        "channel_count": 4,
+        "blocks": [
+          {
+            "key": "luni",
+            "bytes": 16
+          },
+          {
+            "key": "lyid",
+            "bytes": 4
+          },
+          {
+            "key": "clbl",
+            "bytes": 4
+          },
+          {
+            "key": "infx",
+            "bytes": 4
+          },
+          {
+            "key": "knko",
+            "bytes": 4
+          },
+          {
+            "key": "lspf",
+            "bytes": 4
+          },
+          {
+            "key": "lclr",
+            "bytes": 8
+          },
+          {
+            "key": "shmd",
+            "bytes": 72
+          },
+          {
+            "key": "fxrp",
+            "bytes": 16
+          }
+        ]
+      },
+      {
+        "name": "Instructions (TURN OFF)",
+        "bounds": {
+          "left": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "width": 0,
+          "height": 0
+        },
+        "opacity": 255,
+        "flags": 24,
+        "blend_mode": "norm",
+        "channel_count": 4,
+        "blocks": [
+          {
+            "key": "luni",
+            "bytes": 52
+          },
+          {
+            "key": "lyid",
+            "bytes": 4
+          },
+          {
+            "key": "lsct",
+            "bytes": 16
+          },
+          {
+            "key": "lspf",
+            "bytes": 4
+          },
+          {
+            "key": "lclr",
+            "bytes": 8
+          },
+          {
+            "key": "shmd",
+            "bytes": 72
+          },
+          {
+            "key": "fxrp",
+            "bytes": 16
+          }
+        ]
+      }
+    ],
+    "global_blocks": [
+      {
+        "key": "Patt",
+        "bytes": 0
+      },
+      {
+        "key": "FMsk",
+        "bytes": 12
+      },
+      {
+        "key": "cinf",
+        "bytes": 499
+      }
+    ]
+  },
+  {
+    "product": "388-hoodie.zip",
+    "member": "hoodie_label_panel_template.psd",
+    "canvas": {
+      "width_px": 6000,
+      "height_px": 6000,
+      "channels": 4,
+      "depth_bits": 8,
+      "color_mode": 3,
+      "psd_version": 1
+    },
+    "resources": [
+      {
+        "id": 1028,
+        "name": "",
+        "bytes": 15
+      },
+      {
+        "id": 1061,
+        "name": "",
+        "bytes": 16
+      },
+      {
+        "id": 1060,
+        "name": "",
+        "bytes": 14851
+      },
+      {
+        "id": 1082,
+        "name": "",
+        "bytes": 229
+      },
+      {
+        "id": 1083,
+        "name": "",
+        "bytes": 557
+      },
+      {
+        "id": 1005,
+        "name": "",
+        "bytes": 16
+      },
+      {
+        "id": 1062,
+        "name": "",
+        "bytes": 14
+      },
+      {
+        "id": 1006,
+        "name": "",
+        "bytes": 13
+      },
+      {
+        "id": 1045,
+        "name": "",
+        "bytes": 30
+      },
+      {
+        "id": 1077,
+        "name": "",
+        "bytes": 17
+      },
+      {
+        "id": 1053,
+        "name": "",
+        "bytes": 4
+      },
+      {
+        "id": 1010,
+        "name": "",
+        "bytes": 10
+      },
+      {
+        "id": 1037,
+        "name": "",
+        "bytes": 4
+      },
+      {
+        "id": 1049,
+        "name": "",
+        "bytes": 4
+      },
+      {
+        "id": 1011,
+        "name": "",
+        "bytes": 9
+      },
+      {
+        "id": 10000,
+        "name": "",
+        "bytes": 10
+      },
+      {
+        "id": 1013,
+        "name": "",
+        "bytes": 72
+      },
+      {
+        "id": 1016,
+        "name": "",
+        "bytes": 112
+      },
+      {
+        "id": 1024,
+        "name": "",
+        "bytes": 2
+      },
+      {
+        "id": 1026,
+        "name": "",
+        "bytes": 8
+      },
+      {
+        "id": 1072,
+        "name": "",
+        "bytes": 4
+      },
+      {
+        "id": 1069,
+        "name": "",
+        "bytes": 6
+      },
+      {
+        "id": 1032,
+        "name": "",
+        "bytes": 16,
+        "grid_version": 1,
+        "ruler_guide_count": 0
+      },
+      {
+        "id": 1092,
+        "name": "",
+        "bytes": 16
+      },
+      {
+        "id": 1054,
+        "name": "",
+        "bytes": 4
+      },
+      {
+        "id": 1050,
+        "name": "",
+        "bytes": 875
+      },
+      {
+        "id": 1064,
+        "name": "",
+        "bytes": 12
+      },
+      {
+        "id": 1039,
+        "name": "",
+        "bytes": 3144
+      },
+      {
+        "id": 1044,
+        "name": "",
+        "bytes": 4
+      },
+      {
+        "id": 1036,
+        "name": "",
+        "bytes": 2347
+      },
+      {
+        "id": 1057,
+        "name": "",
+        "bytes": 87
+      },
+      {
+        "id": 1058,
+        "name": "",
+        "bytes": 306
+      }
+    ],
+    "layers": [
+      {
+        "name": "Place your artwork here",
+        "bounds": {
+          "left": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "width": 0,
+          "height": 0
+        },
+        "opacity": 255,
+        "flags": 8,
+        "blend_mode": "norm",
+        "channel_count": 4,
+        "blocks": [
+          {
+            "key": "luni",
+            "bytes": 52
+          },
+          {
+            "key": "lyid",
+            "bytes": 4
+          },
+          {
+            "key": "clbl",
+            "bytes": 4
+          },
+          {
+            "key": "infx",
+            "bytes": 4
+          },
+          {
+            "key": "knko",
+            "bytes": 4
+          },
+          {
+            "key": "lspf",
+            "bytes": 4
+          },
+          {
+            "key": "lclr",
+            "bytes": 8
+          },
+          {
+            "key": "shmd",
+            "bytes": 72
+          },
+          {
+            "key": "fxrp",
+            "bytes": 16
+          }
+        ]
+      },
+      {
+        "name": "</Layer group>",
+        "bounds": {
+          "left": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "width": 0,
+          "height": 0
+        },
+        "opacity": 255,
+        "flags": 24,
+        "blend_mode": "norm",
+        "channel_count": 4,
+        "blocks": [
+          {
+            "key": "luni",
+            "bytes": 32
+          },
+          {
+            "key": "lnsr",
+            "bytes": 4
+          },
+          {
+            "key": "lyid",
+            "bytes": 4
+          },
+          {
+            "key": "lsct",
+            "bytes": 4
+          },
+          {
+            "key": "lspf",
+            "bytes": 4
+          },
+          {
+            "key": "lclr",
+            "bytes": 8
+          },
+          {
+            "key": "shmd",
+            "bytes": 72
+          },
+          {
+            "key": "fxrp",
+            "bytes": 16
+          }
+        ]
+      },
+      {
+        "name": "Guide",
+        "bounds": {
+          "left": -2,
+          "top": -2,
+          "right": 6001,
+          "bottom": 6001,
+          "width": 6003,
+          "height": 6003
+        },
+        "opacity": 255,
+        "flags": 8,
+        "blend_mode": "norm",
+        "channel_count": 4,
+        "blocks": [
+          {
+            "key": "luni",
+            "bytes": 16
+          },
+          {
+            "key": "lyid",
+            "bytes": 4
+          },
+          {
+            "key": "clbl",
+            "bytes": 4
+          },
+          {
+            "key": "infx",
+            "bytes": 4
+          },
+          {
+            "key": "knko",
+            "bytes": 4
+          },
+          {
+            "key": "lspf",
+            "bytes": 4
+          },
+          {
+            "key": "lclr",
+            "bytes": 8
+          },
+          {
+            "key": "shmd",
+            "bytes": 72
+          },
+          {
+            "key": "fxrp",
+            "bytes": 16
+          }
+        ]
+      },
+      {
+        "name": "Instructions (TURN OFF)",
+        "bounds": {
+          "left": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "width": 0,
+          "height": 0
+        },
+        "opacity": 255,
+        "flags": 24,
+        "blend_mode": "norm",
+        "channel_count": 4,
+        "blocks": [
+          {
+            "key": "luni",
+            "bytes": 52
+          },
+          {
+            "key": "lyid",
+            "bytes": 4
+          },
+          {
+            "key": "lsct",
+            "bytes": 16
+          },
+          {
+            "key": "lspf",
+            "bytes": 4
+          },
+          {
+            "key": "lclr",
+            "bytes": 8
+          },
+          {
+            "key": "shmd",
+            "bytes": 72
+          },
+          {
+            "key": "fxrp",
+            "bytes": 16
+          }
+        ]
+      }
+    ],
+    "global_blocks": [
+      {
+        "key": "Patt",
+        "bytes": 0
+      },
+      {
+        "key": "FMsk",
+        "bytes": 12
+      },
+      {
+        "key": "cinf",
+        "bytes": 499
+      }
+    ]
+  },
+  {
+    "product": "388-hoodie.zip",
+    "member": "hoodie_left_sleeve_template.psd",
+    "canvas": {
+      "width_px": 6000,
+      "height_px": 6000,
+      "channels": 4,
+      "depth_bits": 8,
+      "color_mode": 3,
+      "psd_version": 1
+    },
+    "resources": [
+      {
+        "id": 1028,
+        "name": "",
+        "bytes": 15
+      },
+      {
+        "id": 1061,
+        "name": "",
+        "bytes": 16
+      },
+      {
+        "id": 1060,
+        "name": "",
+        "bytes": 14851
+      },
+      {
+        "id": 1082,
+        "name": "",
+        "bytes": 229
+      },
+      {
+        "id": 1083,
+        "name": "",
+        "bytes": 557
+      },
+      {
+        "id": 1005,
+        "name": "",
+        "bytes": 16
+      },
+      {
+        "id": 1062,
+        "name": "",
+        "bytes": 14
+      },
+      {
+        "id": 1006,
+        "name": "",
+        "bytes": 13
+      },
+      {
+        "id": 1045,
+        "name": "",
+        "bytes": 30
+      },
+      {
+        "id": 1077,
+        "name": "",
+        "bytes": 17
+      },
+      {
+        "id": 1053,
+        "name": "",
+        "bytes": 4
+      },
+      {
+        "id": 1010,
+        "name": "",
+        "bytes": 10
+      },
+      {
+        "id": 1037,
+        "name": "",
+        "bytes": 4
+      },
+      {
+        "id": 1049,
+        "name": "",
+        "bytes": 4
+      },
+      {
+        "id": 1011,
+        "name": "",
+        "bytes": 9
+      },
+      {
+        "id": 10000,
+        "name": "",
+        "bytes": 10
+      },
+      {
+        "id": 1013,
+        "name": "",
+        "bytes": 72
+      },
+      {
+        "id": 1016,
+        "name": "",
+        "bytes": 112
+      },
+      {
+        "id": 1024,
+        "name": "",
+        "bytes": 2
+      },
+      {
+        "id": 1026,
+        "name": "",
+        "bytes": 8
+      },
+      {
+        "id": 1072,
+        "name": "",
+        "bytes": 4
+      },
+      {
+        "id": 1069,
+        "name": "",
+        "bytes": 6
+      },
+      {
+        "id": 1032,
+        "name": "",
+        "bytes": 16,
+        "grid_version": 1,
+        "ruler_guide_count": 0
+      },
+      {
+        "id": 1092,
+        "name": "",
+        "bytes": 16
+      },
+      {
+        "id": 1054,
+        "name": "",
+        "bytes": 4
+      },
+      {
+        "id": 1050,
+        "name": "",
+        "bytes": 877
+      },
+      {
+        "id": 1064,
+        "name": "",
+        "bytes": 12
+      },
+      {
+        "id": 1039,
+        "name": "",
+        "bytes": 3144
+      },
+      {
+        "id": 1044,
+        "name": "",
+        "bytes": 4
+      },
+      {
+        "id": 1036,
+        "name": "",
+        "bytes": 2592
+      },
+      {
+        "id": 1057,
+        "name": "",
+        "bytes": 87
+      },
+      {
+        "id": 1058,
+        "name": "",
+        "bytes": 306
+      }
+    ],
+    "layers": [
+      {
+        "name": "Place your artwork here",
+        "bounds": {
+          "left": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "width": 0,
+          "height": 0
+        },
+        "opacity": 255,
+        "flags": 8,
+        "blend_mode": "norm",
+        "channel_count": 4,
+        "blocks": [
+          {
+            "key": "luni",
+            "bytes": 52
+          },
+          {
+            "key": "lyid",
+            "bytes": 4
+          },
+          {
+            "key": "clbl",
+            "bytes": 4
+          },
+          {
+            "key": "infx",
+            "bytes": 4
+          },
+          {
+            "key": "knko",
+            "bytes": 4
+          },
+          {
+            "key": "lspf",
+            "bytes": 4
+          },
+          {
+            "key": "lclr",
+            "bytes": 8
+          },
+          {
+            "key": "shmd",
+            "bytes": 72
+          },
+          {
+            "key": "fxrp",
+            "bytes": 16
+          }
+        ]
+      },
+      {
+        "name": "</Layer group>",
+        "bounds": {
+          "left": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "width": 0,
+          "height": 0
+        },
+        "opacity": 255,
+        "flags": 24,
+        "blend_mode": "norm",
+        "channel_count": 4,
+        "blocks": [
+          {
+            "key": "luni",
+            "bytes": 32
+          },
+          {
+            "key": "lnsr",
+            "bytes": 4
+          },
+          {
+            "key": "lyid",
+            "bytes": 4
+          },
+          {
+            "key": "lsct",
+            "bytes": 4
+          },
+          {
+            "key": "lspf",
+            "bytes": 4
+          },
+          {
+            "key": "lclr",
+            "bytes": 8
+          },
+          {
+            "key": "shmd",
+            "bytes": 72
+          },
+          {
+            "key": "fxrp",
+            "bytes": 16
+          }
+        ]
+      },
+      {
+        "name": "Guide",
+        "bounds": {
+          "left": 0,
+          "top": 0,
+          "right": 6000,
+          "bottom": 6000,
+          "width": 6000,
+          "height": 6000
+        },
+        "opacity": 255,
+        "flags": 8,
+        "blend_mode": "norm",
+        "channel_count": 4,
+        "blocks": [
+          {
+            "key": "luni",
+            "bytes": 16
+          },
+          {
+            "key": "lyid",
+            "bytes": 4
+          },
+          {
+            "key": "clbl",
+            "bytes": 4
+          },
+          {
+            "key": "infx",
+            "bytes": 4
+          },
+          {
+            "key": "knko",
+            "bytes": 4
+          },
+          {
+            "key": "lspf",
+            "bytes": 4
+          },
+          {
+            "key": "lclr",
+            "bytes": 8
+          },
+          {
+            "key": "shmd",
+            "bytes": 72
+          },
+          {
+            "key": "fxrp",
+            "bytes": 16
+          }
+        ]
+      },
+      {
+        "name": "Instructions (TURN OFF)",
+        "bounds": {
+          "left": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "width": 0,
+          "height": 0
+        },
+        "opacity": 255,
+        "flags": 24,
+        "blend_mode": "norm",
+        "channel_count": 4,
+        "blocks": [
+          {
+            "key": "luni",
+            "bytes": 52
+          },
+          {
+            "key": "lyid",
+            "bytes": 4
+          },
+          {
+            "key": "lsct",
+            "bytes": 16
+          },
+          {
+            "key": "lspf",
+            "bytes": 4
+          },
+          {
+            "key": "lclr",
+            "bytes": 8
+          },
+          {
+            "key": "shmd",
+            "bytes": 72
+          },
+          {
+            "key": "fxrp",
+            "bytes": 16
+          }
+        ]
+      }
+    ],
+    "global_blocks": [
+      {
+        "key": "Patt",
+        "bytes": 0
+      },
+      {
+        "key": "FMsk",
+        "bytes": 12
+      },
+      {
+        "key": "cinf",
+        "bytes": 499
+      }
+    ]
+  },
+  {
+    "product": "388-hoodie.zip",
+    "member": "hoodie_right_sleeve_template.psd",
+    "canvas": {
+      "width_px": 6000,
+      "height_px": 6000,
+      "channels": 4,
+      "depth_bits": 8,
+      "color_mode": 3,
+      "psd_version": 1
+    },
+    "resources": [
+      {
+        "id": 1028,
+        "name": "",
+        "bytes": 15
+      },
+      {
+        "id": 1061,
+        "name": "",
+        "bytes": 16
+      },
+      {
+        "id": 1060,
+        "name": "",
+        "bytes": 14851
+      },
+      {
+        "id": 1082,
+        "name": "",
+        "bytes": 229
+      },
+      {
+        "id": 1083,
+        "name": "",
+        "bytes": 557
+      },
+      {
+        "id": 1005,
+        "name": "",
+        "bytes": 16
+      },
+      {
+        "id": 1062,
+        "name": "",
+        "bytes": 14
+      },
+      {
+        "id": 1006,
+        "name": "",
+        "bytes": 13
+      },
+      {
+        "id": 1045,
+        "name": "",
+        "bytes": 30
+      },
+      {
+        "id": 1077,
+        "name": "",
+        "bytes": 17
+      },
+      {
+        "id": 1053,
+        "name": "",
+        "bytes": 4
+      },
+      {
+        "id": 1010,
+        "name": "",
+        "bytes": 10
+      },
+      {
+        "id": 1037,
+        "name": "",
+        "bytes": 4
+      },
+      {
+        "id": 1049,
+        "name": "",
+        "bytes": 4
+      },
+      {
+        "id": 1011,
+        "name": "",
+        "bytes": 9
+      },
+      {
+        "id": 10000,
+        "name": "",
+        "bytes": 10
+      },
+      {
+        "id": 1013,
+        "name": "",
+        "bytes": 72
+      },
+      {
+        "id": 1016,
+        "name": "",
+        "bytes": 112
+      },
+      {
+        "id": 1024,
+        "name": "",
+        "bytes": 2
+      },
+      {
+        "id": 1026,
+        "name": "",
+        "bytes": 8
+      },
+      {
+        "id": 1072,
+        "name": "",
+        "bytes": 4
+      },
+      {
+        "id": 1069,
+        "name": "",
+        "bytes": 6
+      },
+      {
+        "id": 1032,
+        "name": "",
+        "bytes": 16,
+        "grid_version": 1,
+        "ruler_guide_count": 0
+      },
+      {
+        "id": 1092,
+        "name": "",
+        "bytes": 16
+      },
+      {
+        "id": 1054,
+        "name": "",
+        "bytes": 4
+      },
+      {
+        "id": 1050,
+        "name": "",
+        "bytes": 863
+      },
+      {
+        "id": 1064,
+        "name": "",
+        "bytes": 12
+      },
+      {
+        "id": 1039,
+        "name": "",
+        "bytes": 3144
+      },
+      {
+        "id": 1044,
+        "name": "",
+        "bytes": 4
+      },
+      {
+        "id": 1036,
+        "name": "",
+        "bytes": 2611
+      },
+      {
+        "id": 1057,
+        "name": "",
+        "bytes": 87
+      },
+      {
+        "id": 1058,
+        "name": "",
+        "bytes": 306
+      }
+    ],
+    "layers": [
+      {
+        "name": "Place your artwork here",
+        "bounds": {
+          "left": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "width": 0,
+          "height": 0
+        },
+        "opacity": 255,
+        "flags": 8,
+        "blend_mode": "norm",
+        "channel_count": 4,
+        "blocks": [
+          {
+            "key": "luni",
+            "bytes": 52
+          },
+          {
+            "key": "lyid",
+            "bytes": 4
+          },
+          {
+            "key": "clbl",
+            "bytes": 4
+          },
+          {
+            "key": "infx",
+            "bytes": 4
+          },
+          {
+            "key": "knko",
+            "bytes": 4
+          },
+          {
+            "key": "lspf",
+            "bytes": 4
+          },
+          {
+            "key": "lclr",
+            "bytes": 8
+          },
+          {
+            "key": "shmd",
+            "bytes": 72
+          },
+          {
+            "key": "fxrp",
+            "bytes": 16
+          }
+        ]
+      },
+      {
+        "name": "</Layer group>",
+        "bounds": {
+          "left": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "width": 0,
+          "height": 0
+        },
+        "opacity": 255,
+        "flags": 24,
+        "blend_mode": "norm",
+        "channel_count": 4,
+        "blocks": [
+          {
+            "key": "luni",
+            "bytes": 32
+          },
+          {
+            "key": "lnsr",
+            "bytes": 4
+          },
+          {
+            "key": "lyid",
+            "bytes": 4
+          },
+          {
+            "key": "lsct",
+            "bytes": 4
+          },
+          {
+            "key": "lspf",
+            "bytes": 4
+          },
+          {
+            "key": "lclr",
+            "bytes": 8
+          },
+          {
+            "key": "shmd",
+            "bytes": 72
+          },
+          {
+            "key": "fxrp",
+            "bytes": 16
+          }
+        ]
+      },
+      {
+        "name": "Guide",
+        "bounds": {
+          "left": 0,
+          "top": 0,
+          "right": 6000,
+          "bottom": 6000,
+          "width": 6000,
+          "height": 6000
+        },
+        "opacity": 255,
+        "flags": 8,
+        "blend_mode": "norm",
+        "channel_count": 4,
+        "blocks": [
+          {
+            "key": "luni",
+            "bytes": 16
+          },
+          {
+            "key": "lyid",
+            "bytes": 4
+          },
+          {
+            "key": "clbl",
+            "bytes": 4
+          },
+          {
+            "key": "infx",
+            "bytes": 4
+          },
+          {
+            "key": "knko",
+            "bytes": 4
+          },
+          {
+            "key": "lspf",
+            "bytes": 4
+          },
+          {
+            "key": "lclr",
+            "bytes": 8
+          },
+          {
+            "key": "shmd",
+            "bytes": 72
+          },
+          {
+            "key": "fxrp",
+            "bytes": 16
+          }
+        ]
+      },
+      {
+        "name": "Instructions (TURN OFF)",
+        "bounds": {
+          "left": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "width": 0,
+          "height": 0
+        },
+        "opacity": 255,
+        "flags": 24,
+        "blend_mode": "norm",
+        "channel_count": 4,
+        "blocks": [
+          {
+            "key": "luni",
+            "bytes": 52
+          },
+          {
+            "key": "lyid",
+            "bytes": 4
+          },
+          {
+            "key": "lsct",
+            "bytes": 16
+          },
+          {
+            "key": "lspf",
+            "bytes": 4
+          },
+          {
+            "key": "lclr",
+            "bytes": 8
+          },
+          {
+            "key": "shmd",
+            "bytes": 72
+          },
+          {
+            "key": "fxrp",
+            "bytes": 16
+          }
+        ]
+      }
+    ],
+    "global_blocks": [
+      {
+        "key": "Patt",
+        "bytes": 0
+      },
+      {
+        "key": "FMsk",
+        "bytes": 12
+      },
+      {
+        "key": "cinf",
+        "bytes": 499
+      }
+    ]
+  }
+]

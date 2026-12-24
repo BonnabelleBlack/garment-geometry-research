@@ -1,0 +1,4186 @@
+{
+  "checked_utc": "2026-11-30T12:29:07.921063+00:00",
+  "scope": "Product metadata GETs only. Source artwork and credentials are excluded.",
+  "products": {
+    "320": {
+      "medium_variant": 9732,
+      "reads": {
+        "printfiles": {
+          "url": "https://api.printful.com/mockup-generator/printfiles/320?technique=CUT-SEW",
+          "status": 400,
+          "vendor_message": "This endpoint requires store_id."
+        },
+        "layout_templates": {
+          "url": "https://api.printful.com/mockup-generator/templates/320?technique=CUT-SEW",
+          "status": 400,
+          "vendor_message": "This endpoint requires store_id."
+        },
+        "mockup_templates_v2": {
+          "url": "https://api.printful.com/v2/catalog-products/320/mockup-templates?limit=100",
+          "status": 200,
+          "paging": {
+            "total": 8,
+            "limit": 100,
+            "offset": 0
+          },
+          "rows_returned": 8,
+          "medium_or_unqualified": [
+            {
+              "catalog_variant_ids": [
+                9730,
+                9731,
+                9732,
+                9733,
+                9734,
+                9735,
+                9736,
+                19769,
+                19770,
+                19771,
+                19772
+              ],
+              "placement": "front",
+              "technique": "cut-sew",
+              "image_url": "https://files.cdn.printful.com/m/all-over-unisex-sweatshirt/medium/template2/front_image.png",
+              "background_url": null,
+              "background_color": "#ffffff",
+              "printfile_id": 151,
+              "template_width": 3000.0,
+              "template_height": 3000.0,
+              "print_area_width": 1887.0,
+              "print_area_height": 2473.0,
+              "print_area_top": 0.0,
+              "print_area_left": 556.0,
+              "template_positioning": "overlay",
+              "orientation": "any",
+              "template_type": null,
+              "role": "template"
+            },
+            {
+              "catalog_variant_ids": [
+                9730,
+                9731,
+                9732,
+                9733,
+                9734,
+                9735,
+                9736,
+                19769,
+                19770,
+                19771,
+                19772
+              ],
+              "placement": "back",
+              "technique": "cut-sew",
+              "image_url": "https://files.cdn.printful.com/m/all-over-unisex-sweatshirt/medium/template2/back_image.png",
+              "background_url": null,
+              "background_color": "#ffffff",
+              "printfile_id": 151,
+              "template_width": 3000.0,
+              "template_height": 3000.0,
+              "print_area_width": 1887.0,
+              "print_area_height": 2473.0,
+              "print_area_top": 0.0,
+              "print_area_left": 556.0,
+              "template_positioning": "overlay",
+              "orientation": "any",
+              "template_type": null,
+              "role": "template"
+            },
+            {
+              "catalog_variant_ids": [
+                9730,
+                9731,
+                9732,
+                9733,
+                9734,
+                9735,
+                9736,
+                19769,
+                19770,
+                19771,
+                19772
+              ],
+              "placement": "sleeve_right",
+              "technique": "cut-sew",
+              "image_url": "https://files.cdn.printful.com/m/all-over-unisex-sweatshirt/medium/template2/right_image.png",
+              "background_url": null,
+              "background_color": "#ffffff",
+              "printfile_id": 151,
+              "template_width": 3000.0,
+              "template_height": 3000.0,
+              "print_area_width": 2291.0,
+              "print_area_height": 3000.0,
+              "print_area_top": 0.0,
+              "print_area_left": 354.0,
+              "template_positioning": "overlay",
+              "orientation": "any",
+              "template_type": null,
+              "role": "template"
+            },
+            {
+              "catalog_variant_ids": [
+                9730,
+                9731,
+                9732,
+                9733,
+                9734,
+                9735,
+                9736,
+                19769,
+                19770,
+                19771,
+                19772
+              ],
+              "placement": "sleeve_left",
+              "technique": "cut-sew",
+              "image_url": "https://files.cdn.printful.com/m/all-over-unisex-sweatshirt/medium/template2/left_image.png",
+              "background_url": null,
+              "background_color": "#ffffff",
+              "printfile_id": 151,
+              "template_width": 3000.0,
+              "template_height": 3000.0,
+              "print_area_width": 2291.0,
+              "print_area_height": 3000.0,
+              "print_area_top": 0.0,
+              "print_area_left": 354.0,
+              "template_positioning": "overlay",
+              "orientation": "any",
+              "template_type": null,
+              "role": "template"
+            },
+            {
+              "catalog_variant_ids": [
+                9730,
+                9731,
+                9732,
+                9733,
+                9734,
+                9735,
+                9736,
+                19769,
+                19770,
+                19771,
+                19772
+              ],
+              "placement": "sleeve_right",
+              "technique": "cut-sew",
+              "image_url": "https://files.cdn.printful.com/m/all-over-unisex-sweatshirt/medium/template2/right_image.png",
+              "background_url": null,
+              "background_color": "#ffffff",
+              "printfile_id": 151,
+              "template_width": 3000.0,
+              "template_height": 3000.0,
+              "print_area_width": 2291.0,
+              "print_area_height": 3000.0,
+              "print_area_top": 0.0,
+              "print_area_left": 354.0,
+              "template_positioning": "overlay",
+              "orientation": "any",
+              "template_type": null,
+              "role": "template"
+            },
+            {
+              "catalog_variant_ids": [
+                9730,
+                9731,
+                9732,
+                9733,
+                9734,
+                9735,
+                9736,
+                19769,
+                19770,
+                19771,
+                19772
+              ],
+              "placement": "sleeve_left",
+              "technique": "cut-sew",
+              "image_url": "https://files.cdn.printful.com/m/all-over-unisex-sweatshirt/medium/template2/left_image.png",
+              "background_url": null,
+              "background_color": "#ffffff",
+              "printfile_id": 151,
+              "template_width": 3000.0,
+              "template_height": 3000.0,
+              "print_area_width": 2291.0,
+              "print_area_height": 3000.0,
+              "print_area_top": 0.0,
+              "print_area_left": 354.0,
+              "template_positioning": "overlay",
+              "orientation": "any",
+              "template_type": null,
+              "role": "template"
+            },
+            {
+              "catalog_variant_ids": [
+                9730,
+                9731,
+                9732,
+                9733,
+                9734,
+                9735,
+                9736,
+                19769,
+                19770,
+                19771,
+                19772
+              ],
+              "placement": "label_inside",
+              "technique": "cut-sew",
+              "image_url": "https://files.cdn.printful.com/m/templates/medium/template_logo/inside_label_sweatshirt.png",
+              "background_url": null,
+              "background_color": null,
+              "printfile_id": 64,
+              "template_width": 3000.0,
+              "template_height": 3000.0,
+              "print_area_width": 1656.0,
+              "print_area_height": 662.0,
+              "print_area_top": 1169.0,
+              "print_area_left": 672.0,
+              "template_positioning": "overlay",
+              "orientation": "any",
+              "template_type": null,
+              "role": "template"
+            },
+            {
+              "catalog_variant_ids": [
+                9730,
+                9731,
+                9732,
+                9733,
+                9734,
+                9735,
+                9736,
+                19769,
+                19770,
+                19771,
+                19772
+              ],
+              "placement": "label_panel",
+              "technique": "cut-sew",
+              "image_url": "https://files.cdn.printful.com/m/all-over-unisex-sweatshirt/medium/template2/moonpatch_image.png",
+              "background_url": null,
+              "background_color": "#ffffff",
+              "printfile_id": 637,
+              "template_width": 3000.0,
+              "template_height": 3000.0,
+              "print_area_width": 2290.0,
+              "print_area_height": 3000.0,
+              "print_area_top": 0.0,
+              "print_area_left": 355.0,
+              "template_positioning": "overlay",
+              "orientation": "any",
+              "template_type": null,
+              "role": "template"
+            }
+          ]
+        },
+        "medium_variant_v2": {
+          "url": "https://api.printful.com/v2/catalog-variants/9732",
+          "status": 200,
+          "variant": {
+            "id": 9732,
+            "catalog_product_id": 320,
+            "name": "All-Over Print Unisex Sweatshirt (M)",
+            "size": "M",
+            "color": "White",
+            "placement_dimensions": [
+              {
+                "placement": "front",
+                "height": 44.0,
+                "width": 33.58,
+                "orientation": "any"
+              },
+              {
+                "placement": "back",
+                "height": 44.0,
+                "width": 33.58,
+                "orientation": "any"
+              },
+              {
+                "placement": "sleeve_right",
+                "height": 44.0,
+                "width": 33.58,
+                "orientation": "any"
+              },
+              {
+                "placement": "sleeve_left",
+                "height": 44.0,
+                "width": 33.58,
+                "orientation": "any"
+              },
+              {
+                "placement": "label_inside",
+                "height": 1.0,
+                "width": 2.5,
+                "orientation": "any"
+              },
+              {
+                "placement": "label_panel",
+                "height": 44.0,
+                "width": 33.58,
+                "orientation": "any"
+              }
+            ]
+          }
+        },
+        "mockup_styles_v2": {
+          "url": "https://api.printful.com/v2/catalog-products/320/mockup-styles?limit=100",
+          "status": 200,
+          "placements": [
+            {
+              "placement": "front",
+              "display_name": "Front print",
+              "technique": "cut-sew",
+              "print_area_width": 33.58,
+              "print_area_height": 44.0,
+              "print_area_type": "simple",
+              "dpi": 150,
+              "styles": [
+                {
+                  "id": 18397,
+                  "category_name": "Men's",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 18398,
+                  "category_name": "Men's",
+                  "view_name": "Back"
+                },
+                {
+                  "id": 18401,
+                  "category_name": "Men's",
+                  "view_name": "Right Front"
+                },
+                {
+                  "id": 18402,
+                  "category_name": "Men's",
+                  "view_name": "Left Front"
+                },
+                {
+                  "id": 18403,
+                  "category_name": "Women's",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 18404,
+                  "category_name": "Women's",
+                  "view_name": "Back"
+                },
+                {
+                  "id": 18407,
+                  "category_name": "Women's",
+                  "view_name": "Right Front"
+                },
+                {
+                  "id": 18408,
+                  "category_name": "Women's",
+                  "view_name": "Left Front"
+                },
+                {
+                  "id": 18413,
+                  "category_name": "Flat Lifestyle",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 18414,
+                  "category_name": "Flat Lifestyle",
+                  "view_name": "Back"
+                },
+                {
+                  "id": 18415,
+                  "category_name": "Men's 2",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 18416,
+                  "category_name": "Men's 2",
+                  "view_name": "Back"
+                },
+                {
+                  "id": 18417,
+                  "category_name": "Men's 2",
+                  "view_name": "Left Front"
+                },
+                {
+                  "id": 18418,
+                  "category_name": "Men's 2",
+                  "view_name": "Right Front"
+                },
+                {
+                  "id": 18419,
+                  "category_name": "Halloween",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 18420,
+                  "category_name": "Halloween",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 18421,
+                  "category_name": "Halloween",
+                  "view_name": "Back"
+                },
+                {
+                  "id": 18422,
+                  "category_name": "Halloween",
+                  "view_name": "Back"
+                },
+                {
+                  "id": 18423,
+                  "category_name": "Holiday season",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 18424,
+                  "category_name": "Holiday season",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 18425,
+                  "category_name": "Holiday season",
+                  "view_name": "Back"
+                },
+                {
+                  "id": 18426,
+                  "category_name": "Holiday season",
+                  "view_name": "Back"
+                },
+                {
+                  "id": 18428,
+                  "category_name": "Flat",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 18429,
+                  "category_name": "Flat",
+                  "view_name": "Back"
+                },
+                {
+                  "id": 18430,
+                  "category_name": "Flat 2",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 18431,
+                  "category_name": "Flat 2",
+                  "view_name": "Back"
+                },
+                {
+                  "id": 18432,
+                  "category_name": "On Hanger",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 18433,
+                  "category_name": "On Hanger",
+                  "view_name": "Back"
+                },
+                {
+                  "id": 18434,
+                  "category_name": "Men's Lifestyle",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 18435,
+                  "category_name": "Men's Lifestyle 2",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 18436,
+                  "category_name": "Women's Lifestyle",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 18437,
+                  "category_name": "Men's 3",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 18438,
+                  "category_name": "Men's 3",
+                  "view_name": "Back"
+                },
+                {
+                  "id": 18439,
+                  "category_name": "Men's 3",
+                  "view_name": "Right Front"
+                },
+                {
+                  "id": 18440,
+                  "category_name": "Men's 3",
+                  "view_name": "Left Front"
+                },
+                {
+                  "id": 18442,
+                  "category_name": "Women's 2",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 18443,
+                  "category_name": "Women's 2",
+                  "view_name": "Back"
+                },
+                {
+                  "id": 18444,
+                  "category_name": "Women's 2",
+                  "view_name": "Left Front"
+                },
+                {
+                  "id": 18445,
+                  "category_name": "Women's 2",
+                  "view_name": "Right Front"
+                },
+                {
+                  "id": 18446,
+                  "category_name": "Women's 3",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 18447,
+                  "category_name": "Women's 4",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 18448,
+                  "category_name": "Women's 3",
+                  "view_name": "Back"
+                },
+                {
+                  "id": 18449,
+                  "category_name": "Women's 3",
+                  "view_name": "Left Front"
+                },
+                {
+                  "id": 18450,
+                  "category_name": "Women's 4",
+                  "view_name": "Left Front"
+                },
+                {
+                  "id": 18451,
+                  "category_name": "Men's 4",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 18452,
+                  "category_name": "Men's 4",
+                  "view_name": "Back"
+                },
+                {
+                  "id": 18453,
+                  "category_name": "Men's Lifestyle 3",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 18454,
+                  "category_name": "Men's Lifestyle 3",
+                  "view_name": "Front 2"
+                },
+                {
+                  "id": 18455,
+                  "category_name": "Flat 3",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 18456,
+                  "category_name": "Flat 3",
+                  "view_name": "Back"
+                },
+                {
+                  "id": 21998,
+                  "category_name": "Ghost",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 22016,
+                  "category_name": "Ghost",
+                  "view_name": "Back"
+                },
+                {
+                  "id": 22017,
+                  "category_name": "Ghost",
+                  "view_name": "Left Front"
+                },
+                {
+                  "id": 22018,
+                  "category_name": "Ghost",
+                  "view_name": "Right Back"
+                },
+                {
+                  "id": 29685,
+                  "category_name": "Men's Lifestyle 4",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 29686,
+                  "category_name": "Men's Lifestyle 4",
+                  "view_name": "Left"
+                },
+                {
+                  "id": 29687,
+                  "category_name": "Men's Lifestyle 4",
+                  "view_name": "Right"
+                },
+                {
+                  "id": 29688,
+                  "category_name": "Women's Lifestyle 2",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 29689,
+                  "category_name": "Women's Lifestyle 2",
+                  "view_name": "Back"
+                },
+                {
+                  "id": 29690,
+                  "category_name": "Women's Lifestyle 2",
+                  "view_name": "Right Front"
+                }
+              ]
+            },
+            {
+              "placement": "back",
+              "display_name": "Back print",
+              "technique": "cut-sew",
+              "print_area_width": 33.58,
+              "print_area_height": 44.0,
+              "print_area_type": "simple",
+              "dpi": 150,
+              "styles": [
+                {
+                  "id": 18397,
+                  "category_name": "Men's",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 18398,
+                  "category_name": "Men's",
+                  "view_name": "Back"
+                },
+                {
+                  "id": 18401,
+                  "category_name": "Men's",
+                  "view_name": "Right Front"
+                },
+                {
+                  "id": 18402,
+                  "category_name": "Men's",
+                  "view_name": "Left Front"
+                },
+                {
+                  "id": 18403,
+                  "category_name": "Women's",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 18404,
+                  "category_name": "Women's",
+                  "view_name": "Back"
+                },
+                {
+                  "id": 18407,
+                  "category_name": "Women's",
+                  "view_name": "Right Front"
+                },
+                {
+                  "id": 18408,
+                  "category_name": "Women's",
+                  "view_name": "Left Front"
+                },
+                {
+                  "id": 18413,
+                  "category_name": "Flat Lifestyle",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 18414,
+                  "category_name": "Flat Lifestyle",
+                  "view_name": "Back"
+                },
+                {
+                  "id": 18415,
+                  "category_name": "Men's 2",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 18416,
+                  "category_name": "Men's 2",
+                  "view_name": "Back"
+                },
+                {
+                  "id": 18417,
+                  "category_name": "Men's 2",
+                  "view_name": "Left Front"
+                },
+                {
+                  "id": 18418,
+                  "category_name": "Men's 2",
+                  "view_name": "Right Front"
+                },
+                {
+                  "id": 18419,
+                  "category_name": "Halloween",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 18420,
+                  "category_name": "Halloween",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 18421,
+                  "category_name": "Halloween",
+                  "view_name": "Back"
+                },
+                {
+                  "id": 18422,
+                  "category_name": "Halloween",
+                  "view_name": "Back"
+                },
+                {
+                  "id": 18423,
+                  "category_name": "Holiday season",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 18424,
+                  "category_name": "Holiday season",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 18425,
+                  "category_name": "Holiday season",
+                  "view_name": "Back"
+                },
+                {
+                  "id": 18426,
+                  "category_name": "Holiday season",
+                  "view_name": "Back"
+                },
+                {
+                  "id": 18428,
+                  "category_name": "Flat",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 18429,
+                  "category_name": "Flat",
+                  "view_name": "Back"
+                },
+                {
+                  "id": 18430,
+                  "category_name": "Flat 2",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 18431,
+                  "category_name": "Flat 2",
+                  "view_name": "Back"
+                },
+                {
+                  "id": 18432,
+                  "category_name": "On Hanger",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 18433,
+                  "category_name": "On Hanger",
+                  "view_name": "Back"
+                },
+                {
+                  "id": 18434,
+                  "category_name": "Men's Lifestyle",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 18435,
+                  "category_name": "Men's Lifestyle 2",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 18436,
+                  "category_name": "Women's Lifestyle",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 18437,
+                  "category_name": "Men's 3",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 18438,
+                  "category_name": "Men's 3",
+                  "view_name": "Back"
+                },
+                {
+                  "id": 18439,
+                  "category_name": "Men's 3",
+                  "view_name": "Right Front"
+                },
+                {
+                  "id": 18440,
+                  "category_name": "Men's 3",
+                  "view_name": "Left Front"
+                },
+                {
+                  "id": 18442,
+                  "category_name": "Women's 2",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 18443,
+                  "category_name": "Women's 2",
+                  "view_name": "Back"
+                },
+                {
+                  "id": 18444,
+                  "category_name": "Women's 2",
+                  "view_name": "Left Front"
+                },
+                {
+                  "id": 18445,
+                  "category_name": "Women's 2",
+                  "view_name": "Right Front"
+                },
+                {
+                  "id": 18446,
+                  "category_name": "Women's 3",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 18447,
+                  "category_name": "Women's 4",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 18448,
+                  "category_name": "Women's 3",
+                  "view_name": "Back"
+                },
+                {
+                  "id": 18449,
+                  "category_name": "Women's 3",
+                  "view_name": "Left Front"
+                },
+                {
+                  "id": 18450,
+                  "category_name": "Women's 4",
+                  "view_name": "Left Front"
+                },
+                {
+                  "id": 18451,
+                  "category_name": "Men's 4",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 18452,
+                  "category_name": "Men's 4",
+                  "view_name": "Back"
+                },
+                {
+                  "id": 18453,
+                  "category_name": "Men's Lifestyle 3",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 18454,
+                  "category_name": "Men's Lifestyle 3",
+                  "view_name": "Front 2"
+                },
+                {
+                  "id": 18455,
+                  "category_name": "Flat 3",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 18456,
+                  "category_name": "Flat 3",
+                  "view_name": "Back"
+                },
+                {
+                  "id": 21998,
+                  "category_name": "Ghost",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 22016,
+                  "category_name": "Ghost",
+                  "view_name": "Back"
+                },
+                {
+                  "id": 22017,
+                  "category_name": "Ghost",
+                  "view_name": "Left Front"
+                },
+                {
+                  "id": 22018,
+                  "category_name": "Ghost",
+                  "view_name": "Right Back"
+                },
+                {
+                  "id": 29685,
+                  "category_name": "Men's Lifestyle 4",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 29686,
+                  "category_name": "Men's Lifestyle 4",
+                  "view_name": "Left"
+                },
+                {
+                  "id": 29687,
+                  "category_name": "Men's Lifestyle 4",
+                  "view_name": "Right"
+                },
+                {
+                  "id": 29688,
+                  "category_name": "Women's Lifestyle 2",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 29689,
+                  "category_name": "Women's Lifestyle 2",
+                  "view_name": "Back"
+                },
+                {
+                  "id": 29690,
+                  "category_name": "Women's Lifestyle 2",
+                  "view_name": "Right Front"
+                }
+              ]
+            },
+            {
+              "placement": "sleeve_right",
+              "display_name": "Right sleeve",
+              "technique": "cut-sew",
+              "print_area_width": 33.58,
+              "print_area_height": 44.0,
+              "print_area_type": "simple",
+              "dpi": 150,
+              "styles": [
+                {
+                  "id": 18397,
+                  "category_name": "Men's",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 18398,
+                  "category_name": "Men's",
+                  "view_name": "Back"
+                },
+                {
+                  "id": 18401,
+                  "category_name": "Men's",
+                  "view_name": "Right Front"
+                },
+                {
+                  "id": 18402,
+                  "category_name": "Men's",
+                  "view_name": "Left Front"
+                },
+                {
+                  "id": 18403,
+                  "category_name": "Women's",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 18404,
+                  "category_name": "Women's",
+                  "view_name": "Back"
+                },
+                {
+                  "id": 18407,
+                  "category_name": "Women's",
+                  "view_name": "Right Front"
+                },
+                {
+                  "id": 18408,
+                  "category_name": "Women's",
+                  "view_name": "Left Front"
+                },
+                {
+                  "id": 18413,
+                  "category_name": "Flat Lifestyle",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 18414,
+                  "category_name": "Flat Lifestyle",
+                  "view_name": "Back"
+                },
+                {
+                  "id": 18415,
+                  "category_name": "Men's 2",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 18416,
+                  "category_name": "Men's 2",
+                  "view_name": "Back"
+                },
+                {
+                  "id": 18417,
+                  "category_name": "Men's 2",
+                  "view_name": "Left Front"
+                },
+                {
+                  "id": 18418,
+                  "category_name": "Men's 2",
+                  "view_name": "Right Front"
+                },
+                {
+                  "id": 18419,
+                  "category_name": "Halloween",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 18420,
+                  "category_name": "Halloween",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 18421,
+                  "category_name": "Halloween",
+                  "view_name": "Back"
+                },
+                {
+                  "id": 18422,
+                  "category_name": "Halloween",
+                  "view_name": "Back"
+                },
+                {
+                  "id": 18423,
+                  "category_name": "Holiday season",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 18424,
+                  "category_name": "Holiday season",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 18425,
+                  "category_name": "Holiday season",
+                  "view_name": "Back"
+                },
+                {
+                  "id": 18426,
+                  "category_name": "Holiday season",
+                  "view_name": "Back"
+                },
+                {
+                  "id": 18428,
+                  "category_name": "Flat",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 18429,
+                  "category_name": "Flat",
+                  "view_name": "Back"
+                },
+                {
+                  "id": 18430,
+                  "category_name": "Flat 2",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 18431,
+                  "category_name": "Flat 2",
+                  "view_name": "Back"
+                },
+                {
+                  "id": 18432,
+                  "category_name": "On Hanger",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 18433,
+                  "category_name": "On Hanger",
+                  "view_name": "Back"
+                },
+                {
+                  "id": 18434,
+                  "category_name": "Men's Lifestyle",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 18435,
+                  "category_name": "Men's Lifestyle 2",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 18436,
+                  "category_name": "Women's Lifestyle",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 18437,
+                  "category_name": "Men's 3",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 18438,
+                  "category_name": "Men's 3",
+                  "view_name": "Back"
+                },
+                {
+                  "id": 18439,
+                  "category_name": "Men's 3",
+                  "view_name": "Right Front"
+                },
+                {
+                  "id": 18440,
+                  "category_name": "Men's 3",
+                  "view_name": "Left Front"
+                },
+                {
+                  "id": 18442,
+                  "category_name": "Women's 2",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 18443,
+                  "category_name": "Women's 2",
+                  "view_name": "Back"
+                },
+                {
+                  "id": 18444,
+                  "category_name": "Women's 2",
+                  "view_name": "Left Front"
+                },
+                {
+                  "id": 18445,
+                  "category_name": "Women's 2",
+                  "view_name": "Right Front"
+                },
+                {
+                  "id": 18446,
+                  "category_name": "Women's 3",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 18447,
+                  "category_name": "Women's 4",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 18448,
+                  "category_name": "Women's 3",
+                  "view_name": "Back"
+                },
+                {
+                  "id": 18449,
+                  "category_name": "Women's 3",
+                  "view_name": "Left Front"
+                },
+                {
+                  "id": 18450,
+                  "category_name": "Women's 4",
+                  "view_name": "Left Front"
+                },
+                {
+                  "id": 18451,
+                  "category_name": "Men's 4",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 18452,
+                  "category_name": "Men's 4",
+                  "view_name": "Back"
+                },
+                {
+                  "id": 18453,
+                  "category_name": "Men's Lifestyle 3",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 18454,
+                  "category_name": "Men's Lifestyle 3",
+                  "view_name": "Front 2"
+                },
+                {
+                  "id": 18455,
+                  "category_name": "Flat 3",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 18456,
+                  "category_name": "Flat 3",
+                  "view_name": "Back"
+                },
+                {
+                  "id": 21998,
+                  "category_name": "Ghost",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 22016,
+                  "category_name": "Ghost",
+                  "view_name": "Back"
+                },
+                {
+                  "id": 22017,
+                  "category_name": "Ghost",
+                  "view_name": "Left Front"
+                },
+                {
+                  "id": 22018,
+                  "category_name": "Ghost",
+                  "view_name": "Right Back"
+                },
+                {
+                  "id": 29685,
+                  "category_name": "Men's Lifestyle 4",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 29686,
+                  "category_name": "Men's Lifestyle 4",
+                  "view_name": "Left"
+                },
+                {
+                  "id": 29687,
+                  "category_name": "Men's Lifestyle 4",
+                  "view_name": "Right"
+                },
+                {
+                  "id": 29688,
+                  "category_name": "Women's Lifestyle 2",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 29689,
+                  "category_name": "Women's Lifestyle 2",
+                  "view_name": "Back"
+                },
+                {
+                  "id": 29690,
+                  "category_name": "Women's Lifestyle 2",
+                  "view_name": "Right Front"
+                }
+              ]
+            },
+            {
+              "placement": "sleeve_left",
+              "display_name": "Left sleeve",
+              "technique": "cut-sew",
+              "print_area_width": 33.58,
+              "print_area_height": 44.0,
+              "print_area_type": "simple",
+              "dpi": 150,
+              "styles": [
+                {
+                  "id": 18397,
+                  "category_name": "Men's",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 18398,
+                  "category_name": "Men's",
+                  "view_name": "Back"
+                },
+                {
+                  "id": 18401,
+                  "category_name": "Men's",
+                  "view_name": "Right Front"
+                },
+                {
+                  "id": 18402,
+                  "category_name": "Men's",
+                  "view_name": "Left Front"
+                },
+                {
+                  "id": 18403,
+                  "category_name": "Women's",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 18404,
+                  "category_name": "Women's",
+                  "view_name": "Back"
+                },
+                {
+                  "id": 18407,
+                  "category_name": "Women's",
+                  "view_name": "Right Front"
+                },
+                {
+                  "id": 18408,
+                  "category_name": "Women's",
+                  "view_name": "Left Front"
+                },
+                {
+                  "id": 18413,
+                  "category_name": "Flat Lifestyle",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 18414,
+                  "category_name": "Flat Lifestyle",
+                  "view_name": "Back"
+                },
+                {
+                  "id": 18415,
+                  "category_name": "Men's 2",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 18416,
+                  "category_name": "Men's 2",
+                  "view_name": "Back"
+                },
+                {
+                  "id": 18417,
+                  "category_name": "Men's 2",
+                  "view_name": "Left Front"
+                },
+                {
+                  "id": 18418,
+                  "category_name": "Men's 2",
+                  "view_name": "Right Front"
+                },
+                {
+                  "id": 18419,
+                  "category_name": "Halloween",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 18420,
+                  "category_name": "Halloween",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 18421,
+                  "category_name": "Halloween",
+                  "view_name": "Back"
+                },
+                {
+                  "id": 18422,
+                  "category_name": "Halloween",
+                  "view_name": "Back"
+                },
+                {
+                  "id": 18423,
+                  "category_name": "Holiday season",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 18424,
+                  "category_name": "Holiday season",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 18425,
+                  "category_name": "Holiday season",
+                  "view_name": "Back"
+                },
+                {
+                  "id": 18426,
+                  "category_name": "Holiday season",
+                  "view_name": "Back"
+                },
+                {
+                  "id": 18428,
+                  "category_name": "Flat",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 18429,
+                  "category_name": "Flat",
+                  "view_name": "Back"
+                },
+                {
+                  "id": 18430,
+                  "category_name": "Flat 2",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 18431,
+                  "category_name": "Flat 2",
+                  "view_name": "Back"
+                },
+                {
+                  "id": 18432,
+                  "category_name": "On Hanger",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 18433,
+                  "category_name": "On Hanger",
+                  "view_name": "Back"
+                },
+                {
+                  "id": 18434,
+                  "category_name": "Men's Lifestyle",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 18435,
+                  "category_name": "Men's Lifestyle 2",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 18436,
+                  "category_name": "Women's Lifestyle",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 18437,
+                  "category_name": "Men's 3",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 18438,
+                  "category_name": "Men's 3",
+                  "view_name": "Back"
+                },
+                {
+                  "id": 18439,
+                  "category_name": "Men's 3",
+                  "view_name": "Right Front"
+                },
+                {
+                  "id": 18440,
+                  "category_name": "Men's 3",
+                  "view_name": "Left Front"
+                },
+                {
+                  "id": 18442,
+                  "category_name": "Women's 2",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 18443,
+                  "category_name": "Women's 2",
+                  "view_name": "Back"
+                },
+                {
+                  "id": 18444,
+                  "category_name": "Women's 2",
+                  "view_name": "Left Front"
+                },
+                {
+                  "id": 18445,
+                  "category_name": "Women's 2",
+                  "view_name": "Right Front"
+                },
+                {
+                  "id": 18446,
+                  "category_name": "Women's 3",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 18447,
+                  "category_name": "Women's 4",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 18448,
+                  "category_name": "Women's 3",
+                  "view_name": "Back"
+                },
+                {
+                  "id": 18449,
+                  "category_name": "Women's 3",
+                  "view_name": "Left Front"
+                },
+                {
+                  "id": 18450,
+                  "category_name": "Women's 4",
+                  "view_name": "Left Front"
+                },
+                {
+                  "id": 18451,
+                  "category_name": "Men's 4",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 18452,
+                  "category_name": "Men's 4",
+                  "view_name": "Back"
+                },
+                {
+                  "id": 18453,
+                  "category_name": "Men's Lifestyle 3",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 18454,
+                  "category_name": "Men's Lifestyle 3",
+                  "view_name": "Front 2"
+                },
+                {
+                  "id": 18455,
+                  "category_name": "Flat 3",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 18456,
+                  "category_name": "Flat 3",
+                  "view_name": "Back"
+                },
+                {
+                  "id": 21998,
+                  "category_name": "Ghost",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 22016,
+                  "category_name": "Ghost",
+                  "view_name": "Back"
+                },
+                {
+                  "id": 22017,
+                  "category_name": "Ghost",
+                  "view_name": "Left Front"
+                },
+                {
+                  "id": 22018,
+                  "category_name": "Ghost",
+                  "view_name": "Right Back"
+                },
+                {
+                  "id": 29685,
+                  "category_name": "Men's Lifestyle 4",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 29686,
+                  "category_name": "Men's Lifestyle 4",
+                  "view_name": "Left"
+                },
+                {
+                  "id": 29687,
+                  "category_name": "Men's Lifestyle 4",
+                  "view_name": "Right"
+                },
+                {
+                  "id": 29688,
+                  "category_name": "Women's Lifestyle 2",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 29689,
+                  "category_name": "Women's Lifestyle 2",
+                  "view_name": "Back"
+                },
+                {
+                  "id": 29690,
+                  "category_name": "Women's Lifestyle 2",
+                  "view_name": "Right Front"
+                }
+              ]
+            },
+            {
+              "placement": "label_inside",
+              "display_name": "Inside label",
+              "technique": "cut-sew",
+              "print_area_width": 2.5,
+              "print_area_height": 1.0,
+              "print_area_type": "simple",
+              "dpi": 150,
+              "styles": [
+                {
+                  "id": 21998,
+                  "category_name": "Ghost",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 22016,
+                  "category_name": "Ghost",
+                  "view_name": "Back"
+                },
+                {
+                  "id": 22017,
+                  "category_name": "Ghost",
+                  "view_name": "Left Front"
+                },
+                {
+                  "id": 22018,
+                  "category_name": "Ghost",
+                  "view_name": "Right Back"
+                },
+                {
+                  "id": 22742,
+                  "category_name": "Product details",
+                  "view_name": "Product details 2"
+                },
+                {
+                  "id": 29685,
+                  "category_name": "Men's Lifestyle 4",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 29686,
+                  "category_name": "Men's Lifestyle 4",
+                  "view_name": "Left"
+                },
+                {
+                  "id": 29687,
+                  "category_name": "Men's Lifestyle 4",
+                  "view_name": "Right"
+                },
+                {
+                  "id": 29688,
+                  "category_name": "Women's Lifestyle 2",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 29689,
+                  "category_name": "Women's Lifestyle 2",
+                  "view_name": "Back"
+                },
+                {
+                  "id": 29690,
+                  "category_name": "Women's Lifestyle 2",
+                  "view_name": "Right Front"
+                }
+              ]
+            },
+            {
+              "placement": "label_panel",
+              "display_name": "Label panel",
+              "technique": "cut-sew",
+              "print_area_width": 33.58,
+              "print_area_height": 44.0,
+              "print_area_type": "simple",
+              "dpi": 150,
+              "styles": [
+                {
+                  "id": 18397,
+                  "category_name": "Men's",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 18398,
+                  "category_name": "Men's",
+                  "view_name": "Back"
+                },
+                {
+                  "id": 18401,
+                  "category_name": "Men's",
+                  "view_name": "Right Front"
+                },
+                {
+                  "id": 18402,
+                  "category_name": "Men's",
+                  "view_name": "Left Front"
+                },
+                {
+                  "id": 18403,
+                  "category_name": "Women's",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 18404,
+                  "category_name": "Women's",
+                  "view_name": "Back"
+                },
+                {
+                  "id": 18407,
+                  "category_name": "Women's",
+                  "view_name": "Right Front"
+                },
+                {
+                  "id": 18408,
+                  "category_name": "Women's",
+                  "view_name": "Left Front"
+                },
+                {
+                  "id": 18413,
+                  "category_name": "Flat Lifestyle",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 18414,
+                  "category_name": "Flat Lifestyle",
+                  "view_name": "Back"
+                },
+                {
+                  "id": 18415,
+                  "category_name": "Men's 2",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 18416,
+                  "category_name": "Men's 2",
+                  "view_name": "Back"
+                },
+                {
+                  "id": 18417,
+                  "category_name": "Men's 2",
+                  "view_name": "Left Front"
+                },
+                {
+                  "id": 18418,
+                  "category_name": "Men's 2",
+                  "view_name": "Right Front"
+                },
+                {
+                  "id": 18419,
+                  "category_name": "Halloween",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 18420,
+                  "category_name": "Halloween",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 18421,
+                  "category_name": "Halloween",
+                  "view_name": "Back"
+                },
+                {
+                  "id": 18422,
+                  "category_name": "Halloween",
+                  "view_name": "Back"
+                },
+                {
+                  "id": 18423,
+                  "category_name": "Holiday season",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 18424,
+                  "category_name": "Holiday season",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 18425,
+                  "category_name": "Holiday season",
+                  "view_name": "Back"
+                },
+                {
+                  "id": 18426,
+                  "category_name": "Holiday season",
+                  "view_name": "Back"
+                },
+                {
+                  "id": 18428,
+                  "category_name": "Flat",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 18429,
+                  "category_name": "Flat",
+                  "view_name": "Back"
+                },
+                {
+                  "id": 18430,
+                  "category_name": "Flat 2",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 18431,
+                  "category_name": "Flat 2",
+                  "view_name": "Back"
+                },
+                {
+                  "id": 18432,
+                  "category_name": "On Hanger",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 18433,
+                  "category_name": "On Hanger",
+                  "view_name": "Back"
+                },
+                {
+                  "id": 18434,
+                  "category_name": "Men's Lifestyle",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 18435,
+                  "category_name": "Men's Lifestyle 2",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 18436,
+                  "category_name": "Women's Lifestyle",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 18437,
+                  "category_name": "Men's 3",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 18438,
+                  "category_name": "Men's 3",
+                  "view_name": "Back"
+                },
+                {
+                  "id": 18439,
+                  "category_name": "Men's 3",
+                  "view_name": "Right Front"
+                },
+                {
+                  "id": 18440,
+                  "category_name": "Men's 3",
+                  "view_name": "Left Front"
+                },
+                {
+                  "id": 18442,
+                  "category_name": "Women's 2",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 18443,
+                  "category_name": "Women's 2",
+                  "view_name": "Back"
+                },
+                {
+                  "id": 18444,
+                  "category_name": "Women's 2",
+                  "view_name": "Left Front"
+                },
+                {
+                  "id": 18445,
+                  "category_name": "Women's 2",
+                  "view_name": "Right Front"
+                },
+                {
+                  "id": 18446,
+                  "category_name": "Women's 3",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 18447,
+                  "category_name": "Women's 4",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 18448,
+                  "category_name": "Women's 3",
+                  "view_name": "Back"
+                },
+                {
+                  "id": 18449,
+                  "category_name": "Women's 3",
+                  "view_name": "Left Front"
+                },
+                {
+                  "id": 18450,
+                  "category_name": "Women's 4",
+                  "view_name": "Left Front"
+                },
+                {
+                  "id": 18451,
+                  "category_name": "Men's 4",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 18452,
+                  "category_name": "Men's 4",
+                  "view_name": "Back"
+                },
+                {
+                  "id": 18453,
+                  "category_name": "Men's Lifestyle 3",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 18454,
+                  "category_name": "Men's Lifestyle 3",
+                  "view_name": "Front 2"
+                },
+                {
+                  "id": 18455,
+                  "category_name": "Flat 3",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 18456,
+                  "category_name": "Flat 3",
+                  "view_name": "Back"
+                },
+                {
+                  "id": 21998,
+                  "category_name": "Ghost",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 22016,
+                  "category_name": "Ghost",
+                  "view_name": "Back"
+                },
+                {
+                  "id": 22017,
+                  "category_name": "Ghost",
+                  "view_name": "Left Front"
+                },
+                {
+                  "id": 22018,
+                  "category_name": "Ghost",
+                  "view_name": "Right Back"
+                },
+                {
+                  "id": 22742,
+                  "category_name": "Product details",
+                  "view_name": "Product details 2"
+                },
+                {
+                  "id": 29685,
+                  "category_name": "Men's Lifestyle 4",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 29686,
+                  "category_name": "Men's Lifestyle 4",
+                  "view_name": "Left"
+                },
+                {
+                  "id": 29687,
+                  "category_name": "Men's Lifestyle 4",
+                  "view_name": "Right"
+                },
+                {
+                  "id": 29688,
+                  "category_name": "Women's Lifestyle 2",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 29689,
+                  "category_name": "Women's Lifestyle 2",
+                  "view_name": "Back"
+                },
+                {
+                  "id": 29690,
+                  "category_name": "Women's Lifestyle 2",
+                  "view_name": "Right Front"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "388": {
+      "medium_variant": 10871,
+      "reads": {
+        "printfiles": {
+          "url": "https://api.printful.com/mockup-generator/printfiles/388?technique=CUT-SEW",
+          "status": 400,
+          "vendor_message": "This endpoint requires store_id."
+        },
+        "layout_templates": {
+          "url": "https://api.printful.com/mockup-generator/templates/388?technique=CUT-SEW",
+          "status": 400,
+          "vendor_message": "This endpoint requires store_id."
+        },
+        "mockup_templates_v2": {
+          "url": "https://api.printful.com/v2/catalog-products/388/mockup-templates?limit=100",
+          "status": 200,
+          "paging": {
+            "total": 8,
+            "limit": 100,
+            "offset": 0
+          },
+          "rows_returned": 8,
+          "medium_or_unqualified": [
+            {
+              "catalog_variant_ids": [
+                10869,
+                10870,
+                10871,
+                10872,
+                10873,
+                10874,
+                10875,
+                18730,
+                18731,
+                18732,
+                18733
+              ],
+              "placement": "front",
+              "technique": "cut-sew",
+              "image_url": "https://files.cdn.printful.com/m/all-over-unisex-hoodie/medium/template2/front_image.png",
+              "background_url": null,
+              "background_color": "#ffffff",
+              "printfile_id": 200,
+              "template_width": 3000.0,
+              "template_height": 3000.0,
+              "print_area_width": 2636.0,
+              "print_area_height": 2636.0,
+              "print_area_top": -14.0,
+              "print_area_left": 182.0,
+              "template_positioning": "overlay",
+              "orientation": "any",
+              "template_type": null,
+              "role": "template"
+            },
+            {
+              "catalog_variant_ids": [
+                10869,
+                10870,
+                10871,
+                10872,
+                10873,
+                10874,
+                10875,
+                18730,
+                18731,
+                18732,
+                18733
+              ],
+              "placement": "back",
+              "technique": "cut-sew",
+              "image_url": "https://files.cdn.printful.com/m/all-over-unisex-hoodie/medium/template2/back_image.png",
+              "background_url": null,
+              "background_color": "#ffffff",
+              "printfile_id": 200,
+              "template_width": 3000.0,
+              "template_height": 3000.0,
+              "print_area_width": 2640.0,
+              "print_area_height": 2633.0,
+              "print_area_top": 0.0,
+              "print_area_left": 180.0,
+              "template_positioning": "overlay",
+              "orientation": "any",
+              "template_type": null,
+              "role": "template"
+            },
+            {
+              "catalog_variant_ids": [
+                10869,
+                10870,
+                10871,
+                10872,
+                10873,
+                10874,
+                10875,
+                18730,
+                18731,
+                18732,
+                18733
+              ],
+              "placement": "sleeve_right",
+              "technique": "cut-sew",
+              "image_url": "https://files.cdn.printful.com/m/all-over-unisex-hoodie/medium/template2/right_sleeve_image.png",
+              "background_url": null,
+              "background_color": "#ffffff",
+              "printfile_id": 200,
+              "template_width": 3000.0,
+              "template_height": 3000.0,
+              "print_area_width": 3000.0,
+              "print_area_height": 3000.0,
+              "print_area_top": 0.0,
+              "print_area_left": 0.0,
+              "template_positioning": "overlay",
+              "orientation": "any",
+              "template_type": null,
+              "role": "template"
+            },
+            {
+              "catalog_variant_ids": [
+                10869,
+                10870,
+                10871,
+                10872,
+                10873,
+                10874,
+                10875,
+                18730,
+                18731,
+                18732,
+                18733
+              ],
+              "placement": "sleeve_left",
+              "technique": "cut-sew",
+              "image_url": "https://files.cdn.printful.com/m/all-over-unisex-hoodie/medium/template2/left_sleeve_image.png",
+              "background_url": null,
+              "background_color": "#ffffff",
+              "printfile_id": 200,
+              "template_width": 3000.0,
+              "template_height": 3000.0,
+              "print_area_width": 3000.0,
+              "print_area_height": 3000.0,
+              "print_area_top": 0.0,
+              "print_area_left": 0.0,
+              "template_positioning": "overlay",
+              "orientation": "any",
+              "template_type": null,
+              "role": "template"
+            },
+            {
+              "catalog_variant_ids": [
+                10869,
+                10870,
+                10871,
+                10872,
+                10873,
+                10874,
+                10875,
+                18730,
+                18731,
+                18732,
+                18733
+              ],
+              "placement": "pocket",
+              "technique": "cut-sew",
+              "image_url": "https://files.cdn.printful.com/m/all-over-unisex-hoodie/medium/template2/pocket-image.png",
+              "background_url": null,
+              "background_color": "#ffffff",
+              "printfile_id": 200,
+              "template_width": 3000.0,
+              "template_height": 3000.0,
+              "print_area_width": 3000.0,
+              "print_area_height": 3000.0,
+              "print_area_top": 0.0,
+              "print_area_left": 0.0,
+              "template_positioning": "overlay",
+              "orientation": "any",
+              "template_type": null,
+              "role": "template"
+            },
+            {
+              "catalog_variant_ids": [
+                10869,
+                10870,
+                10871,
+                10872,
+                10873,
+                10874,
+                10875,
+                18730,
+                18731,
+                18732,
+                18733
+              ],
+              "placement": "hood",
+              "technique": "cut-sew",
+              "image_url": "https://files.cdn.printful.com/m/all-over-unisex-hoodie/medium/template2/hood_image.png",
+              "background_url": null,
+              "background_color": "#ffffff",
+              "printfile_id": 200,
+              "template_width": 3000.0,
+              "template_height": 3000.0,
+              "print_area_width": 3000.0,
+              "print_area_height": 3000.0,
+              "print_area_top": 0.0,
+              "print_area_left": 0.0,
+              "template_positioning": "overlay",
+              "orientation": "any",
+              "template_type": null,
+              "role": "template"
+            },
+            {
+              "catalog_variant_ids": [
+                10869,
+                10870,
+                10871,
+                10872,
+                10873,
+                10874,
+                10875,
+                18730,
+                18731,
+                18732,
+                18733
+              ],
+              "placement": "label_inside",
+              "technique": "cut-sew",
+              "image_url": "https://files.cdn.printful.com/m/templates/medium/inside_label_2.5x1.png",
+              "background_url": null,
+              "background_color": null,
+              "printfile_id": 64,
+              "template_width": 560.0,
+              "template_height": 560.0,
+              "print_area_width": 360.0,
+              "print_area_height": 144.0,
+              "print_area_top": 208.0,
+              "print_area_left": 100.0,
+              "template_positioning": "overlay",
+              "orientation": "any",
+              "template_type": null,
+              "role": "template"
+            },
+            {
+              "catalog_variant_ids": [
+                10869,
+                10870,
+                10871,
+                10872,
+                10873,
+                10874,
+                10875,
+                18730,
+                18731,
+                18732,
+                18733
+              ],
+              "placement": "label_panel",
+              "technique": "cut-sew",
+              "image_url": "https://files.cdn.printful.com/m/all-over-unisex-hoodie/medium/template2/label_panel_mockup-gen.png",
+              "background_url": null,
+              "background_color": "#ffffff",
+              "printfile_id": 200,
+              "template_width": 3000.0,
+              "template_height": 3000.0,
+              "print_area_width": 3000.0,
+              "print_area_height": 3000.0,
+              "print_area_top": 0.0,
+              "print_area_left": 0.0,
+              "template_positioning": "overlay",
+              "orientation": "any",
+              "template_type": null,
+              "role": "template"
+            }
+          ]
+        },
+        "medium_variant_v2": {
+          "url": "https://api.printful.com/v2/catalog-variants/10871",
+          "status": 200,
+          "variant": {
+            "id": 10871,
+            "catalog_product_id": 388,
+            "name": "All-Over Print Unisex Hoodie (M)",
+            "size": "M",
+            "color": "White",
+            "placement_dimensions": [
+              {
+                "placement": "front",
+                "height": 40.0,
+                "width": 40.0,
+                "orientation": "any"
+              },
+              {
+                "placement": "back",
+                "height": 40.0,
+                "width": 40.0,
+                "orientation": "any"
+              },
+              {
+                "placement": "sleeve_right",
+                "height": 40.0,
+                "width": 40.0,
+                "orientation": "any"
+              },
+              {
+                "placement": "sleeve_left",
+                "height": 40.0,
+                "width": 40.0,
+                "orientation": "any"
+              },
+              {
+                "placement": "pocket",
+                "height": 40.0,
+                "width": 40.0,
+                "orientation": "any"
+              },
+              {
+                "placement": "hood",
+                "height": 40.0,
+                "width": 40.0,
+                "orientation": "any"
+              },
+              {
+                "placement": "label_inside",
+                "height": 1.0,
+                "width": 2.5,
+                "orientation": "any"
+              },
+              {
+                "placement": "label_panel",
+                "height": 40.0,
+                "width": 40.0,
+                "orientation": "any"
+              }
+            ]
+          }
+        },
+        "mockup_styles_v2": {
+          "url": "https://api.printful.com/v2/catalog-products/388/mockup-styles?limit=100",
+          "status": 200,
+          "placements": [
+            {
+              "placement": "front",
+              "display_name": "Front print",
+              "technique": "cut-sew",
+              "print_area_width": 40.0,
+              "print_area_height": 40.0,
+              "print_area_type": "simple",
+              "dpi": 150,
+              "styles": [
+                {
+                  "id": 20132,
+                  "category_name": "Men's",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 20133,
+                  "category_name": "Men's",
+                  "view_name": "Back"
+                },
+                {
+                  "id": 20134,
+                  "category_name": "Men's",
+                  "view_name": "Right"
+                },
+                {
+                  "id": 20135,
+                  "category_name": "Men's",
+                  "view_name": "Left"
+                },
+                {
+                  "id": 20136,
+                  "category_name": "Women's",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 20137,
+                  "category_name": "Women's",
+                  "view_name": "Back"
+                },
+                {
+                  "id": 20138,
+                  "category_name": "Women's",
+                  "view_name": "Right"
+                },
+                {
+                  "id": 20139,
+                  "category_name": "Women's",
+                  "view_name": "Left"
+                },
+                {
+                  "id": 20146,
+                  "category_name": "Men's Lifestyle",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 20147,
+                  "category_name": "Men's Lifestyle",
+                  "view_name": "Back"
+                },
+                {
+                  "id": 20148,
+                  "category_name": "Women's Lifestyle",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 20149,
+                  "category_name": "Women's Lifestyle",
+                  "view_name": "Back"
+                },
+                {
+                  "id": 20150,
+                  "category_name": "Men's 2",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 20151,
+                  "category_name": "Men's 2",
+                  "view_name": "Back"
+                },
+                {
+                  "id": 20152,
+                  "category_name": "Men's 2",
+                  "view_name": "Left"
+                },
+                {
+                  "id": 20153,
+                  "category_name": "Men's 2",
+                  "view_name": "Right"
+                },
+                {
+                  "id": 20154,
+                  "category_name": "On Hanger",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 20155,
+                  "category_name": "On Hanger",
+                  "view_name": "Back"
+                },
+                {
+                  "id": 20156,
+                  "category_name": "Men's 3",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 20157,
+                  "category_name": "Men's 3",
+                  "view_name": "Back"
+                },
+                {
+                  "id": 20158,
+                  "category_name": "Men's 3",
+                  "view_name": "Right"
+                },
+                {
+                  "id": 20159,
+                  "category_name": "Men's 3",
+                  "view_name": "Left"
+                },
+                {
+                  "id": 20160,
+                  "category_name": "Halloween",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 20161,
+                  "category_name": "Halloween",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 20162,
+                  "category_name": "Halloween",
+                  "view_name": "Back"
+                },
+                {
+                  "id": 20163,
+                  "category_name": "Halloween",
+                  "view_name": "Back"
+                },
+                {
+                  "id": 20164,
+                  "category_name": "Holiday season",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 20165,
+                  "category_name": "Holiday season",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 20166,
+                  "category_name": "Holiday season",
+                  "view_name": "Back"
+                },
+                {
+                  "id": 20167,
+                  "category_name": "Holiday season",
+                  "view_name": "Back"
+                },
+                {
+                  "id": 20169,
+                  "category_name": "Flat",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 20170,
+                  "category_name": "Flat",
+                  "view_name": "Back"
+                },
+                {
+                  "id": 20171,
+                  "category_name": "Flat 2",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 20172,
+                  "category_name": "Flat 2",
+                  "view_name": "Back"
+                },
+                {
+                  "id": 20174,
+                  "category_name": "Men's 4",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 20175,
+                  "category_name": "Men's 4",
+                  "view_name": "Back"
+                },
+                {
+                  "id": 20176,
+                  "category_name": "Men's Lifestyle 2",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 20177,
+                  "category_name": "Men's Lifestyle 2",
+                  "view_name": "Back"
+                },
+                {
+                  "id": 20178,
+                  "category_name": "Women's 2",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 20179,
+                  "category_name": "Women's 2",
+                  "view_name": "Back"
+                },
+                {
+                  "id": 20180,
+                  "category_name": "Women's 3",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 20181,
+                  "category_name": "Women's 3",
+                  "view_name": "Right"
+                },
+                {
+                  "id": 20182,
+                  "category_name": "Men's",
+                  "view_name": "Back 2"
+                },
+                {
+                  "id": 20183,
+                  "category_name": "Product specs",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 20184,
+                  "category_name": "Product details",
+                  "view_name": "Product details 2"
+                },
+                {
+                  "id": 20605,
+                  "category_name": "Couples",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 20606,
+                  "category_name": "Women's Lifestyle 2",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 21989,
+                  "category_name": "Ghost",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 21990,
+                  "category_name": "Ghost",
+                  "view_name": "Back"
+                },
+                {
+                  "id": 21991,
+                  "category_name": "Ghost",
+                  "view_name": "Right Back"
+                },
+                {
+                  "id": 21992,
+                  "category_name": "Ghost",
+                  "view_name": "Left Front"
+                }
+              ]
+            },
+            {
+              "placement": "back",
+              "display_name": "Back print",
+              "technique": "cut-sew",
+              "print_area_width": 40.0,
+              "print_area_height": 40.0,
+              "print_area_type": "simple",
+              "dpi": 150,
+              "styles": [
+                {
+                  "id": 20132,
+                  "category_name": "Men's",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 20133,
+                  "category_name": "Men's",
+                  "view_name": "Back"
+                },
+                {
+                  "id": 20134,
+                  "category_name": "Men's",
+                  "view_name": "Right"
+                },
+                {
+                  "id": 20135,
+                  "category_name": "Men's",
+                  "view_name": "Left"
+                },
+                {
+                  "id": 20136,
+                  "category_name": "Women's",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 20137,
+                  "category_name": "Women's",
+                  "view_name": "Back"
+                },
+                {
+                  "id": 20138,
+                  "category_name": "Women's",
+                  "view_name": "Right"
+                },
+                {
+                  "id": 20139,
+                  "category_name": "Women's",
+                  "view_name": "Left"
+                },
+                {
+                  "id": 20146,
+                  "category_name": "Men's Lifestyle",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 20147,
+                  "category_name": "Men's Lifestyle",
+                  "view_name": "Back"
+                },
+                {
+                  "id": 20148,
+                  "category_name": "Women's Lifestyle",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 20149,
+                  "category_name": "Women's Lifestyle",
+                  "view_name": "Back"
+                },
+                {
+                  "id": 20150,
+                  "category_name": "Men's 2",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 20151,
+                  "category_name": "Men's 2",
+                  "view_name": "Back"
+                },
+                {
+                  "id": 20152,
+                  "category_name": "Men's 2",
+                  "view_name": "Left"
+                },
+                {
+                  "id": 20153,
+                  "category_name": "Men's 2",
+                  "view_name": "Right"
+                },
+                {
+                  "id": 20154,
+                  "category_name": "On Hanger",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 20155,
+                  "category_name": "On Hanger",
+                  "view_name": "Back"
+                },
+                {
+                  "id": 20156,
+                  "category_name": "Men's 3",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 20157,
+                  "category_name": "Men's 3",
+                  "view_name": "Back"
+                },
+                {
+                  "id": 20158,
+                  "category_name": "Men's 3",
+                  "view_name": "Right"
+                },
+                {
+                  "id": 20159,
+                  "category_name": "Men's 3",
+                  "view_name": "Left"
+                },
+                {
+                  "id": 20160,
+                  "category_name": "Halloween",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 20161,
+                  "category_name": "Halloween",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 20162,
+                  "category_name": "Halloween",
+                  "view_name": "Back"
+                },
+                {
+                  "id": 20163,
+                  "category_name": "Halloween",
+                  "view_name": "Back"
+                },
+                {
+                  "id": 20164,
+                  "category_name": "Holiday season",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 20165,
+                  "category_name": "Holiday season",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 20166,
+                  "category_name": "Holiday season",
+                  "view_name": "Back"
+                },
+                {
+                  "id": 20167,
+                  "category_name": "Holiday season",
+                  "view_name": "Back"
+                },
+                {
+                  "id": 20169,
+                  "category_name": "Flat",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 20170,
+                  "category_name": "Flat",
+                  "view_name": "Back"
+                },
+                {
+                  "id": 20171,
+                  "category_name": "Flat 2",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 20172,
+                  "category_name": "Flat 2",
+                  "view_name": "Back"
+                },
+                {
+                  "id": 20174,
+                  "category_name": "Men's 4",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 20175,
+                  "category_name": "Men's 4",
+                  "view_name": "Back"
+                },
+                {
+                  "id": 20176,
+                  "category_name": "Men's Lifestyle 2",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 20177,
+                  "category_name": "Men's Lifestyle 2",
+                  "view_name": "Back"
+                },
+                {
+                  "id": 20178,
+                  "category_name": "Women's 2",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 20179,
+                  "category_name": "Women's 2",
+                  "view_name": "Back"
+                },
+                {
+                  "id": 20180,
+                  "category_name": "Women's 3",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 20181,
+                  "category_name": "Women's 3",
+                  "view_name": "Right"
+                },
+                {
+                  "id": 20182,
+                  "category_name": "Men's",
+                  "view_name": "Back 2"
+                },
+                {
+                  "id": 20183,
+                  "category_name": "Product specs",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 20184,
+                  "category_name": "Product details",
+                  "view_name": "Product details 2"
+                },
+                {
+                  "id": 20605,
+                  "category_name": "Couples",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 20606,
+                  "category_name": "Women's Lifestyle 2",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 21989,
+                  "category_name": "Ghost",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 21990,
+                  "category_name": "Ghost",
+                  "view_name": "Back"
+                },
+                {
+                  "id": 21991,
+                  "category_name": "Ghost",
+                  "view_name": "Right Back"
+                },
+                {
+                  "id": 21992,
+                  "category_name": "Ghost",
+                  "view_name": "Left Front"
+                }
+              ]
+            },
+            {
+              "placement": "sleeve_right",
+              "display_name": "Right sleeve",
+              "technique": "cut-sew",
+              "print_area_width": 40.0,
+              "print_area_height": 40.0,
+              "print_area_type": "simple",
+              "dpi": 150,
+              "styles": [
+                {
+                  "id": 20132,
+                  "category_name": "Men's",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 20133,
+                  "category_name": "Men's",
+                  "view_name": "Back"
+                },
+                {
+                  "id": 20134,
+                  "category_name": "Men's",
+                  "view_name": "Right"
+                },
+                {
+                  "id": 20135,
+                  "category_name": "Men's",
+                  "view_name": "Left"
+                },
+                {
+                  "id": 20136,
+                  "category_name": "Women's",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 20137,
+                  "category_name": "Women's",
+                  "view_name": "Back"
+                },
+                {
+                  "id": 20138,
+                  "category_name": "Women's",
+                  "view_name": "Right"
+                },
+                {
+                  "id": 20139,
+                  "category_name": "Women's",
+                  "view_name": "Left"
+                },
+                {
+                  "id": 20146,
+                  "category_name": "Men's Lifestyle",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 20147,
+                  "category_name": "Men's Lifestyle",
+                  "view_name": "Back"
+                },
+                {
+                  "id": 20148,
+                  "category_name": "Women's Lifestyle",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 20149,
+                  "category_name": "Women's Lifestyle",
+                  "view_name": "Back"
+                },
+                {
+                  "id": 20150,
+                  "category_name": "Men's 2",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 20151,
+                  "category_name": "Men's 2",
+                  "view_name": "Back"
+                },
+                {
+                  "id": 20152,
+                  "category_name": "Men's 2",
+                  "view_name": "Left"
+                },
+                {
+                  "id": 20153,
+                  "category_name": "Men's 2",
+                  "view_name": "Right"
+                },
+                {
+                  "id": 20154,
+                  "category_name": "On Hanger",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 20155,
+                  "category_name": "On Hanger",
+                  "view_name": "Back"
+                },
+                {
+                  "id": 20156,
+                  "category_name": "Men's 3",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 20157,
+                  "category_name": "Men's 3",
+                  "view_name": "Back"
+                },
+                {
+                  "id": 20158,
+                  "category_name": "Men's 3",
+                  "view_name": "Right"
+                },
+                {
+                  "id": 20159,
+                  "category_name": "Men's 3",
+                  "view_name": "Left"
+                },
+                {
+                  "id": 20160,
+                  "category_name": "Halloween",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 20161,
+                  "category_name": "Halloween",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 20162,
+                  "category_name": "Halloween",
+                  "view_name": "Back"
+                },
+                {
+                  "id": 20163,
+                  "category_name": "Halloween",
+                  "view_name": "Back"
+                },
+                {
+                  "id": 20164,
+                  "category_name": "Holiday season",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 20165,
+                  "category_name": "Holiday season",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 20166,
+                  "category_name": "Holiday season",
+                  "view_name": "Back"
+                },
+                {
+                  "id": 20167,
+                  "category_name": "Holiday season",
+                  "view_name": "Back"
+                },
+                {
+                  "id": 20169,
+                  "category_name": "Flat",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 20170,
+                  "category_name": "Flat",
+                  "view_name": "Back"
+                },
+                {
+                  "id": 20171,
+                  "category_name": "Flat 2",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 20172,
+                  "category_name": "Flat 2",
+                  "view_name": "Back"
+                },
+                {
+                  "id": 20174,
+                  "category_name": "Men's 4",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 20175,
+                  "category_name": "Men's 4",
+                  "view_name": "Back"
+                },
+                {
+                  "id": 20176,
+                  "category_name": "Men's Lifestyle 2",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 20177,
+                  "category_name": "Men's Lifestyle 2",
+                  "view_name": "Back"
+                },
+                {
+                  "id": 20178,
+                  "category_name": "Women's 2",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 20179,
+                  "category_name": "Women's 2",
+                  "view_name": "Back"
+                },
+                {
+                  "id": 20180,
+                  "category_name": "Women's 3",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 20181,
+                  "category_name": "Women's 3",
+                  "view_name": "Right"
+                },
+                {
+                  "id": 20182,
+                  "category_name": "Men's",
+                  "view_name": "Back 2"
+                },
+                {
+                  "id": 20183,
+                  "category_name": "Product specs",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 20184,
+                  "category_name": "Product details",
+                  "view_name": "Product details 2"
+                },
+                {
+                  "id": 20605,
+                  "category_name": "Couples",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 20606,
+                  "category_name": "Women's Lifestyle 2",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 21989,
+                  "category_name": "Ghost",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 21990,
+                  "category_name": "Ghost",
+                  "view_name": "Back"
+                },
+                {
+                  "id": 21991,
+                  "category_name": "Ghost",
+                  "view_name": "Right Back"
+                },
+                {
+                  "id": 21992,
+                  "category_name": "Ghost",
+                  "view_name": "Left Front"
+                }
+              ]
+            },
+            {
+              "placement": "sleeve_left",
+              "display_name": "Left sleeve",
+              "technique": "cut-sew",
+              "print_area_width": 40.0,
+              "print_area_height": 40.0,
+              "print_area_type": "simple",
+              "dpi": 150,
+              "styles": [
+                {
+                  "id": 20132,
+                  "category_name": "Men's",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 20133,
+                  "category_name": "Men's",
+                  "view_name": "Back"
+                },
+                {
+                  "id": 20134,
+                  "category_name": "Men's",
+                  "view_name": "Right"
+                },
+                {
+                  "id": 20135,
+                  "category_name": "Men's",
+                  "view_name": "Left"
+                },
+                {
+                  "id": 20136,
+                  "category_name": "Women's",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 20137,
+                  "category_name": "Women's",
+                  "view_name": "Back"
+                },
+                {
+                  "id": 20138,
+                  "category_name": "Women's",
+                  "view_name": "Right"
+                },
+                {
+                  "id": 20139,
+                  "category_name": "Women's",
+                  "view_name": "Left"
+                },
+                {
+                  "id": 20146,
+                  "category_name": "Men's Lifestyle",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 20147,
+                  "category_name": "Men's Lifestyle",
+                  "view_name": "Back"
+                },
+                {
+                  "id": 20148,
+                  "category_name": "Women's Lifestyle",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 20149,
+                  "category_name": "Women's Lifestyle",
+                  "view_name": "Back"
+                },
+                {
+                  "id": 20150,
+                  "category_name": "Men's 2",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 20151,
+                  "category_name": "Men's 2",
+                  "view_name": "Back"
+                },
+                {
+                  "id": 20152,
+                  "category_name": "Men's 2",
+                  "view_name": "Left"
+                },
+                {
+                  "id": 20153,
+                  "category_name": "Men's 2",
+                  "view_name": "Right"
+                },
+                {
+                  "id": 20154,
+                  "category_name": "On Hanger",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 20155,
+                  "category_name": "On Hanger",
+                  "view_name": "Back"
+                },
+                {
+                  "id": 20156,
+                  "category_name": "Men's 3",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 20157,
+                  "category_name": "Men's 3",
+                  "view_name": "Back"
+                },
+                {
+                  "id": 20158,
+                  "category_name": "Men's 3",
+                  "view_name": "Right"
+                },
+                {
+                  "id": 20159,
+                  "category_name": "Men's 3",
+                  "view_name": "Left"
+                },
+                {
+                  "id": 20160,
+                  "category_name": "Halloween",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 20161,
+                  "category_name": "Halloween",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 20162,
+                  "category_name": "Halloween",
+                  "view_name": "Back"
+                },
+                {
+                  "id": 20163,
+                  "category_name": "Halloween",
+                  "view_name": "Back"
+                },
+                {
+                  "id": 20164,
+                  "category_name": "Holiday season",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 20165,
+                  "category_name": "Holiday season",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 20166,
+                  "category_name": "Holiday season",
+                  "view_name": "Back"
+                },
+                {
+                  "id": 20167,
+                  "category_name": "Holiday season",
+                  "view_name": "Back"
+                },
+                {
+                  "id": 20169,
+                  "category_name": "Flat",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 20170,
+                  "category_name": "Flat",
+                  "view_name": "Back"
+                },
+                {
+                  "id": 20171,
+                  "category_name": "Flat 2",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 20172,
+                  "category_name": "Flat 2",
+                  "view_name": "Back"
+                },
+                {
+                  "id": 20174,
+                  "category_name": "Men's 4",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 20175,
+                  "category_name": "Men's 4",
+                  "view_name": "Back"
+                },
+                {
+                  "id": 20176,
+                  "category_name": "Men's Lifestyle 2",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 20177,
+                  "category_name": "Men's Lifestyle 2",
+                  "view_name": "Back"
+                },
+                {
+                  "id": 20178,
+                  "category_name": "Women's 2",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 20179,
+                  "category_name": "Women's 2",
+                  "view_name": "Back"
+                },
+                {
+                  "id": 20180,
+                  "category_name": "Women's 3",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 20181,
+                  "category_name": "Women's 3",
+                  "view_name": "Right"
+                },
+                {
+                  "id": 20182,
+                  "category_name": "Men's",
+                  "view_name": "Back 2"
+                },
+                {
+                  "id": 20183,
+                  "category_name": "Product specs",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 20184,
+                  "category_name": "Product details",
+                  "view_name": "Product details 2"
+                },
+                {
+                  "id": 20605,
+                  "category_name": "Couples",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 20606,
+                  "category_name": "Women's Lifestyle 2",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 21989,
+                  "category_name": "Ghost",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 21990,
+                  "category_name": "Ghost",
+                  "view_name": "Back"
+                },
+                {
+                  "id": 21991,
+                  "category_name": "Ghost",
+                  "view_name": "Right Back"
+                },
+                {
+                  "id": 21992,
+                  "category_name": "Ghost",
+                  "view_name": "Left Front"
+                }
+              ]
+            },
+            {
+              "placement": "pocket",
+              "display_name": "Pocket",
+              "technique": "cut-sew",
+              "print_area_width": 40.0,
+              "print_area_height": 40.0,
+              "print_area_type": "simple",
+              "dpi": 150,
+              "styles": [
+                {
+                  "id": 20132,
+                  "category_name": "Men's",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 20133,
+                  "category_name": "Men's",
+                  "view_name": "Back"
+                },
+                {
+                  "id": 20134,
+                  "category_name": "Men's",
+                  "view_name": "Right"
+                },
+                {
+                  "id": 20135,
+                  "category_name": "Men's",
+                  "view_name": "Left"
+                },
+                {
+                  "id": 20136,
+                  "category_name": "Women's",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 20137,
+                  "category_name": "Women's",
+                  "view_name": "Back"
+                },
+                {
+                  "id": 20138,
+                  "category_name": "Women's",
+                  "view_name": "Right"
+                },
+                {
+                  "id": 20139,
+                  "category_name": "Women's",
+                  "view_name": "Left"
+                },
+                {
+                  "id": 20146,
+                  "category_name": "Men's Lifestyle",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 20147,
+                  "category_name": "Men's Lifestyle",
+                  "view_name": "Back"
+                },
+                {
+                  "id": 20148,
+                  "category_name": "Women's Lifestyle",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 20149,
+                  "category_name": "Women's Lifestyle",
+                  "view_name": "Back"
+                },
+                {
+                  "id": 20150,
+                  "category_name": "Men's 2",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 20151,
+                  "category_name": "Men's 2",
+                  "view_name": "Back"
+                },
+                {
+                  "id": 20152,
+                  "category_name": "Men's 2",
+                  "view_name": "Left"
+                },
+                {
+                  "id": 20153,
+                  "category_name": "Men's 2",
+                  "view_name": "Right"
+                },
+                {
+                  "id": 20154,
+                  "category_name": "On Hanger",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 20155,
+                  "category_name": "On Hanger",
+                  "view_name": "Back"
+                },
+                {
+                  "id": 20156,
+                  "category_name": "Men's 3",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 20157,
+                  "category_name": "Men's 3",
+                  "view_name": "Back"
+                },
+                {
+                  "id": 20158,
+                  "category_name": "Men's 3",
+                  "view_name": "Right"
+                },
+                {
+                  "id": 20159,
+                  "category_name": "Men's 3",
+                  "view_name": "Left"
+                },
+                {
+                  "id": 20160,
+                  "category_name": "Halloween",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 20161,
+                  "category_name": "Halloween",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 20162,
+                  "category_name": "Halloween",
+                  "view_name": "Back"
+                },
+                {
+                  "id": 20163,
+                  "category_name": "Halloween",
+                  "view_name": "Back"
+                },
+                {
+                  "id": 20164,
+                  "category_name": "Holiday season",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 20165,
+                  "category_name": "Holiday season",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 20166,
+                  "category_name": "Holiday season",
+                  "view_name": "Back"
+                },
+                {
+                  "id": 20167,
+                  "category_name": "Holiday season",
+                  "view_name": "Back"
+                },
+                {
+                  "id": 20169,
+                  "category_name": "Flat",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 20170,
+                  "category_name": "Flat",
+                  "view_name": "Back"
+                },
+                {
+                  "id": 20171,
+                  "category_name": "Flat 2",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 20172,
+                  "category_name": "Flat 2",
+                  "view_name": "Back"
+                },
+                {
+                  "id": 20174,
+                  "category_name": "Men's 4",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 20175,
+                  "category_name": "Men's 4",
+                  "view_name": "Back"
+                },
+                {
+                  "id": 20176,
+                  "category_name": "Men's Lifestyle 2",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 20177,
+                  "category_name": "Men's Lifestyle 2",
+                  "view_name": "Back"
+                },
+                {
+                  "id": 20178,
+                  "category_name": "Women's 2",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 20179,
+                  "category_name": "Women's 2",
+                  "view_name": "Back"
+                },
+                {
+                  "id": 20180,
+                  "category_name": "Women's 3",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 20181,
+                  "category_name": "Women's 3",
+                  "view_name": "Right"
+                },
+                {
+                  "id": 20182,
+                  "category_name": "Men's",
+                  "view_name": "Back 2"
+                },
+                {
+                  "id": 20183,
+                  "category_name": "Product specs",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 20184,
+                  "category_name": "Product details",
+                  "view_name": "Product details 2"
+                },
+                {
+                  "id": 20605,
+                  "category_name": "Couples",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 20606,
+                  "category_name": "Women's Lifestyle 2",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 21989,
+                  "category_name": "Ghost",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 21990,
+                  "category_name": "Ghost",
+                  "view_name": "Back"
+                },
+                {
+                  "id": 21991,
+                  "category_name": "Ghost",
+                  "view_name": "Right Back"
+                },
+                {
+                  "id": 21992,
+                  "category_name": "Ghost",
+                  "view_name": "Left Front"
+                }
+              ]
+            },
+            {
+              "placement": "hood",
+              "display_name": "Hood",
+              "technique": "cut-sew",
+              "print_area_width": 40.0,
+              "print_area_height": 40.0,
+              "print_area_type": "simple",
+              "dpi": 150,
+              "styles": [
+                {
+                  "id": 20132,
+                  "category_name": "Men's",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 20133,
+                  "category_name": "Men's",
+                  "view_name": "Back"
+                },
+                {
+                  "id": 20134,
+                  "category_name": "Men's",
+                  "view_name": "Right"
+                },
+                {
+                  "id": 20135,
+                  "category_name": "Men's",
+                  "view_name": "Left"
+                },
+                {
+                  "id": 20136,
+                  "category_name": "Women's",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 20137,
+                  "category_name": "Women's",
+                  "view_name": "Back"
+                },
+                {
+                  "id": 20138,
+                  "category_name": "Women's",
+                  "view_name": "Right"
+                },
+                {
+                  "id": 20139,
+                  "category_name": "Women's",
+                  "view_name": "Left"
+                },
+                {
+                  "id": 20146,
+                  "category_name": "Men's Lifestyle",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 20147,
+                  "category_name": "Men's Lifestyle",
+                  "view_name": "Back"
+                },
+                {
+                  "id": 20148,
+                  "category_name": "Women's Lifestyle",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 20149,
+                  "category_name": "Women's Lifestyle",
+                  "view_name": "Back"
+                },
+                {
+                  "id": 20150,
+                  "category_name": "Men's 2",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 20151,
+                  "category_name": "Men's 2",
+                  "view_name": "Back"
+                },
+                {
+                  "id": 20152,
+                  "category_name": "Men's 2",
+                  "view_name": "Left"
+                },
+                {
+                  "id": 20153,
+                  "category_name": "Men's 2",
+                  "view_name": "Right"
+                },
+                {
+                  "id": 20154,
+                  "category_name": "On Hanger",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 20155,
+                  "category_name": "On Hanger",
+                  "view_name": "Back"
+                },
+                {
+                  "id": 20156,
+                  "category_name": "Men's 3",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 20157,
+                  "category_name": "Men's 3",
+                  "view_name": "Back"
+                },
+                {
+                  "id": 20158,
+                  "category_name": "Men's 3",
+                  "view_name": "Right"
+                },
+                {
+                  "id": 20159,
+                  "category_name": "Men's 3",
+                  "view_name": "Left"
+                },
+                {
+                  "id": 20160,
+                  "category_name": "Halloween",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 20161,
+                  "category_name": "Halloween",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 20162,
+                  "category_name": "Halloween",
+                  "view_name": "Back"
+                },
+                {
+                  "id": 20163,
+                  "category_name": "Halloween",
+                  "view_name": "Back"
+                },
+                {
+                  "id": 20164,
+                  "category_name": "Holiday season",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 20165,
+                  "category_name": "Holiday season",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 20166,
+                  "category_name": "Holiday season",
+                  "view_name": "Back"
+                },
+                {
+                  "id": 20167,
+                  "category_name": "Holiday season",
+                  "view_name": "Back"
+                },
+                {
+                  "id": 20169,
+                  "category_name": "Flat",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 20170,
+                  "category_name": "Flat",
+                  "view_name": "Back"
+                },
+                {
+                  "id": 20171,
+                  "category_name": "Flat 2",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 20172,
+                  "category_name": "Flat 2",
+                  "view_name": "Back"
+                },
+                {
+                  "id": 20174,
+                  "category_name": "Men's 4",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 20175,
+                  "category_name": "Men's 4",
+                  "view_name": "Back"
+                },
+                {
+                  "id": 20176,
+                  "category_name": "Men's Lifestyle 2",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 20177,
+                  "category_name": "Men's Lifestyle 2",
+                  "view_name": "Back"
+                },
+                {
+                  "id": 20178,
+                  "category_name": "Women's 2",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 20179,
+                  "category_name": "Women's 2",
+                  "view_name": "Back"
+                },
+                {
+                  "id": 20180,
+                  "category_name": "Women's 3",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 20181,
+                  "category_name": "Women's 3",
+                  "view_name": "Right"
+                },
+                {
+                  "id": 20182,
+                  "category_name": "Men's",
+                  "view_name": "Back 2"
+                },
+                {
+                  "id": 20183,
+                  "category_name": "Product specs",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 20184,
+                  "category_name": "Product details",
+                  "view_name": "Product details 2"
+                },
+                {
+                  "id": 20605,
+                  "category_name": "Couples",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 20606,
+                  "category_name": "Women's Lifestyle 2",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 21989,
+                  "category_name": "Ghost",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 21990,
+                  "category_name": "Ghost",
+                  "view_name": "Back"
+                },
+                {
+                  "id": 21991,
+                  "category_name": "Ghost",
+                  "view_name": "Right Back"
+                },
+                {
+                  "id": 21992,
+                  "category_name": "Ghost",
+                  "view_name": "Left Front"
+                }
+              ]
+            },
+            {
+              "placement": "label_inside",
+              "display_name": "Inside label",
+              "technique": "cut-sew",
+              "print_area_width": 2.5,
+              "print_area_height": 1.0,
+              "print_area_type": "simple",
+              "dpi": 150,
+              "styles": [
+                {
+                  "id": 20184,
+                  "category_name": "Product details",
+                  "view_name": "Product details 2"
+                }
+              ]
+            },
+            {
+              "placement": "label_panel",
+              "display_name": "Label panel",
+              "technique": "cut-sew",
+              "print_area_width": 40.0,
+              "print_area_height": 40.0,
+              "print_area_type": "simple",
+              "dpi": 150,
+              "styles": [
+                {
+                  "id": 20132,
+                  "category_name": "Men's",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 20133,
+                  "category_name": "Men's",
+                  "view_name": "Back"
+                },
+                {
+                  "id": 20134,
+                  "category_name": "Men's",
+                  "view_name": "Right"
+                },
+                {
+                  "id": 20135,
+                  "category_name": "Men's",
+                  "view_name": "Left"
+                },
+                {
+                  "id": 20136,
+                  "category_name": "Women's",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 20137,
+                  "category_name": "Women's",
+                  "view_name": "Back"
+                },
+                {
+                  "id": 20138,
+                  "category_name": "Women's",
+                  "view_name": "Right"
+                },
+                {
+                  "id": 20139,
+                  "category_name": "Women's",
+                  "view_name": "Left"
+                },
+                {
+                  "id": 20146,
+                  "category_name": "Men's Lifestyle",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 20147,
+                  "category_name": "Men's Lifestyle",
+                  "view_name": "Back"
+                },
+                {
+                  "id": 20148,
+                  "category_name": "Women's Lifestyle",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 20149,
+                  "category_name": "Women's Lifestyle",
+                  "view_name": "Back"
+                },
+                {
+                  "id": 20150,
+                  "category_name": "Men's 2",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 20151,
+                  "category_name": "Men's 2",
+                  "view_name": "Back"
+                },
+                {
+                  "id": 20152,
+                  "category_name": "Men's 2",
+                  "view_name": "Left"
+                },
+                {
+                  "id": 20153,
+                  "category_name": "Men's 2",
+                  "view_name": "Right"
+                },
+                {
+                  "id": 20154,
+                  "category_name": "On Hanger",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 20155,
+                  "category_name": "On Hanger",
+                  "view_name": "Back"
+                },
+                {
+                  "id": 20156,
+                  "category_name": "Men's 3",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 20157,
+                  "category_name": "Men's 3",
+                  "view_name": "Back"
+                },
+                {
+                  "id": 20158,
+                  "category_name": "Men's 3",
+                  "view_name": "Right"
+                },
+                {
+                  "id": 20159,
+                  "category_name": "Men's 3",
+                  "view_name": "Left"
+                },
+                {
+                  "id": 20160,
+                  "category_name": "Halloween",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 20161,
+                  "category_name": "Halloween",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 20162,
+                  "category_name": "Halloween",
+                  "view_name": "Back"
+                },
+                {
+                  "id": 20163,
+                  "category_name": "Halloween",
+                  "view_name": "Back"
+                },
+                {
+                  "id": 20164,
+                  "category_name": "Holiday season",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 20165,
+                  "category_name": "Holiday season",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 20166,
+                  "category_name": "Holiday season",
+                  "view_name": "Back"
+                },
+                {
+                  "id": 20167,
+                  "category_name": "Holiday season",
+                  "view_name": "Back"
+                },
+                {
+                  "id": 20169,
+                  "category_name": "Flat",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 20170,
+                  "category_name": "Flat",
+                  "view_name": "Back"
+                },
+                {
+                  "id": 20171,
+                  "category_name": "Flat 2",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 20172,
+                  "category_name": "Flat 2",
+                  "view_name": "Back"
+                },
+                {
+                  "id": 20174,
+                  "category_name": "Men's 4",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 20175,
+                  "category_name": "Men's 4",
+                  "view_name": "Back"
+                },
+                {
+                  "id": 20176,
+                  "category_name": "Men's Lifestyle 2",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 20177,
+                  "category_name": "Men's Lifestyle 2",
+                  "view_name": "Back"
+                },
+                {
+                  "id": 20178,
+                  "category_name": "Women's 2",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 20179,
+                  "category_name": "Women's 2",
+                  "view_name": "Back"
+                },
+                {
+                  "id": 20180,
+                  "category_name": "Women's 3",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 20181,
+                  "category_name": "Women's 3",
+                  "view_name": "Right"
+                },
+                {
+                  "id": 20182,
+                  "category_name": "Men's",
+                  "view_name": "Back 2"
+                },
+                {
+                  "id": 20183,
+                  "category_name": "Product specs",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 20184,
+                  "category_name": "Product details",
+                  "view_name": "Product details 2"
+                },
+                {
+                  "id": 20605,
+                  "category_name": "Couples",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 20606,
+                  "category_name": "Women's Lifestyle 2",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 21989,
+                  "category_name": "Ghost",
+                  "view_name": "Front"
+                },
+                {
+                  "id": 21990,
+                  "category_name": "Ghost",
+                  "view_name": "Back"
+                },
+                {
+                  "id": 21991,
+                  "category_name": "Ghost",
+                  "view_name": "Right Back"
+                },
+                {
+                  "id": 21992,
+                  "category_name": "Ghost",
+                  "view_name": "Left Front"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    }
+  },
+  "store_context": {
+    "list_status": 200,
+    "available_count": 0
+  }
+}

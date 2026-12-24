@@ -1,0 +1,5167 @@
+{
+  "checked": "2026-12-02T04:17:20.163381+00:00",
+  "complete": true,
+  "total": 645,
+  "products": [
+    {
+      "productId": "pro_hVdaDI1_TIeqaNBh-glWIA",
+      "name": "Stemless Wine Glass",
+      "category": "Drinkware/Glasses",
+      "brand": "Spoke",
+      "productionMethod": "UV",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro__nnH5FmfTvCGMqBhmQtggw",
+      "name": "AS Colour Women's Premium Crop Top",
+      "category": "Apparel/Crop Tops",
+      "brand": "AS Colour",
+      "productionMethod": "DTFX",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_29fbc999ea114ad187",
+      "name": "All-Over Print Youth Swimsuit",
+      "category": "Apparel/Swimwear",
+      "brand": "Sublicolor",
+      "productionMethod": "ALL_OVER_PRINT",
+      "supportsBackendRendering": false
+    },
+    {
+      "productId": "pro_EYvD6dHZRNO4QdKC9cRf0Q",
+      "name": "Lane Seven Premium Crewneck Sweatshirt",
+      "category": "Apparel/Sweatshirts",
+      "brand": "Lane Seven",
+      "productionMethod": "DTG",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_yik3Xfh7RlmBN1yymFa6JA",
+      "name": "Otto Cap Mid-Profile Baseball Cap",
+      "category": "Accessories/Hats",
+      "brand": "Otto Cap",
+      "productionMethod": "DTFX",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_Pkhdi4LDQrWkSPXvxPOB_Q",
+      "name": "Lane Seven Premium Crewneck Sweatshirt",
+      "category": "Apparel/Sweatshirts",
+      "brand": "Lane Seven",
+      "productionMethod": "EMBROIDERY",
+      "supportsBackendRendering": false
+    },
+    {
+      "productId": "pro_tBcnrUjETPmYC5tyvKAiNw",
+      "name": "Next Level  Unisex Ringer T-Shirt",
+      "category": "Apparel/T-Shirts",
+      "brand": "Next Level",
+      "productionMethod": "DTFX",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_7bbd49f02b464f75b0",
+      "name": "Next Level Premium Fitted Long Sleeve Crew",
+      "category": "Apparel/Long Sleeve Tees",
+      "brand": "Next Level",
+      "productionMethod": "DTG",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_R2jHRGLDRcavqu3RqLgvcA",
+      "name": "AS Colour Heavy Crewneck",
+      "category": "Apparel/Sweatshirts",
+      "brand": "AS Colour",
+      "productionMethod": "DTG",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_ee42b007a1954c96b9",
+      "name": "Rabbit Skins Toddler Jersey T-Shirt",
+      "category": "Apparel/Kids Clothing",
+      "brand": "Rabbit Skins",
+      "productionMethod": "DTG",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_rnzUinMWTei6fUsrzAIMZg",
+      "name": "Stanley/Stella Unisex Zip Hoodie",
+      "category": "Apparel/Sweatshirts",
+      "brand": "Stanley/Stella",
+      "productionMethod": "DTG",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_05kHMsNpQZubKsMrnysvyQ",
+      "name": "AS Colour Heavy T-shirt",
+      "category": "Apparel/T-Shirts",
+      "brand": "AS Colour",
+      "productionMethod": "DTG",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_r512tc7fQMyHuk1JJ1l1Yg",
+      "name": "Hawaiian Shirt",
+      "category": "Apparel/T-Shirts",
+      "brand": "Sublicolor",
+      "productionMethod": "ALL_OVER_PRINT",
+      "supportsBackendRendering": false
+    },
+    {
+      "productId": "pro_5814NoKJQH6eXQTHvl2xIA",
+      "name": "All-Over Print Women's Cropped Windbreaker",
+      "category": "Apparel/Jackets",
+      "brand": "Sublicolor",
+      "productionMethod": "SUBLIMATION",
+      "supportsBackendRendering": false
+    },
+    {
+      "productId": "pro_44jlY4dLSyqO6hVPVUT91A",
+      "name": "Next Level  Unisex Ringer T-Shirt",
+      "category": "Apparel/T-Shirts",
+      "brand": "Next Level",
+      "productionMethod": "DTG",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_T-zU7PLHSOuspNq7MI8g3Q",
+      "name": "Richardson Five-Panel Classic Rope Cap",
+      "category": "Accessories/Hats",
+      "brand": "Richardson",
+      "productionMethod": "EMBROIDERY",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_LZfMO9XdSLq9jZ9WyzejRw",
+      "name": "Cotton Heritage Box Hoodie",
+      "category": "Apparel/Hoodies",
+      "brand": "Cotton Heritage",
+      "productionMethod": "DTG",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_MHfYEwXFRXW2-UR8kABKTQ",
+      "name": "MagSafe® Tough Case for iPhone®",
+      "category": "Accessories/Phone Accessories",
+      "brand": "Allcolor",
+      "productionMethod": "SUBLIMATION",
+      "supportsBackendRendering": false
+    },
+    {
+      "productId": "pro_JBZ8pRVlR-m84AwNl7WbnQ",
+      "name": "Spiral Bound Notebook - Graph",
+      "category": "Accessories/Notebooks",
+      "brand": "Spoke",
+      "productionMethod": "PRINTED",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_tC5lJsKHR_qTF1VlrNpsoQ",
+      "name": "Sherpa Vacuum Tumbler & Insulator",
+      "category": "Drinkware/Tumblers",
+      "brand": "Spoke",
+      "productionMethod": "UV",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_266",
+      "name": "Yupoong Cuffed Beanie",
+      "category": "Accessories/Hats",
+      "brand": "Yupoong",
+      "productionMethod": "EMBROIDERY",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_0b3ff6cb56e44d3d83",
+      "name": "All-Over Print Men's Leggings",
+      "category": "Apparel/Bottoms",
+      "brand": "Sublicolor",
+      "productionMethod": "SUBLIMATION",
+      "supportsBackendRendering": false
+    },
+    {
+      "productId": "pro_jCmCc6-mS5C92N1SlGU_EA",
+      "name": "Arctic Zone Titan Tumbler 20oz",
+      "category": "Drinkware/Tumblers",
+      "brand": "Spoke",
+      "productionMethod": "UV",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_XN226VjtSua-RMZ03tzdkQ",
+      "name": "Wide Mouth Sport Bottle",
+      "category": "Drinkware/Water Bottles",
+      "brand": "Spoke",
+      "productionMethod": "UV",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_lAc9uXztQO-IklsIexE7Bg",
+      "name": "Rocks Glass",
+      "category": "Drinkware/Glasses",
+      "brand": "Spoke",
+      "productionMethod": "UV",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_58970849183e48909d",
+      "name": "Atlantis Organic Ribbed Beanie",
+      "category": "Accessories/Hats",
+      "brand": "Atlantis",
+      "productionMethod": "EMBROIDERY",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_5fc5327b16f342f494",
+      "name": "All-Over Print One-Piece Swimsuit",
+      "category": "Apparel/Swimwear",
+      "brand": "Sublicolor",
+      "productionMethod": "ALL_OVER_PRINT",
+      "supportsBackendRendering": false
+    },
+    {
+      "productId": "pro_xfZcDraGROiiMWlqLbcAGw",
+      "name": "Double Wall Clear Plastic Tumbler",
+      "category": "Drinkware/Tumblers",
+      "brand": "Spoke",
+      "productionMethod": "UV",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_TR_X1XNUQnaHZ7wbIqrJTA",
+      "name": "Can-Shaped Glass",
+      "category": "Drinkware/Glasses",
+      "brand": "Spoke",
+      "productionMethod": "UV",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_kulQNHadQw2LAIZPqZSa6Q",
+      "name": "Cotton Heritage Box Hoodie",
+      "category": "Apparel/Hoodies",
+      "brand": "Cotton Heritage",
+      "productionMethod": "DTFX",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_HoZGRhOJQhONzQ2okZ3BoQ",
+      "name": "All-Over Print Recycled Bandeau Bikini Top",
+      "category": "Apparel/Swimwear",
+      "brand": "Sublicolor",
+      "productionMethod": "ALL_OVER_PRINT",
+      "supportsBackendRendering": false
+    },
+    {
+      "productId": "pro_ICJk1KQhSrCbuv9Mf6AFtw",
+      "name": "All-Over Print Utility Backpack",
+      "category": "Accessories/Bags",
+      "brand": "Sublicolor",
+      "productionMethod": "SUBLIMATION",
+      "supportsBackendRendering": false
+    },
+    {
+      "productId": "pro_8zM_V_iFRGSx0_PWg3P8Dw",
+      "name": "AS Colour Classic Long Sleeve Tee",
+      "category": "Apparel/Long Sleeve Tees",
+      "brand": "AS Colour",
+      "productionMethod": "DTG",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_a0e4db25108747b496",
+      "name": "Desk Mat 15.5\" x 31.5\"",
+      "category": "Accessories/Desk Mats",
+      "brand": "Allcolor",
+      "productionMethod": "SUBLIMATION",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_da990f3f6771499a9f",
+      "name": "Desk Mat 12\" x 22\"",
+      "category": "Accessories/Desk Mats",
+      "brand": "Spoke",
+      "productionMethod": "SUBLIMATION",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_31mYu_1cTt6N_qiDZs3_1Q",
+      "name": "Cotton Heritage Box Hoodie",
+      "category": "Apparel/Hoodies",
+      "brand": "Cotton Heritage",
+      "productionMethod": "EMBROIDERY",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_chRp9eyeRnm1fvuFgo0N0g",
+      "name": "Bella+Canvas Unisex Midweight Sweatpants",
+      "category": "Apparel/Bottoms",
+      "brand": "Bella+Canvas",
+      "productionMethod": "DTG",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_31c16a7cd0334603a3",
+      "name": "Standard Postcard",
+      "category": "Home & Living/Notebooks",
+      "brand": "Allcolor",
+      "productionMethod": "PRINTED",
+      "supportsBackendRendering": false
+    },
+    {
+      "productId": "pro_VPTDxok3ROWQrQlONrGnlQ",
+      "name": "Otto Cap Garment-Washed Baseball Cap",
+      "category": "Accessories/Hats",
+      "brand": "Otto Cap",
+      "productionMethod": "DTFX",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_IDPgZmZATdCzSf1XllcFYw",
+      "name": "Cotton Heritage Unisex Fleece Pullover",
+      "category": "Apparel/Sweatshirts",
+      "brand": "Cotton Heritage",
+      "productionMethod": "EMBROIDERY",
+      "supportsBackendRendering": false
+    },
+    {
+      "productId": "pro_WMCMF14xT3WRZgUp_eS9Ow",
+      "name": "Comfort Colors Unisex Garment-Dyed Fleece Crewneck Sweatshirt",
+      "category": "Apparel/Sweatshirts",
+      "brand": "Comfort Colors",
+      "productionMethod": "DTG",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_Ev93jJN7Sg2shZI9WjJKqg",
+      "name": "Thor Clear Tritan Sports Bottle",
+      "category": "Drinkware/Water Bottles",
+      "brand": "Spoke",
+      "productionMethod": "UV",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_mp2TklPASMmSJu1goWURow",
+      "name": "Cotton Heritage Women's High-Waisted Tee",
+      "category": "Apparel/T-Shirts",
+      "brand": "Cotton Heritage",
+      "productionMethod": "DTG",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_f21d84b83fd24f21b2",
+      "name": "Valucap Youth Biowashed Dad Hat",
+      "category": "Accessories/Hats",
+      "brand": "Valucap",
+      "productionMethod": "EMBROIDERY",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_wLyT-xtrQDipnNDm1yhl5A",
+      "name": "Clear Tote Bag",
+      "category": "Accessories/Bags",
+      "brand": "Sublicolor",
+      "productionMethod": "UV",
+      "supportsBackendRendering": false
+    },
+    {
+      "productId": "pro_s2ckNe_-TT-sGfZul-J-CA",
+      "name": "Thor Copper Vacuum Insulated Bottle with Straw Lid",
+      "category": "Drinkware/Water Bottles",
+      "brand": "Spoke",
+      "productionMethod": "UV",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_AJTZJzqjQhCcfUvjs5aocw",
+      "name": "Gildan Ultra Cotton Long Sleeve T-Shirt",
+      "category": "Apparel/Long Sleeve Tees",
+      "brand": "Gildan",
+      "productionMethod": "EMBROIDERY",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_6ae602fcb22447bfbc",
+      "name": "Gildan Ultra Cotton Long Sleeve T-Shirt",
+      "category": "Apparel/Long Sleeve Tees",
+      "brand": "Gildan",
+      "productionMethod": "DTG",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_dWMJDO04TgWcXKGQohVnHw",
+      "name": "Black Glossy Mug",
+      "category": "Drinkware/Coffee Mugs",
+      "brand": "Mugz",
+      "productionMethod": "SUBLIMATION",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_67cxn1sxQiiR61I-C84v0w",
+      "name": "Comfort Colors Unisex Garment-Dyed Fleece Crewneck Sweatshirt",
+      "category": "Apparel/Sweatshirts",
+      "brand": "Comfort Colors",
+      "productionMethod": "EMBROIDERY",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_ax_jlOVKTk--CLvnuKupgw",
+      "name": "Bella+Canvas Women's Micro Rib Raglan Baby Tee",
+      "category": "Apparel/Crop Tops",
+      "brand": "Bella+Canvas",
+      "productionMethod": "DTG",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_cbc83ea461844ea19e",
+      "name": "All-Over Print Women's Rash Guard",
+      "category": "Apparel/Long Sleeve Tees",
+      "brand": "Sublicolor",
+      "productionMethod": "SUBLIMATION",
+      "supportsBackendRendering": false
+    },
+    {
+      "productId": "pro_8-Q6ojdASCqwX60LQsGBwg",
+      "name": "Bella+Canvas Women's Micro Rib Raglan Baby Tee",
+      "category": "Apparel/Crop Tops",
+      "brand": "Bella+Canvas",
+      "productionMethod": "EMBROIDERY",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_11FMuGWJQBubJq_HHwQIVg",
+      "name": "Lane Seven Urban Hoodie Garment Dyed",
+      "category": "Apparel/Hoodies",
+      "brand": "Lane Seven",
+      "productionMethod": "DTG",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_2CK8ZHbUR66AWy-GWkDugg",
+      "name": "Comfort Colors Youth Garment-Dyed Heavyweight T-Shirt",
+      "category": "Apparel/Kids Clothing",
+      "brand": "Comfort Colors",
+      "productionMethod": "EMBROIDERY",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_M3HSE3JUTCOTbTs_LmLTMw",
+      "name": "Comfort Colors Unisex Garment-Dyed Hooded Sweatshirt",
+      "category": "Apparel/Hoodies",
+      "brand": "Comfort Colors",
+      "productionMethod": "EMBROIDERY",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_afd021a04f914a1fae",
+      "name": "All-Over Print Crop Tee",
+      "category": "Apparel/T-Shirts",
+      "brand": "Sublicolor",
+      "productionMethod": "ALL_OVER_PRINT",
+      "supportsBackendRendering": false
+    },
+    {
+      "productId": "pro_xPL7YjOBRQWVL50Im8eKAA",
+      "name": "Bella+Canvas Jersey Tank",
+      "category": "Apparel/Tank Tops",
+      "brand": "Bella+Canvas",
+      "productionMethod": "DTG",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_xacgglXiT12bHuGgta6h9g",
+      "name": "Gildan Classic Hoodie",
+      "category": "Apparel/Hoodies",
+      "brand": "Gildan",
+      "productionMethod": "DTFX",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_0cf324babe944c9d8a",
+      "name": "All-Over Print Women's Tank Top",
+      "category": "Apparel/Tank Tops",
+      "brand": "Sublicolor",
+      "productionMethod": "ALL_OVER_PRINT",
+      "supportsBackendRendering": false
+    },
+    {
+      "productId": "pro_e8da30cfb6df4f8c82",
+      "name": "Richardson Trucker Hat",
+      "category": "Accessories/Hats",
+      "brand": "Richardson",
+      "productionMethod": "EMBROIDERY",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_mwwgny37S_mMSwJklyGT5Q",
+      "name": "Bella+Canvas Jersey Tank",
+      "category": "Apparel/Tank Tops",
+      "brand": "Bella+Canvas",
+      "productionMethod": "DTFX",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_gUu4CvXsRm-BxogjB89KzA",
+      "name": "Gildan Classic Hoodie",
+      "category": "Apparel/Hoodies",
+      "brand": "Gildan",
+      "productionMethod": "DTG",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_t9PU-6SXRteEFJVveukdeA",
+      "name": "Placemat Set (4)",
+      "category": "Home & Living/Holiday",
+      "brand": "Allcolor",
+      "productionMethod": "SUBLIMATION",
+      "supportsBackendRendering": false
+    },
+    {
+      "productId": "pro_c899d29d5e504ba782",
+      "name": "Black Foot Sublimated Socks",
+      "category": "Accessories/Socks",
+      "brand": "Basket",
+      "productionMethod": "SUBLIMATION",
+      "supportsBackendRendering": false
+    },
+    {
+      "productId": "pro_14kNy0EJQkqopY-Z9Pm41A",
+      "name": "Gildan Classic Crewneck Sweatshirt",
+      "category": "Apparel/Sweatshirts",
+      "brand": "Gildan",
+      "productionMethod": "DTG",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_J_hvGZEIQHKQinmKAs0Egg",
+      "name": "AS Colour Premium Oversized Faded T-Shirt",
+      "category": "Apparel/T-Shirts",
+      "brand": "AS Colour",
+      "productionMethod": "EMBROIDERY",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_225EgiqLR46twTj-hVwwRg",
+      "name": "AS Colour Premium Oversized Faded T-Shirt",
+      "category": "Apparel/T-Shirts",
+      "brand": "AS Colour",
+      "productionMethod": "DTG",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_26e320173a5c414aa5",
+      "name": "All-Over Print Leggings",
+      "category": "Apparel/Bottoms",
+      "brand": "Sublicolor",
+      "productionMethod": "ALL_OVER_PRINT",
+      "supportsBackendRendering": false
+    },
+    {
+      "productId": "pro_9AVXuRf8QaiM14mai5ZcWQ",
+      "name": "Kiss-Cut Vinyl Decals",
+      "category": "Accessories/Stickers",
+      "brand": "Allcolor",
+      "productionMethod": "STICKER",
+      "supportsBackendRendering": false
+    },
+    {
+      "productId": "pro_47cc3ae6bb2b4598b7",
+      "name": "Stanley/Stella Organic Cotton T-Shirt",
+      "category": "Apparel/T-Shirts",
+      "brand": "Stanley/Stella",
+      "productionMethod": "DTG",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_1a8d1f40e76847d182",
+      "name": "Stanley/Stella Organic Cotton T-Shirt",
+      "category": "Apparel/T-Shirts",
+      "brand": "Stanley/Stella",
+      "productionMethod": "EMBROIDERY",
+      "supportsBackendRendering": false
+    },
+    {
+      "productId": "pro_9NQO8csiQPKQLSvGHwROkg",
+      "name": "SOL'S Unisex Sports Jersey",
+      "category": "Apparel/T-Shirts",
+      "brand": "SOL'S",
+      "productionMethod": "DTFX",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_60zZalF0S_qvXk3of8Sfeg",
+      "name": "Gildan Classic Crewneck Sweatshirt",
+      "category": "Apparel/Sweatshirts",
+      "brand": "Gildan",
+      "productionMethod": "DTFX",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_uy7i3MqjSEaopfV2uHojGw",
+      "name": "All-Over Print Boxy Football Jersey",
+      "category": "Apparel/T-Shirts",
+      "brand": "Sublicolor",
+      "productionMethod": "SUBLIMATION",
+      "supportsBackendRendering": false
+    },
+    {
+      "productId": "pro_7ce95852dc604199b4",
+      "name": "All-Over Print Sports Bra",
+      "category": "Apparel/Activewear",
+      "brand": "Sublicolor",
+      "productionMethod": "ALL_OVER_PRINT",
+      "supportsBackendRendering": false
+    },
+    {
+      "productId": "pro_fAO_wrOBTeSfVLgFXpxjwg",
+      "name": "Bella+Canvas Triblend Short Sleeve T-Shirt",
+      "category": "Apparel/T-Shirts",
+      "brand": "Bella+Canvas",
+      "productionMethod": "EMBROIDERY",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_Iwmij0FdSa-yI-t4jKnOSA",
+      "name": "Set of Business Cards",
+      "category": "Accessories/Standard Postcard",
+      "brand": "Allcolor",
+      "productionMethod": "PRINTED",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_-wHFTR2xRbO-5bYAvLSVng",
+      "name": "Hardcover Journal - Blank",
+      "category": "Accessories/Notebooks",
+      "brand": "Spoke",
+      "productionMethod": "UV",
+      "supportsBackendRendering": false
+    },
+    {
+      "productId": "pro_RE_5h1elTUO4fI76Y5b8Dg",
+      "name": "Lane Seven Urban Crewneck Sweatshirt",
+      "category": "Apparel/Sweatshirts",
+      "brand": "Lane Seven",
+      "productionMethod": "EMBROIDERY",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_2BlKPhJOR0ykg0GTKlW1zg",
+      "name": "MagSafe® Clear Case for iPhone®",
+      "category": "Accessories/Phone Accessories",
+      "brand": "Allcolor",
+      "productionMethod": "SUBLIMATION",
+      "supportsBackendRendering": false
+    },
+    {
+      "productId": "pro_RgRnLHwDRci57LfR2Z7seQ",
+      "name": "Pet Leash",
+      "category": "Accessories/Pet Accessories",
+      "brand": "Sublicolor",
+      "productionMethod": "SUBLIMATION",
+      "supportsBackendRendering": false
+    },
+    {
+      "productId": "pro_162",
+      "name": "Bella+Canvas Triblend Short Sleeve T-Shirt",
+      "category": "Apparel/T-Shirts",
+      "brand": "Bella+Canvas",
+      "productionMethod": "DTG",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_39opWs4LRzWBM9ISCKzLYQ",
+      "name": "Bella+Canvas Unisex Oversized Midweight Hoodie",
+      "category": "Apparel/Hoodies",
+      "brand": "Bella+Canvas",
+      "productionMethod": "EMBROIDERY",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_5txqjQSlSLiJ6gH6voRyYQ",
+      "name": "AS Colour Women's Relaxed Hoodie",
+      "category": "Apparel/Hoodies",
+      "brand": "AS Colour",
+      "productionMethod": "EMBROIDERY",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_4ZeCol9JSD-UFXXEKu0oDw",
+      "name": "All-Over Print Slip Dress",
+      "category": "Apparel/Dresses",
+      "brand": "Sublicolor",
+      "productionMethod": "SUBLIMATION",
+      "supportsBackendRendering": false
+    },
+    {
+      "productId": "pro_181",
+      "name": "Clear Case for iPhone®",
+      "category": "Accessories/Phone Accessories",
+      "brand": "Allcolor",
+      "productionMethod": "SUBLIMATION",
+      "supportsBackendRendering": false
+    },
+    {
+      "productId": "pro_9v_VJMjDRbOkx0IxCvxtyQ",
+      "name": "All-Over Print Flare Leggings",
+      "category": "Apparel/Bottoms",
+      "brand": "Sublicolor",
+      "productionMethod": "SUBLIMATION",
+      "supportsBackendRendering": false
+    },
+    {
+      "productId": "pro_Lb51U0TSTDeYSp_h8a-JtQ",
+      "name": "All-Over Print Unisex Cotton Sweatshirt",
+      "category": "Apparel/Sweatshirts",
+      "brand": "Sublicolor",
+      "productionMethod": "SUBLIMATION",
+      "supportsBackendRendering": false
+    },
+    {
+      "productId": "pro_8ULc2oZITRKO0d9viilMFg",
+      "name": "Garden Flag",
+      "category": "Accessories/Flags",
+      "brand": "Sublicolor",
+      "productionMethod": "SUBLIMATION",
+      "supportsBackendRendering": false
+    },
+    {
+      "productId": "pro_BedPJwZhRvaLnG0x2kfVzA",
+      "name": "Gildan Heavyweight T-Shirt",
+      "category": "Apparel/T-Shirts",
+      "brand": "Gildan",
+      "productionMethod": "DTFX",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_SFHE_HTJQkmi7ObFQbpNZA",
+      "name": "Knitted Unisex Plus Size Cardigan",
+      "category": "Apparel/Sweaters",
+      "brand": "Knitwise",
+      "productionMethod": "KNITTING",
+      "supportsBackendRendering": false
+    },
+    {
+      "productId": "pro_iuYHsSJQR5qfnaS_DiQ9tQ",
+      "name": "BagBase Urban Crossbody Bag",
+      "category": "Accessories/Bags",
+      "brand": "BagBase",
+      "productionMethod": "DTFX",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_zq1WLUHfRSC2G8L6BNWZVA",
+      "name": "Bella+Canvas Baby Jersey Short Sleeve Tee",
+      "category": "Apparel/Kids Clothing",
+      "brand": "Bella+Canvas",
+      "productionMethod": "EMBROIDERY",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_w9P3bRioRgOCMlzlMsO3HA",
+      "name": "Lane Seven Unisex Premium Quarter Zip Sweatshirt",
+      "category": "Apparel/Sweatshirts",
+      "brand": "Lane Seven",
+      "productionMethod": "EMBROIDERY",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_HjUzEUWhSBSa77b1sLtKTw",
+      "name": "Big Accessories Golf Rope Cap",
+      "category": "Accessories/Hats",
+      "brand": "Big Accessories",
+      "productionMethod": "DTFX",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_ab8c2d88d989421ba1",
+      "name": "Bella+Canvas Baby Jersey Short Sleeve Tee",
+      "category": "Apparel/Kids Clothing",
+      "brand": "Bella+Canvas",
+      "productionMethod": "DTG",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_NmGrLjGTTJOaVdPc2uv6ZA",
+      "name": "SOL'S Unisex Premium Pique Polo Shirt",
+      "category": "Apparel/Polo Shirts",
+      "brand": "SOL'S",
+      "productionMethod": "DTFX",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_A4V3H1yzSt2fhexTwPMYCg",
+      "name": "Champion Relaxed-Fit T-Shirt",
+      "category": "Apparel/T-Shirts",
+      "brand": "Champion",
+      "productionMethod": "EMBROIDERY",
+      "supportsBackendRendering": false
+    },
+    {
+      "productId": "pro_WrNMrEOORiS3V5hA8Bz4OA",
+      "name": "Comfort Colors Unisex Garment-Dyed Fleece Sweatpants",
+      "category": "Apparel/Bottoms",
+      "brand": "Comfort Colors",
+      "productionMethod": "DTG",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_2rm7OCxJTSmpw8keIxABOg",
+      "name": "All-Over Print Unisex Cotton Hoodie",
+      "category": "Apparel/Hoodies",
+      "brand": "Sublicolor",
+      "productionMethod": "SUBLIMATION",
+      "supportsBackendRendering": false
+    },
+    {
+      "productId": "pro_ZMg9WMyNTnuEnRBDE4Aa1A",
+      "name": "Bella+Canvas Women’s Heavyweight Garment Dye Tee",
+      "category": "Apparel/T-Shirts",
+      "brand": "Bella+Canvas",
+      "productionMethod": "DTFX",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_uYZnNXwpT22xIU5R8Fy_XQ",
+      "name": "Lane Seven Premium Full Zip Hoodie",
+      "category": "Apparel/Hoodies",
+      "brand": "Lane Seven",
+      "productionMethod": "EMBROIDERY",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_LOH9t4-rQPmRw8r6JzzKiA",
+      "name": " Knitted Unisex Zipped Bomber Jacket",
+      "category": "Apparel/Sweaters",
+      "brand": "Knitwise",
+      "productionMethod": "KNITTING",
+      "supportsBackendRendering": false
+    },
+    {
+      "productId": "pro_30b82b45c67847e090",
+      "name": "Cotton Heritage Men's Premium Tank Top",
+      "category": "Apparel/Tank Tops",
+      "brand": "Cotton Heritage",
+      "productionMethod": "EMBROIDERY",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_g81oozWVR5yq5aPlhNGf6Q",
+      "name": "Lane Seven Urban Hoodie",
+      "category": "Apparel/Hoodies",
+      "brand": "Lane Seven",
+      "productionMethod": "EMBROIDERY",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_RqkX3NcxTcaflqbVdCaH7g",
+      "name": "Lane Seven Premium Full Zip Hoodie",
+      "category": "Apparel/Hoodies",
+      "brand": "Lane Seven",
+      "productionMethod": "DTG",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_JDR6rRPiSf2ZZcdZv7kfBQ",
+      "name": "Lane Seven Urban Hoodie",
+      "category": "Apparel/Hoodies",
+      "brand": "Lane Seven",
+      "productionMethod": "DTG",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_exRjXKYlQEm72kFqOfPM-Q",
+      "name": "Stanley/Stella Women's Stella Isla V-Neck Tee",
+      "category": "Apparel/T-Shirts",
+      "brand": "Stanley/Stella",
+      "productionMethod": "DTG",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_e4677535402b4eeb81",
+      "name": "Gildan Heavyweight T-Shirt",
+      "category": "Apparel/T-Shirts",
+      "brand": "Gildan",
+      "productionMethod": "DTG",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_5e83ed05a7d7439d90",
+      "name": "Independent Trading Co. Pigment Dyed Joggers",
+      "category": "Apparel/Bottoms",
+      "brand": "Independent Trading Co.",
+      "productionMethod": "EMBROIDERY",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_16d14027368d4e1380",
+      "name": "All-Over Print Crop Top T-Shirt",
+      "category": "Apparel/T-Shirts",
+      "brand": "Sublicolor",
+      "productionMethod": "ALL_OVER_PRINT",
+      "supportsBackendRendering": false
+    },
+    {
+      "productId": "pro_9qrmiEUEQ9-fq-zYZOr4ww",
+      "name": "Yupoong Classic Dad Hat",
+      "category": "Accessories/Hats",
+      "brand": "Yupoong",
+      "productionMethod": "EMBROIDERY",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_0aad9ccaf31e46aaa7",
+      "name": "All-Over Print Pillow",
+      "category": "Home & Living/Pillows",
+      "brand": "Sublicolor",
+      "productionMethod": "ALL_OVER_PRINT",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_NwjwY8GJS_at8fKFhZDPPA",
+      "name": "Pet Feeding Mat",
+      "category": "Accessories/Pet Accessories",
+      "brand": "Allcolor",
+      "productionMethod": "SUBLIMATION",
+      "supportsBackendRendering": false
+    },
+    {
+      "productId": "pro_31837649f7494d55a5",
+      "name": "All-Over Print Premium Pillow Case",
+      "category": "Home & Living/Pillows",
+      "brand": "Sublicolor",
+      "productionMethod": "SUBLIMATION",
+      "supportsBackendRendering": false
+    },
+    {
+      "productId": "pro_a3f829815788451d91",
+      "name": "All-Over Print Premium Pillow",
+      "category": "Home & Living/Pillows",
+      "brand": "Sublicolor",
+      "productionMethod": "SUBLIMATION",
+      "supportsBackendRendering": false
+    },
+    {
+      "productId": "pro_AZf5B6ulREyJzwmRJhnKOA",
+      "name": "SOL'S Unisex Organic Raglan Sweatshirt",
+      "category": "Apparel/Sweatshirts",
+      "brand": "SOL'S",
+      "productionMethod": "DTFX",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_TiriSbcfRG6eFQcXiCTmkg",
+      "name": "Knitted Unisex Hoodie",
+      "category": "Apparel/Sweaters",
+      "brand": "Knitwise",
+      "productionMethod": "KNITTING",
+      "supportsBackendRendering": false
+    },
+    {
+      "productId": "pro_4557da81f18a428983",
+      "name": "All-Over Print Capri Leggings",
+      "category": "Apparel/Bottoms",
+      "brand": "Sublicolor",
+      "productionMethod": "SUBLIMATION",
+      "supportsBackendRendering": false
+    },
+    {
+      "productId": "pro_ye2p3meJTX-yPwo6rFXN2A",
+      "name": "Stanley/Stella Unisex Organic Ribbed Neck T-Shirt",
+      "category": "Apparel/T-Shirts",
+      "brand": "Stanley/Stella",
+      "productionMethod": "EMBROIDERY",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_608f843c73bc411295",
+      "name": "Champion Men’s Crewneck Sweatshirt",
+      "category": "Apparel/Sweatshirts",
+      "brand": "Champion",
+      "productionMethod": "EMBROIDERY",
+      "supportsBackendRendering": false
+    },
+    {
+      "productId": "pro_4932ab400111449b9b",
+      "name": "SOL'S Unisex Organic Sweatshirt",
+      "category": "Apparel/Sweatshirts",
+      "brand": "SOL'S",
+      "productionMethod": "DTG",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_z25FjC-LRPiu95zIY5RAYQ",
+      "name": "Stanley/Stella Unisex Organic Relaxed Hoodie",
+      "category": "Apparel/Hoodies",
+      "brand": "Stanley/Stella",
+      "productionMethod": "DTG",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_u6iNnkKMRrCpaZIfxdLY0g",
+      "name": "AS Colour Class Canvas Cap",
+      "category": "Accessories/Hats",
+      "brand": "AS Colour",
+      "productionMethod": "DTFX",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_AVRuaCJnTZmH2_vFLDdeIQ",
+      "name": "Stanley/Stella Unisex Relaxed Mid-Weight Chaser Hooded Sweatshirt",
+      "category": "Apparel/Hoodies",
+      "brand": "Stanley/Stella",
+      "productionMethod": "DTG",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_a73844d1f2124fc997",
+      "name": "SOL'S Unisex Organic Sweatshirt",
+      "category": "Apparel/Sweatshirts",
+      "brand": "SOL'S",
+      "productionMethod": "EMBROIDERY",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_hrBk7ByAQZCeG6DXY5MJmg",
+      "name": "Royce Brand Comfy Cord Sweatshirt",
+      "category": "Apparel/Sweatshirts",
+      "brand": "Royce Brand",
+      "productionMethod": "DTFX",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_FUJmudj0TL-QouKeg92U6A",
+      "name": "SOL'S Unisex Eco Raglan Hoodie",
+      "category": "Apparel/Hoodies",
+      "brand": "SOL'S",
+      "productionMethod": "EMBROIDERY",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_wxeN8ZuDSIWVSZa95AN-LQ",
+      "name": "Next Level Supersoft T-Shirt",
+      "category": "Apparel/T-Shirts",
+      "brand": "Next Level",
+      "productionMethod": "DTFX",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_babe0231d88c4eda88",
+      "name": "SOL'S Unisex Eco Raglan Hoodie",
+      "category": "Apparel/Hoodies",
+      "brand": "SOL'S",
+      "productionMethod": "DTG",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_871eada7472541908b",
+      "name": "All-Over Print Leggings with Pockets",
+      "category": "Apparel/Bottoms",
+      "brand": "Sublicolor",
+      "productionMethod": "ALL_OVER_PRINT",
+      "supportsBackendRendering": false
+    },
+    {
+      "productId": "pro_9blvEXZBR0266WsyzhglhQ",
+      "name": " Stanley/Stella Unisex Garment Dyed T-Shirt ",
+      "category": "Apparel/T-Shirts",
+      "brand": "Stanley/Stella",
+      "productionMethod": "DTG",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_EIphwG2STWyVtuJmv2be_Q",
+      "name": "Hardcover Journal - Ruled Lines",
+      "category": "Accessories/Notebooks",
+      "brand": "Spoke",
+      "productionMethod": "UV",
+      "supportsBackendRendering": false
+    },
+    {
+      "productId": "pro_dHEzLH3PTWuMlasEn48DOw",
+      "name": "Lane Seven Unisex Premium Quarter Zip Sweatshirt ",
+      "category": "Apparel/Sweatshirts",
+      "brand": "Lane Seven",
+      "productionMethod": "DTFX",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_7e0b6faa756c4fea88",
+      "name": "Greeting Card",
+      "category": "Accessories/Standard Postcard",
+      "brand": "Allcolor",
+      "productionMethod": "PRINTED",
+      "supportsBackendRendering": false
+    },
+    {
+      "productId": "pro_4a2ee4301ccc465ab3",
+      "name": "All-Over Print Bomber Jacket",
+      "category": "Apparel/Jackets",
+      "brand": "Sublicolor",
+      "productionMethod": "ALL_OVER_PRINT",
+      "supportsBackendRendering": false
+    },
+    {
+      "productId": "pro_3e7ecf3562a14dd29b",
+      "name": "All-Over Print Men's Rash Guard",
+      "category": "Apparel/Long Sleeve Tees",
+      "brand": "Sublicolor",
+      "productionMethod": "SUBLIMATION",
+      "supportsBackendRendering": false
+    },
+    {
+      "productId": "pro_SJmfUn0YSOOwCATTBEoQKw",
+      "name": "Hardcover Bound Notebook | JournalBook®",
+      "category": "Accessories/Notebooks",
+      "brand": "Spoke",
+      "productionMethod": "UV",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_87a51e0a16ab42f9ae",
+      "name": "Bella+Canvas Youth Short Sleeve T-Shirt",
+      "category": "Apparel/Kids Clothing",
+      "brand": "Bella+Canvas",
+      "productionMethod": "DTG",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_JKZWHm1OQWSGzgPYB3kYFw",
+      "name": "Stanley/Stella Women's Organic Crew Neck Sweatshirt",
+      "category": "Apparel/Sweatshirts",
+      "brand": "Stanley/Stella",
+      "productionMethod": "EMBROIDERY",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_-DaNZnkrSOuQ_6Pf-6iAIg",
+      "name": "Stanley/Stella Unisex Freestyler Heavyweight Long Sleeve Tee",
+      "category": "Apparel/Long Sleeve Tees",
+      "brand": "Stanley/Stella",
+      "productionMethod": "DTFX",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_84a6a84c94de4fdca2",
+      "name": "Flexfit Bucket Hat",
+      "category": "Accessories/Hats",
+      "brand": "Flexfit",
+      "productionMethod": "EMBROIDERY",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_ODh_gv0ESl6jIcRfvSww0w",
+      "name": "Gildan Youth Classic Tee",
+      "category": "Apparel/Kids Clothing",
+      "brand": "Gildan",
+      "productionMethod": "DTG",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_EfhZQjDdRDqvrbXEc6r9wA",
+      "name": "Stanley/Stella Women's Organic Crew Neck Sweatshirt",
+      "category": "Apparel/Sweatshirts",
+      "brand": "Stanley/Stella",
+      "productionMethod": "DTG",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_jC37DB6MStW5Mwach_3bFg",
+      "name": "Gildan Youth Classic Tee",
+      "category": "Apparel/Kids Clothing",
+      "brand": "Gildan",
+      "productionMethod": "DTFX",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_8wqYK-NTSH2lZQQ1PuDODQ",
+      "name": "AS Colour Box Minus Hood",
+      "category": "Apparel/Hoodies",
+      "brand": "AS Colour",
+      "productionMethod": "DTFX",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_xVxqyeh6T2GlRkVPvmodkw",
+      "name": "Gildan Youth Classic Tee",
+      "category": "Apparel/Kids Clothing",
+      "brand": "Gildan",
+      "productionMethod": "EMBROIDERY",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_N__f9U5XQJqcP_oCvwk2rw",
+      "name": "Soy Wax Candle In A Clear Glass Jar",
+      "category": "Home & Living/Candles",
+      "brand": "Allcolor",
+      "productionMethod": "PRINTED",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_ndAoBXloRZOHFjz7wyraWQ",
+      "name": "Knitted Unisex Turtle Neck Sweater",
+      "category": "Apparel/Sweaters",
+      "brand": "Knitwise",
+      "productionMethod": "KNITTING",
+      "supportsBackendRendering": false
+    },
+    {
+      "productId": "pro_NagSmUQoR9-cThpCW5qZBw",
+      "name": "Royce Brand Comfy Cord Sweatshirt",
+      "category": "Apparel/Sweatshirts",
+      "brand": "Royce Brand",
+      "productionMethod": "EMBROIDERY",
+      "supportsBackendRendering": false
+    },
+    {
+      "productId": "pro_ZF9p8G6WQ4mF4Z5y18IRxw",
+      "name": " Lane Seven Unisex Super Heavyweight Hoodie",
+      "category": "Apparel/Hoodies",
+      "brand": "Lane Seven",
+      "productionMethod": "EMBROIDERY",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_hfU_ObMmSM6WkdnLK_vPmQ",
+      "name": "Knitted Unisex V Neck Classic Fit Sweater",
+      "category": "Apparel/Sweaters",
+      "brand": "Knitwise",
+      "productionMethod": "KNITTING",
+      "supportsBackendRendering": false
+    },
+    {
+      "productId": "pro_lukPUKFjTO2rqTTdd0w-Zg",
+      "name": "Stanley/Stella Unisex Organic Hoodie",
+      "category": "Apparel/Hoodies",
+      "brand": "Stanley/Stella",
+      "productionMethod": "EMBROIDERY",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_pU_Ph4IURkeynA6vNLnL0Q",
+      "name": "Karst Bound Notebook",
+      "category": "Accessories/Notebooks",
+      "brand": "Spoke",
+      "productionMethod": "UV",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_0b1e46cc9bb141569b",
+      "name": "SOL'S Stellar Kids Eco Hoodie",
+      "category": "Apparel/Kids Clothing",
+      "brand": "SOL'S",
+      "productionMethod": "DTG",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_79afd248d4ff4f6da4",
+      "name": "Flexfit Visor",
+      "category": "Accessories/Hats",
+      "brand": "Flexfit",
+      "productionMethod": "EMBROIDERY",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_69437fbde05a4d5882",
+      "name": "Atlantis Ribbed Knit Beanie",
+      "category": "Accessories/Hats",
+      "brand": "Atlantis",
+      "productionMethod": "EMBROIDERY",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_Hg1moNh-R7Gma2ACFTi2JQ",
+      "name": "Shaka Wear Max Heavyweight T-Shirt",
+      "category": "Apparel/T-Shirts",
+      "brand": "Shaka Wear",
+      "productionMethod": "DTFX",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_dzdIBRpyQQCjCIwGqGhDjg",
+      "name": "Next Level Supersoft T-Shirt",
+      "category": "Apparel/T-Shirts",
+      "brand": "Next Level",
+      "productionMethod": "DTG",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_sYPpVppmTqyGQtXVu5tolg",
+      "name": "Next Level Supersoft T-Shirt",
+      "category": "Apparel/T-Shirts",
+      "brand": "Next Level",
+      "productionMethod": "EMBROIDERY",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_9IEPqxSWRWm_pCsJTuFTbQ",
+      "name": "Knitted Unisex Quarter Zip Sweater",
+      "category": "Apparel/Sweaters",
+      "brand": "Knitwise",
+      "productionMethod": "KNITTING",
+      "supportsBackendRendering": false
+    },
+    {
+      "productId": "pro_b257653b05f9454084",
+      "name": "Cotton Heritage Premium Sweatshirt",
+      "category": "Apparel/Sweatshirts",
+      "brand": "Cotton Heritage",
+      "productionMethod": "EMBROIDERY",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_Wt35eD3uTT6GsN0WXa3pZA",
+      "name": "Under Armour® Athletic T-Shirt",
+      "category": "Apparel/T-Shirts",
+      "brand": "Under Armour",
+      "productionMethod": "DTFX",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_9225cd05703244a291",
+      "name": "All-Over Print Drawstring Bag",
+      "category": "Accessories/Bags",
+      "brand": "Sublicolor",
+      "productionMethod": "SUBLIMATION",
+      "supportsBackendRendering": false
+    },
+    {
+      "productId": "pro_267",
+      "name": "Clear Case for Samsung®",
+      "category": "Accessories/Phone Accessories",
+      "brand": "Allcolor",
+      "productionMethod": "SUBLIMATION",
+      "supportsBackendRendering": false
+    },
+    {
+      "productId": "pro_UljGvUaOTZiQ5xObkTDGxw",
+      "name": "Knitted Kids Crewneck Sweater Classic Fit",
+      "category": "Apparel/Sweaters",
+      "brand": "Knitwise",
+      "productionMethod": "KNITTING",
+      "supportsBackendRendering": false
+    },
+    {
+      "productId": "pro_c30181901b0049b8b4",
+      "name": "All-Over Print Yoga Capri Leggings",
+      "category": "Apparel/Bottoms",
+      "brand": "Sublicolor",
+      "productionMethod": "ALL_OVER_PRINT",
+      "supportsBackendRendering": false
+    },
+    {
+      "productId": "pro_ERCBw3XuTAyBtUAh8kXfiw",
+      "name": "Cotton Heritage Men's Premium Short Sleeve Tee",
+      "category": "Apparel/T-Shirts",
+      "brand": "Cotton Heritage",
+      "productionMethod": "DTG",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_M4qDVsunSaC5rOl3fckmmw",
+      "name": "Tultex Fine Jersey Raglan Tee ",
+      "category": "Apparel/Long Sleeve Tees",
+      "brand": "Tultex",
+      "productionMethod": "EMBROIDERY",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_yQ1UToqYSKGFIvhbhbs35Q",
+      "name": "Knitted Kids Crewneck Sweater Relaxed Fit",
+      "category": "Apparel/Sweaters",
+      "brand": "Knitwise",
+      "productionMethod": "KNITTING",
+      "supportsBackendRendering": false
+    },
+    {
+      "productId": "pro_6Bpv2ppeRQinzGwuQqmMYw",
+      "name": "Cotton Heritage Men's Premium Short Sleeve Tee",
+      "category": "Apparel/T-Shirts",
+      "brand": "Cotton Heritage",
+      "productionMethod": "EMBROIDERY",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_b017OW6DSX6CfI0muPpb7w",
+      "name": "Bella+Canvas Unisex Oversized Midweight Sweatshirt",
+      "category": "Apparel/Sweatshirts",
+      "brand": "Bella+Canvas",
+      "productionMethod": "EMBROIDERY",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_8651c9165922482da0",
+      "name": "Tultex Fine Jersey Raglan Tee",
+      "category": "Apparel/Long Sleeve Tees",
+      "brand": "Tultex",
+      "productionMethod": "DTG",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_roTTCavJRYOvlM3E-jZ5dg",
+      "name": " Bella+Canvas Women's Garment Dye Cropped Tee",
+      "category": "Apparel/Crop Tops",
+      "brand": "Bella+Canvas",
+      "productionMethod": "DTFX",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_LLwXvCN7RjiTe_J3N4EYBA",
+      "name": "Cotton Heritage Men's Premium Short Sleeve Tee",
+      "category": "Apparel/T-Shirts",
+      "brand": "Cotton Heritage",
+      "productionMethod": "DTFX",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_GeIZVqi6TjivHzrizM1KKQ",
+      "name": "Knitted Unisex Plus Size Crewneck Sweater",
+      "category": "Apparel/Sweaters",
+      "brand": "Knitwise",
+      "productionMethod": "KNITTING",
+      "supportsBackendRendering": false
+    },
+    {
+      "productId": "pro_PFAKiNZBQuqPinMkeIITEQ",
+      "name": "Lane Seven Premium Crewneck Sweatshirt",
+      "category": "Apparel/Sweatshirts",
+      "brand": "Lane Seven",
+      "productionMethod": "DTFX",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_2O8NDLp6TFGBttqSHDpK2Q",
+      "name": "Jigsaw Puzzle",
+      "category": "Home & Living/Puzzles",
+      "brand": "All Jigsaw",
+      "productionMethod": "SUBLIMATION",
+      "supportsBackendRendering": false
+    },
+    {
+      "productId": "pro_12abde5f29c34ffbb2",
+      "name": "Otto Knit Beanie",
+      "category": "Accessories/Hats",
+      "brand": "Otto Cap",
+      "productionMethod": "EMBROIDERY",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_edf6683f16cb4cf49b",
+      "name": "Yupoong Retro Trucker Hat",
+      "category": "Accessories/Hats",
+      "brand": "Yupoong",
+      "productionMethod": "EMBROIDERY",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_1nCF0eI2SQed0-8f0KPP0g",
+      "name": "SOL'S Unisex Organic Raglan Sweatshirt",
+      "category": "Apparel/Sweatshirts",
+      "brand": "SOL'S",
+      "productionMethod": "DTG",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_9zesYG_BRDyTifPLOsq3vQ",
+      "name": "Econscious Eco-Friendly Tote Bag",
+      "category": "Accessories/Bags",
+      "brand": "Econscious",
+      "productionMethod": "EMBROIDERY",
+      "supportsBackendRendering": false
+    },
+    {
+      "productId": "pro_nbzZuIKIRnGSoOHdUmRN9w",
+      "name": "Stanley/Stella Unisex Organic Oversized T-Shirt",
+      "category": "Apparel/T-Shirts",
+      "brand": "Stanley/Stella",
+      "productionMethod": "DTG",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_i80f7vNJRQuiRtM3eILBxA",
+      "name": "Knitted Blanket",
+      "category": "Home & Living/Blankets",
+      "brand": "Knitwise",
+      "productionMethod": "KNITTING",
+      "supportsBackendRendering": false
+    },
+    {
+      "productId": "pro_97e7d2acfa5f4375bb",
+      "name": "All-Over Print Tank Top",
+      "category": "Apparel/Tank Tops",
+      "brand": "Sublicolor",
+      "productionMethod": "ALL_OVER_PRINT",
+      "supportsBackendRendering": false
+    },
+    {
+      "productId": "pro_sbzBleHhQiCrCg2lhMvt-Q",
+      "name": "Bella+Canvas Youth Short Sleeve T-Shirt",
+      "category": "Apparel/Kids Clothing",
+      "brand": "Bella+Canvas",
+      "productionMethod": "EMBROIDERY",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_YEvmJr_pRGO3wi-j2T_xtg",
+      "name": "AS Colour Unisex Relax Faded Hood",
+      "category": "Apparel/Hoodies",
+      "brand": "AS Colour",
+      "productionMethod": "DTG",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_pYqJ8kWCQfyRYF0ZllNUTA",
+      "name": "Gaming Mouse Pad",
+      "category": "Accessories/Desk Mats",
+      "brand": "Allcolor",
+      "productionMethod": "SUBLIMATION",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_149a5b8d86ae4219aa",
+      "name": "All-Over Print Backpack",
+      "category": "Accessories/Bags",
+      "brand": "Sublicolor",
+      "productionMethod": "ALL_OVER_PRINT",
+      "supportsBackendRendering": false
+    },
+    {
+      "productId": "pro_3urOKteTRXmHmLyvNM_48w",
+      "name": "Stanley/Stella Unisex Organic Oversized T-Shirt",
+      "category": "Apparel/T-Shirts",
+      "brand": "Stanley/Stella",
+      "productionMethod": "DTFX",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_RROwQXenTG6nC3ZoztM7lQ",
+      "name": "Flexfit Mesh Back Trucker Hat",
+      "category": "Accessories/Hats",
+      "brand": "Flexfit",
+      "productionMethod": "EMBROIDERY",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_0a6837d41a7e4b08ae",
+      "name": "Yupoong Trucker Cap",
+      "category": "Accessories/Hats",
+      "brand": "Yupoong",
+      "productionMethod": "EMBROIDERY",
+      "supportsBackendRendering": false
+    },
+    {
+      "productId": "pro_ayaWW0o9TjWE7QwwZ4RGqA",
+      "name": "Men's Athletic Shoes",
+      "category": "Accessories/Shoes",
+      "brand": "Allcolor",
+      "productionMethod": "SUBLIMATION",
+      "supportsBackendRendering": false
+    },
+    {
+      "productId": "pro_sO8r9drtQQaGEzzJ8bUHeg",
+      "name": "Bella+Canvas Baby Short Sleeve One Piece",
+      "category": "Apparel/Kids Clothing",
+      "brand": "Bella+Canvas",
+      "productionMethod": "EMBROIDERY",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_gTvn3dKWSr-bkXTbSHy6Rg",
+      "name": "Bella+Canvas Supersoft Long Sleeve T-Shirt",
+      "category": "Apparel/Long Sleeve Tees",
+      "brand": "Bella+Canvas",
+      "productionMethod": "DTG",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_DZkw80OUR3erDir8RiP2rw",
+      "name": "Independent Trading Co. Fleece Zip Up Hoodie",
+      "category": "Apparel/Hoodies",
+      "brand": "Independent Trading Co.",
+      "productionMethod": "EMBROIDERY",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_kRSsoYjwSoyyTEmWko5o0A",
+      "name": "Framed High-Quality Matte Poster",
+      "category": "Home & Living/Wall Art",
+      "brand": "Allcolor",
+      "productionMethod": "PRINTED",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_IAp5p98JRVazpjc7MzTBzg",
+      "name": "Bella+Canvas Supersoft Long Sleeve T-Shirt",
+      "category": "Apparel/Long Sleeve Tees",
+      "brand": "Bella+Canvas",
+      "productionMethod": "EMBROIDERY",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_Dtq_da8dR82WUJt4CcZmrA",
+      "name": "Bella+Canvas Unisex Oversized Boxy Tee",
+      "category": "Apparel/T-Shirts",
+      "brand": "Bella+Canvas",
+      "productionMethod": "DTG",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_87106e8200b84e15b9",
+      "name": "Embroidered Cooking Apron",
+      "category": "Home & Living/Aprons",
+      "brand": "Liberty Bags",
+      "productionMethod": "EMBROIDERY",
+      "supportsBackendRendering": false
+    },
+    {
+      "productId": "pro_3b62f1a76ced4b0e91",
+      "name": "Champion Men’s Crewneck Sweatshirt",
+      "category": "Apparel/Sweatshirts",
+      "brand": "Champion",
+      "productionMethod": "DTG",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_sBlASJ6lTXObwpVZiJDHrQ",
+      "name": "Stainless Steel Tumbler with a Straw",
+      "category": "Drinkware/Tumblers",
+      "brand": "Allcolor",
+      "productionMethod": "UV",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_XEiJj0okRsKaQCItso_FoA",
+      "name": "All-Over Print Recycled Hockey Fan Jersey",
+      "category": "Apparel/Long Sleeve Tees",
+      "brand": "Sublicolor",
+      "productionMethod": "SUBLIMATION",
+      "supportsBackendRendering": false
+    },
+    {
+      "productId": "pro_BzuF8U5SQN69F7-3QH1lkQ",
+      "name": "Knitted Beanie",
+      "category": "Accessories/Hats",
+      "brand": "Knitwise",
+      "productionMethod": "KNITTING",
+      "supportsBackendRendering": false
+    },
+    {
+      "productId": "pro_4b5a93f26f5a4aa18c",
+      "name": "Bella+Canvas Women's Flowy Muscle Tank",
+      "category": "Apparel/Tank Tops",
+      "brand": "Bella+Canvas",
+      "productionMethod": "DTG",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_QkxQQ6lpThagbimtE1PbPA",
+      "name": "Stanley/Stella Unisex Organic T-Shirt",
+      "category": "Apparel/T-Shirts",
+      "brand": "Stanley/Stella",
+      "productionMethod": "EMBROIDERY",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_w_7C1xyySHiquXONlBoWrA",
+      "name": "Bella+Canvas Toddler T-Shirt",
+      "category": "Apparel/Kids Clothing",
+      "brand": "Bella+Canvas",
+      "productionMethod": "EMBROIDERY",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_9a40f9ff4cfe42c5ac",
+      "name": "Rabbit Skins Baby Short Sleeve Bodysuit",
+      "category": "Apparel/Kids Clothing",
+      "brand": "Rabbit Skins",
+      "productionMethod": "DTG",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_9ffee09919bc4fe8b1",
+      "name": "All-Over Print Youth Leggings",
+      "category": "Apparel/Kids Clothing",
+      "brand": "Sublicolor",
+      "productionMethod": "ALL_OVER_PRINT",
+      "supportsBackendRendering": false
+    },
+    {
+      "productId": "pro_x5cx7m2PRiGZVE9ei_s4yQ",
+      "name": "Bella+Canvas Women's Fleece Crop Hoodie",
+      "category": "Apparel/Crop Tops",
+      "brand": "Bella+Canvas",
+      "productionMethod": "EMBROIDERY",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_zk5p82pQTtyqRWw6SKbAuA",
+      "name": "Bella+Canvas Short Sleeve V-Neck Jersey T-Shirt",
+      "category": "Apparel/T-Shirts",
+      "brand": "Bella+Canvas",
+      "productionMethod": "EMBROIDERY",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_99dc11a51e574aec87",
+      "name": "Champion Long Sleeve Shirt",
+      "category": "Apparel/Long Sleeve Tees",
+      "brand": "Champion",
+      "productionMethod": "DTG",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_SSfihsRfQhKraIlnNuL2zA",
+      "name": "Jerzees Unisex Joggers",
+      "category": "Apparel/Bottoms",
+      "brand": "Jerzees",
+      "productionMethod": "EMBROIDERY",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_e1ff99d4d6154e6abf",
+      "name": "Champion Packable Jacket",
+      "category": "Apparel/Jackets",
+      "brand": "Champion",
+      "productionMethod": "EMBROIDERY",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_qdrxJKTSRzCuL6VP-hQXuA",
+      "name": "Richardson Five-Panel Classic Rope Cap",
+      "category": "Accessories/Hats",
+      "brand": "Richardson",
+      "productionMethod": "DTFX",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_386c05f635934cc893",
+      "name": "All-Over Print Skater Dress",
+      "category": "Apparel/Dresses",
+      "brand": "Sublicolor",
+      "productionMethod": "SUBLIMATION",
+      "supportsBackendRendering": false
+    },
+    {
+      "productId": "pro_IonNlU72RsCT7yj1TGWmFA",
+      "name": "Stanley/Stella Unisex Organic T-Shirt",
+      "category": "Apparel/T-Shirts",
+      "brand": "Stanley/Stella",
+      "productionMethod": "DTG",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_Pio-Rw6YRaKWEAOKeeUe9Q",
+      "name": "Rabbit Skins Kids Crew Neck Sweatshirt",
+      "category": "Apparel/Kids Clothing",
+      "brand": "Rabbit Skins",
+      "productionMethod": "EMBROIDERY",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_wIgk77XsQiqUsK10sLxD8A",
+      "name": "Bella+Canvas Women's Fleece Crop Hoodie",
+      "category": "Apparel/Crop Tops",
+      "brand": "Bella+Canvas",
+      "productionMethod": "DTG",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_udXxVC5wQBms9fXopAms3w",
+      "name": "Otto Cap Garment-Washed Baseball Cap",
+      "category": "Accessories/Hats",
+      "brand": "Otto Cap",
+      "productionMethod": "EMBROIDERY",
+      "supportsBackendRendering": false
+    },
+    {
+      "productId": "pro_03d87f32d60d4f23bf",
+      "name": "Yupoong Flat Snapback Cap",
+      "category": "Accessories/Hats",
+      "brand": "Yupoong",
+      "productionMethod": "EMBROIDERY",
+      "supportsBackendRendering": false
+    },
+    {
+      "productId": "pro_jdRtdbSURmauaeahssYxeQ",
+      "name": "AS Colour Premium Oversized Faded T-Shirt",
+      "category": "Apparel/T-Shirts",
+      "brand": "AS Colour",
+      "productionMethod": "DTFX",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_1BGgRpFrQCSYM5ErNQXkkA",
+      "name": "Bella+Canvas Women's Garment Dye Shorts",
+      "category": "Apparel/Bottoms",
+      "brand": "Bella+Canvas",
+      "productionMethod": "DTFX",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_31c84f7365a3487db9",
+      "name": "All-Over Print Kids Rash Guard",
+      "category": "Apparel/Kids Clothing",
+      "brand": "Sublicolor",
+      "productionMethod": "ALL_OVER_PRINT",
+      "supportsBackendRendering": false
+    },
+    {
+      "productId": "pro_Dt-YHffESNWZWihNYujr0w",
+      "name": "Stanley/Stella Women's Organic Ribbed Neck T-Shirt",
+      "category": "Apparel/T-Shirts",
+      "brand": "Stanley/Stella",
+      "productionMethod": "DTG",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_3Ttr7zN_TRaFg-wQbD3Ibw",
+      "name": "Set of 5 Pin Buttons",
+      "category": "Accessories/Pins",
+      "brand": "Sublicolor",
+      "productionMethod": "SUBLIMATION",
+      "supportsBackendRendering": false
+    },
+    {
+      "productId": "pro_Tt5YK5XJSJ6rU2CnDqdo9w",
+      "name": " CamelBak Thrive® Flip Straw Water Bottle",
+      "category": "Drinkware/Water Bottles",
+      "brand": "Spoke",
+      "productionMethod": "UV",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_a448a4717f2f477e86",
+      "name": "Bella+Canvas Baby Short Sleeve One Piece ",
+      "category": "Apparel/Kids Clothing",
+      "brand": "Bella+Canvas",
+      "productionMethod": "DTG",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_KQGjKFASQE2mTp9w076gSQ",
+      "name": "Stanley/Stella Organic Cotton Kids T-Shirt",
+      "category": "Apparel/Kids Clothing",
+      "brand": "Stanley/Stella",
+      "productionMethod": "DTG",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_Z2U7-l6gRbueWgCtVwPToA",
+      "name": "Bella+Canvas Unisex Hooded Long Sleeve Tee ",
+      "category": "Apparel/Long Sleeve Tees",
+      "brand": "Bella+Canvas",
+      "productionMethod": "DTFX",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_Jehzj139SlmHXHsODLpbGg",
+      "name": "Gildan Youth Sports Tee",
+      "category": "Apparel/Kids Clothing",
+      "brand": "Gildan",
+      "productionMethod": "EMBROIDERY",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_320",
+      "name": "All-Over Print Recycled Unisex Sweatshirt",
+      "category": "Apparel/Sweatshirts",
+      "brand": "Sublicolor",
+      "productionMethod": "ALL_OVER_PRINT",
+      "supportsBackendRendering": false
+    },
+    {
+      "productId": "pro_el-JNlFgRBSlCvR6jn0svQ",
+      "name": "Econscious Organic Cotton Tote",
+      "category": "Accessories/Bags",
+      "brand": "Econscious",
+      "productionMethod": "EMBROIDERY",
+      "supportsBackendRendering": false
+    },
+    {
+      "productId": "pro_7cIdZpgFT92Apc-R5PKjAg",
+      "name": "Gildan Youth Sports Tee",
+      "category": "Apparel/Kids Clothing",
+      "brand": "Gildan",
+      "productionMethod": "DTFX",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_DuUfqAjgRmmzvHLF1hPIlg",
+      "name": "Stanley/Stella Organic Cotton T-Shirt",
+      "category": "Apparel/T-Shirts",
+      "brand": "Stanley/Stella",
+      "productionMethod": "DTFX",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_LZJ-TFBKTrSeq7Db3u8_SQ",
+      "name": "AS Colour Women's Classic Crop Tee",
+      "category": "Apparel/Crop Tops",
+      "brand": "AS Colour",
+      "productionMethod": "DTFX",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_3004c1c36d6a48b481",
+      "name": "Flip-Flops",
+      "category": "Accessories/Shoes",
+      "brand": "Allcolor",
+      "productionMethod": "SUBLIMATION",
+      "supportsBackendRendering": false
+    },
+    {
+      "productId": "pro_3dc77725fdeb42eaba",
+      "name": "Bella+Canvas Muscle Tank",
+      "category": "Apparel/Tank Tops",
+      "brand": "Bella+Canvas",
+      "productionMethod": "EMBROIDERY",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_9T8nQsxGROKwcQxFoY-KeQ",
+      "name": "All-Over Print Crossover Leggings with Pockets",
+      "category": "Apparel/Bottoms",
+      "brand": "Sublicolor",
+      "productionMethod": "SUBLIMATION",
+      "supportsBackendRendering": false
+    },
+    {
+      "productId": "pro_YjH-kTehTjyaRgp9Y8kAbw",
+      "name": "Stanley/Stella Women's Sculpted Heavyweight Zip-Thru Hoodie",
+      "category": "Apparel/Hoodies",
+      "brand": "Stanley/Stella",
+      "productionMethod": "DTFX",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_15bc29bc8a324d449d",
+      "name": "Enhanced Matte Paper Poster",
+      "category": "Home & Living/Wall Art",
+      "brand": "Allcolor",
+      "productionMethod": "PRINTED",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_ltQ1sWE2Qq6Xl1I69D1R3A",
+      "name": "Stanley/Stella Unisex Pullover Sweatshirt",
+      "category": "Apparel/Sweatshirts",
+      "brand": "Stanley/Stella",
+      "productionMethod": "DTFX",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_RU96lVcqQ9-OK7AP-DIcMQ",
+      "name": "SOL'S Stellar Kids Eco Hoodie",
+      "category": "Apparel/Kids Clothing",
+      "brand": "SOL'S",
+      "productionMethod": "EMBROIDERY",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_PAOdznORTp-UnxI8sfxopw",
+      "name": "All-Over Print Women's Long Sleeve Pajama Top",
+      "category": "Apparel/Sleepwear",
+      "brand": "Sublicolor",
+      "productionMethod": "SUBLIMATION",
+      "supportsBackendRendering": false
+    },
+    {
+      "productId": "pro_mmQSH5rhRpu6lOet69TdCg",
+      "name": "Bella+Canvas Unisex Sponge Fleece Raglan Sweatshirt",
+      "category": "Apparel/Sweatshirts",
+      "brand": "Bella+Canvas",
+      "productionMethod": "DTG",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_YAUq6YCmQPyale243AAH0Q",
+      "name": "Bella+Canvas Unisex Staple Eco T-Shirt",
+      "category": "Apparel/T-Shirts",
+      "brand": "Bella+Canvas",
+      "productionMethod": "DTG",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_dlwYP4cPSU686r92tQtfeg",
+      "name": "All-Over Print Women's Short Sleeve Pajama Top",
+      "category": "Apparel/Sleepwear",
+      "brand": "Sublicolor",
+      "productionMethod": "SUBLIMATION",
+      "supportsBackendRendering": false
+    },
+    {
+      "productId": "pro_eNOFhHLhSCeYmzns0ZlcYQ",
+      "name": "All-Over Print Youth Recycled Sports Jersey",
+      "category": "Apparel/Kids Clothing",
+      "brand": "Sublicolor",
+      "productionMethod": "ALL_OVER_PRINT",
+      "supportsBackendRendering": false
+    },
+    {
+      "productId": "pro_MfLju-lLRlO81JP6h-1ndQ",
+      "name": "AS Colour Stencil Hoodie",
+      "category": "Apparel/Hoodies",
+      "brand": "AS Colour",
+      "productionMethod": "DTG",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_382",
+      "name": "Stainless Steel Water Bottle",
+      "category": "Drinkware/Water Bottles",
+      "brand": "Allcolor",
+      "productionMethod": "SUBLIMATION",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_e52717efe1f9444b99",
+      "name": "Desk Mat 12\" x 18\"",
+      "category": "Accessories/Desk Mats",
+      "brand": "Spoke",
+      "productionMethod": "SUBLIMATION",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_27WhPXBCSWq817VYXNHqMQ",
+      "name": "Women's Slip-On Canvas Shoes",
+      "category": "Accessories/Shoes",
+      "brand": "Allcolor",
+      "productionMethod": "SUBLIMATION",
+      "supportsBackendRendering": false
+    },
+    {
+      "productId": "pro_jxzU4X9-SpuG6MnU0DDPIg",
+      "name": "Knitted Cardigan Without Pocket",
+      "category": "Apparel/Sweaters",
+      "brand": "Knitwise",
+      "productionMethod": "KNITTING",
+      "supportsBackendRendering": false
+    },
+    {
+      "productId": "pro_Kz0UCqTmRsia-T2cDNK0eQ",
+      "name": "Shaka Wear Unisex Max Heavyweight Short Sleeve",
+      "category": "Apparel/T-Shirts",
+      "brand": "Shaka Wear",
+      "productionMethod": "DTG",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_lcY8lsUxT0abgQ35lT919g",
+      "name": "H2Go Bolt Stainless Steel Water Bottle",
+      "category": "Drinkware/Water Bottles",
+      "brand": "Spoke",
+      "productionMethod": "UV",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_cf65a8a7d3a94c4ca7",
+      "name": "All-Over Print Kids Leggings",
+      "category": "Apparel/Kids Clothing",
+      "brand": "Sublicolor",
+      "productionMethod": "ALL_OVER_PRINT",
+      "supportsBackendRendering": false
+    },
+    {
+      "productId": "pro_YjbI31JRRTec8Rv2OESzDg",
+      "name": "Pinnacle Vacuum Insulated Travel Tumbler With Straw",
+      "category": "Drinkware/Tumblers",
+      "brand": "Spoke",
+      "productionMethod": "LASER_ETCHED",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_379",
+      "name": "Big Accessories Bucket Hat",
+      "category": "Accessories/Hats",
+      "brand": "Big Accessories",
+      "productionMethod": "EMBROIDERY",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_quHTYBtVRFqTh6ODh8g9Bw",
+      "name": "Knitted Crewneck Sweater Classic Fit",
+      "category": "Apparel/Sweaters",
+      "brand": "Knitwise",
+      "productionMethod": "KNITTING",
+      "supportsBackendRendering": false
+    },
+    {
+      "productId": "pro_UJaTpYSFRGq4KzB8tEQ8Bg",
+      "name": "Insulated Tumbler with a Straw",
+      "category": "Drinkware/Tumblers",
+      "brand": "Spoke",
+      "productionMethod": "LASER_ETCHED",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_0g-taS96SNG72vtsRqa9dg",
+      "name": "Stanley/Stella Unisex Cooper French Terry Hoodie",
+      "category": "Apparel/Hoodies",
+      "brand": "Stanley/Stella",
+      "productionMethod": "DTFX",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_N4l_2rtTTZax_fPnW-pzEw",
+      "name": "Adidas Space-Dyed Polo Shirt",
+      "category": "Apparel/Polo Shirts",
+      "brand": "Adidas",
+      "productionMethod": "EMBROIDERY",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_59cd3c45c45243a180",
+      "name": "All-Over Print Recycled Padded Bikini Top",
+      "category": "Apparel/Swimwear",
+      "brand": "Sublicolor",
+      "productionMethod": "ALL_OVER_PRINT",
+      "supportsBackendRendering": false
+    },
+    {
+      "productId": "pro_BirtPmLITdaD0Qn0BUs-BQ",
+      "name": "Under Armour® Men's Polo Shirt",
+      "category": "Apparel/Polo Shirts",
+      "brand": "Under Armour",
+      "productionMethod": "DTFX",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_L8J8K-xgTwmdLlehztQCLQ",
+      "name": "Stanley/Stella Unisex Organic Relaxed Hoodie",
+      "category": "Apparel/Hoodies",
+      "brand": "Stanley/Stella",
+      "productionMethod": "DTFX",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_ace97e7bf0c64e98ba",
+      "name": "Stanley/Stella Unisex Essential Eco Hoodie",
+      "category": "Apparel/Hoodies",
+      "brand": "Stanley/Stella",
+      "productionMethod": "DTG",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_C8RvP3y7T46GBMMvKP20ng",
+      "name": "Gildan Youth Heavy Blend Hoodie",
+      "category": "Apparel/Kids Clothing",
+      "brand": "Gildan",
+      "productionMethod": "DTG",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_Gke2BSS5Tc2pABL9Pfk4gg",
+      "name": "AS Colour Unisex Premium Heavyweight Long Sleeve Shirt",
+      "category": "Apparel/Long Sleeve Tees",
+      "brand": "AS Colour",
+      "productionMethod": "DTG",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_Vv1XdaPMSdm6jZ5pj24NCQ",
+      "name": "Stanley/Stella Unisex Organic Ribbed Neck T-Shirt",
+      "category": "Apparel/T-Shirts",
+      "brand": "Stanley/Stella",
+      "productionMethod": "DTG",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_fX3MU-6_Ts6XCcjU0BtKWA",
+      "name": "Insulated Tumbler with a Straw",
+      "category": "Drinkware/Tumblers",
+      "brand": "Spoke",
+      "productionMethod": "UV",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_LdJboRuzTlStLs5NfRas5w",
+      "name": "Big Accessories Bucket Hat",
+      "category": "Accessories/Hats",
+      "brand": "Big Accessories",
+      "productionMethod": "DTFX",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_f9CmdQaxSry6CvYCjHNJEA",
+      "name": "Premium Framed Art Print",
+      "category": "Home & Living/Wall Art",
+      "brand": "RV Print",
+      "productionMethod": "PRINTED",
+      "supportsBackendRendering": false
+    },
+    {
+      "productId": "pro_XolW9rdiT466FMvRJQROMA",
+      "name": "Stanley/Stella Unisex Essential Eco Hoodie",
+      "category": "Apparel/Hoodies",
+      "brand": "Stanley/Stella",
+      "productionMethod": "DTFX",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_NrkbEbetRMaxO6c-hDba6Q",
+      "name": "Stanley/Stella Unisex Organic Sweatshirt ",
+      "category": "Apparel/Sweatshirts",
+      "brand": "Stanley/Stella",
+      "productionMethod": "EMBROIDERY",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_QRO0uPxBQ9iVqrXL87cb0Q",
+      "name": "Gildan Youth Heavy Blend Hoodie",
+      "category": "Apparel/Kids Clothing",
+      "brand": "Gildan",
+      "productionMethod": "DTFX",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_GTyQ58OXQE2ScfswE70Wqg",
+      "name": "SOL'S Unisex Organic Raglan Sweatshirt",
+      "category": "Apparel/Sweatshirts",
+      "brand": "SOL'S",
+      "productionMethod": "EMBROIDERY",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_aFuN8XE0Q4WKIhqY1-KbxA",
+      "name": "AS Colour Unisex Premium Relaxed Hoodie",
+      "category": "Apparel/Hoodies",
+      "brand": "AS Colour",
+      "productionMethod": "DTFX",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_7f754db073634df38e",
+      "name": "All-Over Print Large Tote Bag w/ Pocket",
+      "category": "Accessories/Bags",
+      "brand": "Sublicolor",
+      "productionMethod": "ALL_OVER_PRINT",
+      "supportsBackendRendering": false
+    },
+    {
+      "productId": "pro_lrSIwpEBTqmNuYgkngphVQ",
+      "name": "Bella+Canvas Unisex Oversized Midweight Sweatshirt",
+      "category": "Apparel/Sweatshirts",
+      "brand": "Bella+Canvas",
+      "productionMethod": "DTG",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_mKdWI2a6SoSfu0yy2jI-4w",
+      "name": "Jerzees Unisex Classic Crew Neck Sweatshirt",
+      "category": "Apparel/Sweatshirts",
+      "brand": "Jerzees",
+      "productionMethod": "EMBROIDERY",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_UxXgAeF6SXuFiUSxTKL1vg",
+      "name": "Econscious Organic Dad Hat",
+      "category": "Accessories/Hats",
+      "brand": "Econscious",
+      "productionMethod": "DTFX",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_Y38u5WS7RrGfZSiQ8QcxdA",
+      "name": "Independent Trading Co. Midweight Hoodie",
+      "category": "Apparel/Hoodies",
+      "brand": "Independent Trading Co.",
+      "productionMethod": "DTG",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_bcHnX9DvRSWsrrH3lABU5g",
+      "name": "Tough Case for Samsung®",
+      "category": "Accessories/Phone Accessories",
+      "brand": "Allcolor",
+      "productionMethod": "SUBLIMATION",
+      "supportsBackendRendering": false
+    },
+    {
+      "productId": "pro_ZtR6XmRDSliz-38SJI1-fg",
+      "name": "Independent Trading Co. Midweight Hoodie",
+      "category": "Apparel/Hoodies",
+      "brand": "Independent Trading Co.",
+      "productionMethod": "EMBROIDERY",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_XHb2pillRqe9mDDuKq_t3g",
+      "name": "Pet Collar",
+      "category": "Accessories/Pet Accessories",
+      "brand": "Sublicolor",
+      "productionMethod": "SUBLIMATION",
+      "supportsBackendRendering": false
+    },
+    {
+      "productId": "pro_TjNgDaCKRS2Qacitg87Pbg",
+      "name": "Wooden Ornaments",
+      "category": "Home & Living/Accessories",
+      "brand": "Sublicolor",
+      "productionMethod": "SUBLIMATION",
+      "supportsBackendRendering": false
+    },
+    {
+      "productId": "pro_56eb094e138c4d9686",
+      "name": "All-Over Print Unisex Athletic Shorts",
+      "category": "Apparel/Bottoms",
+      "brand": "Sublicolor",
+      "productionMethod": "ALL_OVER_PRINT",
+      "supportsBackendRendering": false
+    },
+    {
+      "productId": "pro_vPO1M84rTSePpckMCoHLag",
+      "name": "Gildan Youth Heavy Blend Hoodie",
+      "category": "Apparel/Kids Clothing",
+      "brand": "Gildan",
+      "productionMethod": "EMBROIDERY",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_ZvilbSMgQkStyU5hAyPBww",
+      "name": "Cotton Heritage Men's Heavyweight Long Sleeve",
+      "category": "Apparel/Long Sleeve Tees",
+      "brand": "Cotton Heritage",
+      "productionMethod": "DTG",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_VI45gehfQJqavT6bllGWeQ",
+      "name": "Lane Seven Urban Hoodie Garment Dyed ",
+      "category": "Apparel/Hoodies",
+      "brand": "Lane Seven",
+      "productionMethod": "EMBROIDERY",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_1Jv_Cg2CQHeA_Kpws470HA",
+      "name": "Stanley/Stella Unisex Garment-Dyed Chaser Vintage Hoodie",
+      "category": "Apparel/Hoodies",
+      "brand": "Stanley/Stella",
+      "productionMethod": "DTFX",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_So-peOXoSbeh34fjNveiiQ",
+      "name": "Independent Trading Co. Midweight Hoodie",
+      "category": "Apparel/Hoodies",
+      "brand": "Independent Trading Co.",
+      "productionMethod": "DTFX",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_U8GdtA3SSOWbm9X8XMLRoA",
+      "name": "Big Accessories Vintage Corduroy Cap",
+      "category": "Accessories/Hats",
+      "brand": "Big Accessories",
+      "productionMethod": "EMBROIDERY",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_wzbpAlxNQ2C9U99gK2Wgxw",
+      "name": "Bella+Canvas Unisex Hooded Long Sleeve Tee",
+      "category": "Apparel/Long Sleeve Tees",
+      "brand": "Bella+Canvas",
+      "productionMethod": "DTG",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_342",
+      "name": "Jerzees Unisex Joggers",
+      "category": "Apparel/Bottoms",
+      "brand": "Jerzees",
+      "productionMethod": "DTG",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_XwrUCs-wTFSwVJIuIvNkIw",
+      "name": "Otto Vintage Wash Dad Hat",
+      "category": "Accessories/Hats",
+      "brand": "Otto Cap",
+      "productionMethod": "EMBROIDERY",
+      "supportsBackendRendering": false
+    },
+    {
+      "productId": "pro_BrepWMcMSgilXN4EM-X4Mw",
+      "name": "AS Colour Unisex Premium T-Shirt",
+      "category": "Apparel/T-Shirts",
+      "brand": "AS Colour",
+      "productionMethod": "EMBROIDERY",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_kPIbbXXrRqWd4V_46kWf1A",
+      "name": "Independent Trading Co. Women’s Lightweight Cropped Hoodie",
+      "category": "Apparel/Crop Tops",
+      "brand": "Independent Trading Co.",
+      "productionMethod": "DTFX",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_eyZIwAjKTNOwvfnmukcbqg",
+      "name": "LA Apparel Womens Ribbed Baby Tee Crop Top",
+      "category": "Apparel/Crop Tops",
+      "brand": "LA Apparel",
+      "productionMethod": "DTFX",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_472jqtviRyOt1g_GSgZyeg",
+      "name": "Stanley/Stella Unisex Essential Eco Hoodie",
+      "category": "Apparel/Hoodies",
+      "brand": "Stanley/Stella",
+      "productionMethod": "EMBROIDERY",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_3WAxijeHRa60iWOTsmDCeA",
+      "name": "AS Colour Unisex Premium T-Shirt",
+      "category": "Apparel/T-Shirts",
+      "brand": "AS Colour",
+      "productionMethod": "DTFX",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_EJBSRKhJSd2unv4ZnGKwdQ",
+      "name": "AS Colour Unisex Premium T-Shirt",
+      "category": "Apparel/T-Shirts",
+      "brand": "AS Colour",
+      "productionMethod": "DTG",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_HHjmoISESmCCMPHVJg9UeQ",
+      "name": "Premium Matte Art Print",
+      "category": "Home & Living/Wall Art",
+      "brand": "RV Print",
+      "productionMethod": "PRINTED",
+      "supportsBackendRendering": false
+    },
+    {
+      "productId": "pro_-bngIa6-TG2W4a5dOab_6g",
+      "name": "Bella+Canvas Triblend Short Sleeve T-Shirt",
+      "category": "Apparel/T-Shirts",
+      "brand": "Bella+Canvas",
+      "productionMethod": "DTFX",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_fU4jV1zGTdKeMEe2YF01zg",
+      "name": "Bella+Canvas Supersoft Hoodie",
+      "category": "Apparel/Hoodies",
+      "brand": "Bella+Canvas",
+      "productionMethod": "DTFX",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_G6IlDOyJTxqCeNZ1XmY9ew",
+      "name": "Stanley/Stella Unisex Freestyler Heavy T-shirt",
+      "category": "Apparel/T-Shirts",
+      "brand": "Stanley/Stella",
+      "productionMethod": "DTFX",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_gEgxEF1dS0W8OhK8hmgulw",
+      "name": "Independent Trading Co. Pigment Dyed Hoodie",
+      "category": "Apparel/Hoodies",
+      "brand": "Independent Trading Co.",
+      "productionMethod": "DTFX",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_655f212a028d4d25a3",
+      "name": "All-Over Print Yoga Leggings",
+      "category": "Apparel/Bottoms",
+      "brand": "Sublicolor",
+      "productionMethod": "SUBLIMATION",
+      "supportsBackendRendering": false
+    },
+    {
+      "productId": "pro_95invf6OQiKI7BuoXvvfYQ",
+      "name": "Gildan Unisex Heavy Blend Zip Hoodie",
+      "category": "Apparel/Hoodies",
+      "brand": "Gildan",
+      "productionMethod": "DTFX",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_C2FgPZB0Q0qCj3trHHaBag",
+      "name": "AS Colour Classic Tee",
+      "category": "Apparel/T-Shirts",
+      "brand": "AS Colour",
+      "productionMethod": "DTG",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_kh1njiaqTGWX35rd9vVWlw",
+      "name": "Stanley/Stella Unisex Organic Relaxed Hoodie",
+      "category": "Apparel/Hoodies",
+      "brand": "Stanley/Stella",
+      "productionMethod": "EMBROIDERY",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_6695501bccab43a481",
+      "name": "Stanley/Stella Unisex Eco Sweatshirt",
+      "category": "Apparel/Sweatshirts",
+      "brand": "Stanley/Stella",
+      "productionMethod": "DTG",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_ptaHHIL2RO-IQ074-UoM9A",
+      "name": "AS Colour Unisex Premium Heavyweight Long Sleeve Shirt",
+      "category": "Apparel/Long Sleeve Tees",
+      "brand": "AS Colour",
+      "productionMethod": "DTFX",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_euoCZvUGQWm-RzZNs4W_Fg",
+      "name": "All-Over Print Youth Recycled Mesh Shorts",
+      "category": "Apparel/Kids Clothing",
+      "brand": "Sublicolor",
+      "productionMethod": "ALL_OVER_PRINT",
+      "supportsBackendRendering": false
+    },
+    {
+      "productId": "pro_c49cab91050c41dd96",
+      "name": "Cotton Heritage Premium Sweatshirt",
+      "category": "Apparel/Sweatshirts",
+      "brand": "Cotton Heritage",
+      "productionMethod": "DTG",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_f0b3df34ce6144fb86",
+      "name": "Canvas (in)",
+      "category": "Home & Living/Wall Art",
+      "brand": "Allcolor",
+      "productionMethod": "PRINTED",
+      "supportsBackendRendering": false
+    },
+    {
+      "productId": "pro_1eLW7ATDQb28GlzE_0faGA",
+      "name": "Cotton Heritage Premium Sweatshirt",
+      "category": "Apparel/Sweatshirts",
+      "brand": "Cotton Heritage",
+      "productionMethod": "DTFX",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_uqRjFjlzQFKgmw5wH1nfdg",
+      "name": "Wrapping Paper",
+      "category": "Home & Living/Holiday",
+      "brand": "Allcolor",
+      "productionMethod": "PRINTED",
+      "supportsBackendRendering": false
+    },
+    {
+      "productId": "pro_QFIsRXwJS0mWZydO91G2rA",
+      "name": "Arctic Zone Titan Tumbler 30oz",
+      "category": "Drinkware/Tumblers",
+      "brand": "Spoke",
+      "productionMethod": "UV",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_Jhi7_L6hRvSZbCoUmeNbIA",
+      "name": "Shaka Wear Unisex Max Heavyweight Garment-Dyed Tee",
+      "category": "Apparel/T-Shirts",
+      "brand": "Shaka Wear",
+      "productionMethod": "DTFX",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro__Bh8rYvsRL6Mr-WEeuMMBQ",
+      "name": "Cotton Heritage Unisex Premium Hoodie",
+      "category": "Apparel/Hoodies",
+      "brand": "Cotton Heritage",
+      "productionMethod": "EMBROIDERY",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_joaVqTzETh6hHGSLsikJJQ",
+      "name": "Shaka Wear Unisex Garment-Dyed Drop Shoulder Tee",
+      "category": "Apparel/T-Shirts",
+      "brand": "Shaka Wear",
+      "productionMethod": "DTFX",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_380",
+      "name": "Cotton Heritage Unisex Premium Hoodie",
+      "category": "Apparel/Hoodies",
+      "brand": "Cotton Heritage",
+      "productionMethod": "DTG",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_v-B_3zIkT7iZMUc_OW0A9g",
+      "name": "Stanley/Stella Women's Organic Hoodie",
+      "category": "Apparel/Hoodies",
+      "brand": "Stanley/Stella",
+      "productionMethod": "EMBROIDERY",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_Ve53HhSHT565G7Uw5H1_EA",
+      "name": "Cotton Heritage Unisex Premium Hoodie",
+      "category": "Apparel/Hoodies",
+      "brand": "Cotton Heritage",
+      "productionMethod": "DTFX",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_92081b33cf7042aebd",
+      "name": "Gildan Unisex Softstyle T-Shirt",
+      "category": "Apparel/T-Shirts",
+      "brand": "Gildan",
+      "productionMethod": "EMBROIDERY",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_ejfjYlGYRQaoCBCXD2ILQQ",
+      "name": "Bella+Canvas Unisex Supersoft T-Shirt",
+      "category": "Apparel/T-Shirts",
+      "brand": "Bella+Canvas",
+      "productionMethod": "DTFX",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_98f6cb9959664463a7",
+      "name": "Econscious Organic Dad Hat",
+      "category": "Accessories/Hats",
+      "brand": "Econscious",
+      "productionMethod": "EMBROIDERY",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_O7Dd4-6JTUuq48NSUd3TMg",
+      "name": "Gildan Unisex Softstyle T-Shirt",
+      "category": "Apparel/T-Shirts",
+      "brand": "Gildan",
+      "productionMethod": "DTG",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_c2IyX98wSBKBUoMo66AVXg",
+      "name": "Gildan Unisex Heavy Blend Zip Hoodie",
+      "category": "Apparel/Hoodies",
+      "brand": "Gildan",
+      "productionMethod": "DTG",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_PcdBxJd4QsmME8EzzaSxDg",
+      "name": "Comfort Colors Unisex Garment-Dyed Long Sleeve Shirt",
+      "category": "Apparel/Long Sleeve Tees",
+      "brand": "Comfort Colors",
+      "productionMethod": "EMBROIDERY",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_b4a416f1c5ac4899ae",
+      "name": "Bella+Canvas Short Sleeve V-Neck Jersey T-Shirt",
+      "category": "Apparel/T-Shirts",
+      "brand": "Bella+Canvas",
+      "productionMethod": "DTG",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_w_g6OmfpQBijIQPMGjkMFA",
+      "name": "Stanley/Stella Women's Organic Hoodie",
+      "category": "Apparel/Hoodies",
+      "brand": "Stanley/Stella",
+      "productionMethod": "DTG",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_XblCMVtcQJ6y2Y3hmI2U_A",
+      "name": "Bella+Canvas Women's Supersoft Relaxed-fit T-Shirt",
+      "category": "Apparel/T-Shirts",
+      "brand": "Bella+Canvas",
+      "productionMethod": "DTG",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_k66ZW4fsRm6c2def3itltA",
+      "name": "Bella+Canvas Unisex Supersoft T-Shirt",
+      "category": "Apparel/T-Shirts",
+      "brand": "Bella+Canvas",
+      "productionMethod": "DTG",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_odr9QTauTISHL6ECFqjVMA",
+      "name": "AS Colour Women's Classic Tee",
+      "category": "Apparel/Crop Tops",
+      "brand": "AS Colour",
+      "productionMethod": "DTG",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_cq-C_0zhR3y5UEY6vAynQQ",
+      "name": "All-Over Print Premium Basketball Jersey",
+      "category": "Apparel/Activewear",
+      "brand": "Sublicolor",
+      "productionMethod": "ALL_OVER_PRINT",
+      "supportsBackendRendering": false
+    },
+    {
+      "productId": "pro_6-zjqRfMQF-5wR-9AVz2NQ",
+      "name": "Comfort Colors Unisex Garment-Dyed Pocket T-Shirt",
+      "category": "Apparel/T-Shirts",
+      "brand": "Comfort Colors",
+      "productionMethod": "EMBROIDERY",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_-_eKMgWnQ_2iC1HibqY3FQ",
+      "name": "All-Over Print Unisex Wide-Leg Pants",
+      "category": "Apparel/Bottoms",
+      "brand": "Sublicolor",
+      "productionMethod": "ALL_OVER_PRINT",
+      "supportsBackendRendering": false
+    },
+    {
+      "productId": "pro_O0zzPz-aTd-U9j9Sdw3olQ",
+      "name": "Comfort Colors Unisex Garment-Dyed Pocket T-Shirt",
+      "category": "Apparel/T-Shirts",
+      "brand": "Comfort Colors",
+      "productionMethod": "DTG",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_BiDc4qlSRFCoaUCJnkAfCg",
+      "name": "Comfort Colors Garment-Dyed Heavyweight T-Shirt",
+      "category": "Apparel/T-Shirts",
+      "brand": "Comfort Colors",
+      "productionMethod": "DTFX",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_mBFhqBDUTum4XP311poo9Q",
+      "name": "AirPods Case",
+      "category": "Accessories/Phone Accessories",
+      "brand": "Allcolor",
+      "productionMethod": "SUBLIMATION",
+      "supportsBackendRendering": false
+    },
+    {
+      "productId": "pro_d0174db253d24a0099",
+      "name": "Comfort Colors Garment-Dyed Heavyweight T-Shirt",
+      "category": "Apparel/T-Shirts",
+      "brand": "Comfort Colors",
+      "productionMethod": "EMBROIDERY",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_rsEvaccIQUeKon842fo_rw",
+      "name": "Tultex Unisex Fine Jersey T-Shirt ",
+      "category": "Apparel/T-Shirts",
+      "brand": "Tultex",
+      "productionMethod": "DTG",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_lkYSEGoST9a3x5AIlLit6A",
+      "name": "Gildan Youth Crew Neck Sweatshirt",
+      "category": "Apparel/Kids Clothing",
+      "brand": "Gildan",
+      "productionMethod": "DTG",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_R6zNHlzrSK6Z5Osi4pkB0Q",
+      "name": "Stanley/Stella Unisex Organic Side Pocket Hoodie",
+      "category": "Apparel/Hoodies",
+      "brand": "Stanley/Stella",
+      "productionMethod": "DTFX",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_qH9yK17ETQGv3dvextlldw",
+      "name": "AS Colour Box T-shirt",
+      "category": "Apparel/T-Shirts",
+      "brand": "AS Colour",
+      "productionMethod": "DTG",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_mhfoA-4rSpyJqmCEA4OFxA",
+      "name": "Gildan Unisex Heavy Blend Zip Hoodie",
+      "category": "Apparel/Hoodies",
+      "brand": "Gildan",
+      "productionMethod": "EMBROIDERY",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_Bz2tcGE7TU6de3U3g-acjA",
+      "name": "Bella+Canvas Supersoft Hoodie ",
+      "category": "Apparel/Hoodies",
+      "brand": "Bella+Canvas",
+      "productionMethod": "EMBROIDERY",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_56b446304d1042a587",
+      "name": "Stainless Steel Travel Mug",
+      "category": "Drinkware/Coffee Mugs",
+      "brand": "Spoke",
+      "productionMethod": "SUBLIMATION",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_WCuaVT8qSy6XEsKpaUy9kA",
+      "name": "Thor Copper Vacuum Insulated Bottle 32oz",
+      "category": "Drinkware/Water Bottles",
+      "brand": "Spoke",
+      "productionMethod": "UV",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_Tt13ahLqQmOs0lgYd-uRgw",
+      "name": "Bella+Canvas Supersoft Hoodie",
+      "category": "Apparel/Hoodies",
+      "brand": "Bella+Canvas",
+      "productionMethod": "DTG",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_G4HQ9Sw9SIeWUNhGH5hc5Q",
+      "name": "Comfort Colors Unisex Garment-Dyed Long Sleeve Shirt",
+      "category": "Apparel/Long Sleeve Tees",
+      "brand": "Comfort Colors",
+      "productionMethod": "DTFX",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_39t0AIq0QeWdmOKym5sx9g",
+      "name": "Econscious Organic Cotton Tote",
+      "category": "Accessories/Bags",
+      "brand": "Econscious",
+      "productionMethod": "DTFX",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_Uk65hmksSje_qsiNsgau5A",
+      "name": "Desk Mat",
+      "category": "Accessories/Desk Mats",
+      "brand": "Sublicolor",
+      "productionMethod": "SUBLIMATION",
+      "supportsBackendRendering": false
+    },
+    {
+      "productId": "pro_kETxMZCkQXyYsLwxFU4GYg",
+      "name": "Calendar (2027)",
+      "category": "Home & Living/Calendars",
+      "brand": "Allcolor",
+      "productionMethod": "PRINTED",
+      "supportsBackendRendering": false
+    },
+    {
+      "productId": "pro_lTrgWBIrSOK2IyDeGJ25ww",
+      "name": "Gildan Women's Pique Polo Shirt",
+      "category": "Apparel/Polo Shirts",
+      "brand": "Gildan",
+      "productionMethod": "DTFX",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_7pHhXNY8Q5mxJzkzx9BqGg",
+      "name": "Stanley/Stella Unisex Organic Side Pocket Hoodie",
+      "category": "Apparel/Hoodies",
+      "brand": "Stanley/Stella",
+      "productionMethod": "EMBROIDERY",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_70dcd2d2a91f478a8f",
+      "name": "20oz Stainless Steel Tumbler",
+      "category": "Drinkware/Tumblers",
+      "brand": "Spoke",
+      "productionMethod": "SUBLIMATION",
+      "supportsBackendRendering": false
+    },
+    {
+      "productId": "pro_854035a9adc0423a8d",
+      "name": "Stainless Steel Koozie",
+      "category": "Drinkware/Tumblers",
+      "brand": "Spoke",
+      "productionMethod": "SUBLIMATION",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_OirsyY9TTwiBEDimkmwb9w",
+      "name": "Stanley/Stella Unisex Sculpted Heavyweight Hoodie",
+      "category": "Apparel/Hoodies",
+      "brand": "Stanley/Stella",
+      "productionMethod": "DTFX",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_0rcBR12kSWK9o2QYX2vwcQ",
+      "name": "All-Over Print Women’s Cotton Crew Neck T-Shirt",
+      "category": "Apparel/T-Shirts",
+      "brand": "Sublicolor",
+      "productionMethod": "SUBLIMATION",
+      "supportsBackendRendering": false
+    },
+    {
+      "productId": "pro_xlSuVhrgT8KxFObAJjZHjA",
+      "name": "Under Armour® Dad Hat",
+      "category": "Accessories/Hats",
+      "brand": "Under Armour",
+      "productionMethod": "EMBROIDERY",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_TjVA7rwDSyeA3XvMwNoZ8w",
+      "name": "Rabbit Skins Baby Jersey T-Shirt",
+      "category": "Apparel/Kids Clothing",
+      "brand": "Rabbit Skins",
+      "productionMethod": "DTG",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_hKd3oWWzSoWRxSkkj_21PA",
+      "name": "AS Colour Women's Premium Crop Top",
+      "category": "Apparel/Crop Tops",
+      "brand": "AS Colour",
+      "productionMethod": "EMBROIDERY",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_wEtOWsmERH-OjGGsnuAWNw",
+      "name": "Cotton Heritage Men's Box Tee",
+      "category": "Apparel/T-Shirts",
+      "brand": "Cotton Heritage",
+      "productionMethod": "DTFX",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_I_GCk2CjRYKG5l8DuTzGsg",
+      "name": "Stanley/Stella Unisex Garment-Dyed Chaser Vintage Hoodie",
+      "category": "Apparel/Hoodies",
+      "brand": "Stanley/Stella",
+      "productionMethod": "EMBROIDERY",
+      "supportsBackendRendering": false
+    },
+    {
+      "productId": "pro_RjYh9Eq1SzGB--rAk3J7zA",
+      "name": "Spiral Bound Notebook - Ruled Lines",
+      "category": "Accessories/Notebooks",
+      "brand": "Spoke",
+      "productionMethod": "PRINTED",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_dd71ae5d0baf4d4bbb",
+      "name": "Independent Trading Co. Men's Fleece Shorts",
+      "category": "Apparel/Bottoms",
+      "brand": "Independent Trading Co.",
+      "productionMethod": "EMBROIDERY",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_5a05131dbedf41a39b",
+      "name": "Econscious Organic Cotton Tote",
+      "category": "Accessories/Bags",
+      "brand": "Econscious",
+      "productionMethod": "DTG",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_xH5FAJwbQ6mXOrGxMuhZ3Q",
+      "name": "Stanley/Stella Unisex Essential Organic Hoodie",
+      "category": "Apparel/Hoodies",
+      "brand": "Stanley/Stella",
+      "productionMethod": "EMBROIDERY",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_5c050a83edbe4512bf",
+      "name": "SOCCO Embroidered Crew Socks",
+      "category": "Accessories/Socks",
+      "brand": "SOCCO",
+      "productionMethod": "EMBROIDERY",
+      "supportsBackendRendering": false
+    },
+    {
+      "productId": "pro__bw1lug-S9qtAWjykD6lmQ",
+      "name": "Thin Canvas (in)",
+      "category": "Home & Living/Wall Art",
+      "brand": "Allcolor",
+      "productionMethod": "PRINTED",
+      "supportsBackendRendering": false
+    },
+    {
+      "productId": "pro_Om1rCFyiTl6iRQCxgA_oVQ",
+      "name": "Rabbit Skins Baby Jersey T-Shirt",
+      "category": "Apparel/Kids Clothing",
+      "brand": "Rabbit Skins",
+      "productionMethod": "EMBROIDERY",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_99",
+      "name": "Yupoong Wool Blend Snapback Cap",
+      "category": "Accessories/Hats",
+      "brand": "Yupoong",
+      "productionMethod": "EMBROIDERY",
+      "supportsBackendRendering": false
+    },
+    {
+      "productId": "pro_H-jWjhNQSbe0dVAoyyJWJg",
+      "name": "Stanley/Stella Unisex Essential Organic Hoodie",
+      "category": "Apparel/Hoodies",
+      "brand": "Stanley/Stella",
+      "productionMethod": "DTG",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_B_9YNREcSGqKLiEzRRpbvg",
+      "name": "Stanley/Stella Unisex Heavyweight Zip-Thru Hoodie",
+      "category": "Apparel/Hoodies",
+      "brand": "Stanley/Stella",
+      "productionMethod": "DTFX",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_xRCYM5gQRNe9GyykaJC0AA",
+      "name": "All-Over Print Men's Recycled Short Sleeve Rash Guard",
+      "category": "Apparel/T-Shirts",
+      "brand": "Sublicolor",
+      "productionMethod": "ALL_OVER_PRINT",
+      "supportsBackendRendering": false
+    },
+    {
+      "productId": "pro_o-rIUvxXT4SNY-j8fw0FNQ",
+      "name": "Stanley/Stella Unisex Heavyweight Zip-Thru Hoodie ",
+      "category": "Apparel/Hoodies",
+      "brand": "Stanley/Stella",
+      "productionMethod": "DTG",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_ii_9-RfyRM2s7kPwctSlLg",
+      "name": "Stanley/Stella Unisex Heavyweight Zip-Thru Hoodie",
+      "category": "Apparel/Hoodies",
+      "brand": "Stanley/Stella",
+      "productionMethod": "EMBROIDERY",
+      "supportsBackendRendering": false
+    },
+    {
+      "productId": "pro_ZLyWQ6UsToiKnY07YRXEpg",
+      "name": "Comfort Colors Women's Heavyweight Boxy T-Shirt",
+      "category": "Apparel/T-Shirts",
+      "brand": "Comfort Colors",
+      "productionMethod": "EMBROIDERY",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_q5WMSr6rSWCx8uyNeZCN9g",
+      "name": "Latte Mug",
+      "category": "Drinkware/Coffee Mugs",
+      "brand": "Mugz",
+      "productionMethod": "SUBLIMATION",
+      "supportsBackendRendering": false
+    },
+    {
+      "productId": "pro_mduIEvApQZmeIOT-5j0GFA",
+      "name": "SOL'S Unisex Organic Sweatshirt",
+      "category": "Apparel/Sweatshirts",
+      "brand": "SOL'S",
+      "productionMethod": "DTFX",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_SOXwsLuvR4KUznMUlwpTtg",
+      "name": "Comfort Colors Unisex Garment-Dyed Sweatshirt",
+      "category": "Apparel/Sweatshirts",
+      "brand": "Comfort Colors",
+      "productionMethod": "DTG",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_edded89f55cc4be2b0",
+      "name": "Enamel Camp Mug",
+      "category": "Drinkware/Coffee Mugs",
+      "brand": "Mugz",
+      "productionMethod": "SUBLIMATION",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_mMtT1jHuQ5SX37VNiAhzBg",
+      "name": "Comfort Colors Unisex Garment-Dyed Sweatshirt",
+      "category": "Apparel/Sweatshirts",
+      "brand": "Comfort Colors",
+      "productionMethod": "EMBROIDERY",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_zSl4k_QzQ6uqTqwe-pqMGA",
+      "name": "Cotton Heritage Men's Box Tee",
+      "category": "Apparel/T-Shirts",
+      "brand": "Cotton Heritage",
+      "productionMethod": "DTG",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_PnLI7OI4SseMHnBhDnHzDQ",
+      "name": "Premium Sustainable Crew Socks",
+      "category": "Accessories/Socks",
+      "brand": "Tribe Socks",
+      "productionMethod": "SUBLIMATION",
+      "supportsBackendRendering": false
+    },
+    {
+      "productId": "pro_7503382199934b548c",
+      "name": "All-Over Print Flag",
+      "category": "Accessories/Flags",
+      "brand": "Sublicolor",
+      "productionMethod": "ALL_OVER_PRINT",
+      "supportsBackendRendering": false
+    },
+    {
+      "productId": "pro_fcfbd6d3f77b47dd92",
+      "name": "All-Over Print Kids Crew Neck T-Shirt ",
+      "category": "Apparel/Kids Clothing",
+      "brand": "Sublicolor",
+      "productionMethod": "ALL_OVER_PRINT",
+      "supportsBackendRendering": false
+    },
+    {
+      "productId": "pro_2-YGyY4UT8G5_I6-9hsELw",
+      "name": "Otto Foam Trucker Hat",
+      "category": "Accessories/Hats",
+      "brand": "Otto Cap",
+      "productionMethod": "EMBROIDERY",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_DaDG_vA9Qc2o00poXQM-ww",
+      "name": "Coozie Can Cooler",
+      "category": "Drinkware/Tumblers",
+      "brand": "Sublicolor",
+      "productionMethod": "SUBLIMATION",
+      "supportsBackendRendering": false
+    },
+    {
+      "productId": "pro_4a2702c209f3452c98",
+      "name": "All-Over Print Crew Neck T-Shirt",
+      "category": "Apparel/T-Shirts",
+      "brand": "Sublicolor",
+      "productionMethod": "ALL_OVER_PRINT",
+      "supportsBackendRendering": false
+    },
+    {
+      "productId": "pro_4v5OfYhyRx62KW5b7Oj6Uw",
+      "name": "White Glossy Mug",
+      "category": "Drinkware/Coffee Mugs",
+      "brand": "Mugz",
+      "productionMethod": "SUBLIMATION",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_6f0c60d31d964328bf",
+      "name": "Beechfield Pastel Dad Hat",
+      "category": "Accessories/Hats",
+      "brand": "Beechfield",
+      "productionMethod": "EMBROIDERY",
+      "supportsBackendRendering": false
+    },
+    {
+      "productId": "pro_fy5YZDa9Sw-sCWYqBQ5Mvg",
+      "name": "Otto Foam Trucker Hat",
+      "category": "Accessories/Hats",
+      "brand": "Otto Cap",
+      "productionMethod": "DTFX",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_tuCVn0gtSReDaSOxRqT5tQ",
+      "name": "Stanley/Stella Women's Sculpted Heavyweight Zip-Thru Hoodie",
+      "category": "Apparel/Hoodies",
+      "brand": "Stanley/Stella",
+      "productionMethod": "EMBROIDERY",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_Bv69Ybx5SsG8-QRJ6N1jQg",
+      "name": "Gildan Women's Pique Polo Shirt ",
+      "category": "Apparel/Polo Shirts",
+      "brand": "Gildan",
+      "productionMethod": "EMBROIDERY",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_34ff78d967d045089f",
+      "name": "Stanley/Stella Unisex Eco Sweatshirt",
+      "category": "Apparel/Sweatshirts",
+      "brand": "Stanley/Stella",
+      "productionMethod": "EMBROIDERY",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_-YCra144Tx-PgZ8B_FasKw",
+      "name": "Champion Unisex Hoodie",
+      "category": "Apparel/Hoodies",
+      "brand": "Champion",
+      "productionMethod": "DTFX",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_QmOruCkbQeG7drMm9mO-eA",
+      "name": "All-Over Print Recycled Long Sleeve Crop Top",
+      "category": "Apparel/Crop Tops",
+      "brand": "Sublicolor",
+      "productionMethod": "SUBLIMATION",
+      "supportsBackendRendering": false
+    },
+    {
+      "productId": "pro_N4uxZFmfQ42ATPkh_CEh6w",
+      "name": "Comfort Colors Women's Heavyweight Boxy T-Shirt",
+      "category": "Apparel/T-Shirts",
+      "brand": "Comfort Colors",
+      "productionMethod": "DTG",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_GQTbsxvCTHK_B0m5t7rhpA",
+      "name": "Stanley/Stella Unisex Organic T-Shirt",
+      "category": "Apparel/T-Shirts",
+      "brand": "Stanley/Stella",
+      "productionMethod": "DTFX",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_938721852e0648fc83",
+      "name": "All-Over Print Kids Swimsuit",
+      "category": "Apparel/Kids Clothing",
+      "brand": "Sublicolor",
+      "productionMethod": "ALL_OVER_PRINT",
+      "supportsBackendRendering": false
+    },
+    {
+      "productId": "pro_GO1jfWn5S2mM8gJLpBaS1w",
+      "name": "Champion Unisex Hoodie",
+      "category": "Apparel/Hoodies",
+      "brand": "Champion",
+      "productionMethod": "DTG",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_adc356572358457d82",
+      "name": "All-Over Print Women's Crew Neck T-Shirt",
+      "category": "Apparel/T-Shirts",
+      "brand": "Sublicolor",
+      "productionMethod": "ALL_OVER_PRINT",
+      "supportsBackendRendering": false
+    },
+    {
+      "productId": "pro_5ewa0klOT6CSoYc2nrBEgw",
+      "name": "Wine Tumbler",
+      "category": "Drinkware/Tumblers",
+      "brand": "Allcolor",
+      "productionMethod": "UV",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_5786d059adeb42899b",
+      "name": "Gildan Lightweight Fashion Short Sleeve T-Shirt",
+      "category": "Apparel/T-Shirts",
+      "brand": "Gildan",
+      "productionMethod": "DTG",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_dcI8FftzTcy4UkxdZMBSFA",
+      "name": "AS Colour Women's Premium Crop Top",
+      "category": "Apparel/Crop Tops",
+      "brand": "AS Colour",
+      "productionMethod": "DTG",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_VN8F6NmHR6e7rA_GH8Vs0Q",
+      "name": "Rabbit Skins Baby Jersey Bodysuit",
+      "category": "Apparel/Kids Clothing",
+      "brand": "Rabbit Skins",
+      "productionMethod": "EMBROIDERY",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_WTrDTfoZSjuG5Qtdt5qaag",
+      "name": "Next Level Unisex T-shirt",
+      "category": "Apparel/T-Shirts",
+      "brand": "Next Level",
+      "productionMethod": "EMBROIDERY",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_ad0aba45e4804c6287",
+      "name": "Otto Wool Blend Snapback Cap",
+      "category": "Accessories/Hats",
+      "brand": "Otto Cap",
+      "productionMethod": "EMBROIDERY",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_h_npGAqiS66njjHCLCBEAQ",
+      "name": "Otto Cap Low Profile Baseball Cap",
+      "category": "Accessories/Hats",
+      "brand": "Otto Cap",
+      "productionMethod": "EMBROIDERY",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_pxEN1TCYTDOhI94Lmm3mVQ",
+      "name": "Lane Seven Premium Pullover Hoodie",
+      "category": "Apparel/Hoodies",
+      "brand": "Lane Seven",
+      "productionMethod": "EMBROIDERY",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_573566ef15794bf3ac",
+      "name": "Cotton Heritage Men's Premium Heavyweight Tee",
+      "category": "Apparel/T-Shirts",
+      "brand": "Cotton Heritage",
+      "productionMethod": "DTG",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_W5aAA7zVQD-1nvOH8sXoRg",
+      "name": "Stanley/Stella Unisex Organic Oversized T-Shirt",
+      "category": "Apparel/T-Shirts",
+      "brand": "Stanley/Stella",
+      "productionMethod": "EMBROIDERY",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_tGQ-hxS-T2GK-2bf-D59sw",
+      "name": "Stanley/Stella Unisex Former Sculpted Heavyweight Sweatshirt ",
+      "category": "Apparel/Sweatshirts",
+      "brand": "Stanley/Stella",
+      "productionMethod": "DTFX",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_GKb_pc1DTw6FUehzGXeprw",
+      "name": "Lane Seven Premium Pullover Hoodie",
+      "category": "Apparel/Hoodies",
+      "brand": "Lane Seven",
+      "productionMethod": "DTG",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_MZA4buigQZaOqflqg_pTuw",
+      "name": "All-Over Print Recycled String Bikini Bottom",
+      "category": "Apparel/Swimwear",
+      "brand": "Sublicolor",
+      "productionMethod": "ALL_OVER_PRINT",
+      "supportsBackendRendering": false
+    },
+    {
+      "productId": "pro_M9oNhwpQTtKVAI8uie4WqA",
+      "name": "Stanley/Stella Unisex Former Sculpted Heavyweight Sweatshirt",
+      "category": "Apparel/Sweatshirts",
+      "brand": "Stanley/Stella",
+      "productionMethod": "EMBROIDERY",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_bb51620c46724d1598",
+      "name": "Gildan Classic Crewneck Sweatshirt",
+      "category": "Apparel/Sweatshirts",
+      "brand": "Gildan",
+      "productionMethod": "EMBROIDERY",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_OPtT4UntRqaITwbTKf9BaA",
+      "name": "All-Over Print Recycled String Bikini",
+      "category": "Apparel/Swimwear",
+      "brand": "Sublicolor",
+      "productionMethod": "ALL_OVER_PRINT",
+      "supportsBackendRendering": false
+    },
+    {
+      "productId": "pro_UMfTCe9RRHiTf5hoWdlqZQ",
+      "name": "Otto Cap Low Profile Baseball Cap",
+      "category": "Accessories/Hats",
+      "brand": "Otto Cap",
+      "productionMethod": "DTFX",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_03a16bb288d64a999f",
+      "name": "Cotton Heritage Unisex Fleece Joggers",
+      "category": "Apparel/Bottoms",
+      "brand": "Cotton Heritage",
+      "productionMethod": "EMBROIDERY",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_955a8fc6bc9b4b068f",
+      "name": "Gildan Classic Hoodie",
+      "category": "Apparel/Hoodies",
+      "brand": "Gildan",
+      "productionMethod": "EMBROIDERY",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_D1uE7n9GT3674UFKud2fvA",
+      "name": "Kiss-Cut Holographic Sticker Sheet",
+      "category": "Accessories/Stickers",
+      "brand": "Allcolor",
+      "productionMethod": "SUBLIMATION",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro__-VJe6PLSryAZx10O2gTnw",
+      "name": "All-Over Print Recycled Bandeau Bikini",
+      "category": "Apparel/Swimwear",
+      "brand": "Sublicolor",
+      "productionMethod": "ALL_OVER_PRINT",
+      "supportsBackendRendering": false
+    },
+    {
+      "productId": "pro_c50398010c644fd0a0",
+      "name": "All-Over Print Yoga Shorts",
+      "category": "Apparel/Bottoms",
+      "brand": "Sublicolor",
+      "productionMethod": "SUBLIMATION",
+      "supportsBackendRendering": false
+    },
+    {
+      "productId": "pro_alk8KjBwRTmImltno5734w",
+      "name": "Next Level Premium Fitted Long Sleeve Crew ",
+      "category": "Apparel/Long Sleeve Tees",
+      "brand": "Next Level",
+      "productionMethod": "EMBROIDERY",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_gpqWG4EBSlCIgxJSM-26Aw",
+      "name": "Cotton Heritage Men's Premium Heavyweight Tee",
+      "category": "Apparel/T-Shirts",
+      "brand": "Cotton Heritage",
+      "productionMethod": "DTFX",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_702a01e5c3db45619b",
+      "name": "All-Over Print Neck Gaiter",
+      "category": "Accessories/Face Masks",
+      "brand": "Sublicolor",
+      "productionMethod": "ALL_OVER_PRINT",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_rC9paInZT2upmvKB-LuM6A",
+      "name": "Capstone Distressed Denim Bucket Hat",
+      "category": "Accessories/Hats",
+      "brand": "Capstone",
+      "productionMethod": "EMBROIDERY",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_EyKjhgTjRKGyqKIbLNt7xw",
+      "name": "Under Armour® Men's Polo Shirt",
+      "category": "Apparel/Polo Shirts",
+      "brand": "Under Armour",
+      "productionMethod": "EMBROIDERY",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_sxGQGvBmRWSpOQOf7imPEg",
+      "name": "AS Colour Middleweight Oversized T-shirt",
+      "category": "Apparel/T-Shirts",
+      "brand": "AS Colour",
+      "productionMethod": "DTG",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_y9TCXB9rQRizgS4WXaHHtg",
+      "name": "Men's High Top Canvas Shoes",
+      "category": "Accessories/Shoes",
+      "brand": "Allcolor",
+      "productionMethod": "SUBLIMATION",
+      "supportsBackendRendering": false
+    },
+    {
+      "productId": "pro_bc85d4c2ff634ea88b",
+      "name": "All-Over Print T-Shirt Dress",
+      "category": "Apparel/Dresses",
+      "brand": "Sublicolor",
+      "productionMethod": "SUBLIMATION",
+      "supportsBackendRendering": false
+    },
+    {
+      "productId": "pro_2c9db4638f4a46ddb1",
+      "name": "All-Over Print Shorts",
+      "category": "Apparel/Bottoms",
+      "brand": "Sublicolor",
+      "productionMethod": "ALL_OVER_PRINT",
+      "supportsBackendRendering": false
+    },
+    {
+      "productId": "pro_vResl8K_TOiYmAZGjtcR8g",
+      "name": "Adidas Sport Polo Shirt",
+      "category": "Apparel/Polo Shirts",
+      "brand": "Adidas",
+      "productionMethod": "EMBROIDERY",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_4eca61554bd446bd8a",
+      "name": "Beach Towel",
+      "category": "Accessories/Towels",
+      "brand": "Allcolor",
+      "productionMethod": "SUBLIMATION",
+      "supportsBackendRendering": false
+    },
+    {
+      "productId": "pro_27a6557d9c564482ac",
+      "name": "Classic Mouse Pad",
+      "category": "Accessories/Desk Mats",
+      "brand": "Allcolor",
+      "productionMethod": "SUBLIMATION",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_358",
+      "name": "Kiss Cut Stickers",
+      "category": "Accessories/Stickers",
+      "brand": "Allcolor",
+      "productionMethod": "STICKER",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_Q9e5DV4QScqg0brrc_GVVg",
+      "name": "Women's Lace-Up Canvas Shoes",
+      "category": "Accessories/Shoes",
+      "brand": "Allcolor",
+      "productionMethod": "SUBLIMATION",
+      "supportsBackendRendering": false
+    },
+    {
+      "productId": "pro_DAr2FIE9QPeY-lJTAa2Fyg",
+      "name": "Adidas Space-Dyed Polo Shirt",
+      "category": "Apparel/Polo Shirts",
+      "brand": "Adidas",
+      "productionMethod": "DTFX",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_Q_e2P21nSZuZ8saaEcy6Hg",
+      "name": "Under Armour® Athletic T-Shirt",
+      "category": "Apparel/T-Shirts",
+      "brand": "Under Armour",
+      "productionMethod": "EMBROIDERY",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_DcjVv8F9SLS8vtE7SB21cg",
+      "name": "Bella+Canvas Women's Micro-Rib Tank Top",
+      "category": "Apparel/Tank Tops",
+      "brand": "Bella+Canvas",
+      "productionMethod": "DTFX",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_8vXYBo5SQX6Aer9yXhY3SA",
+      "name": "Women's High Top Canvas Shoes",
+      "category": "Accessories/Shoes",
+      "brand": "Allcolor",
+      "productionMethod": "SUBLIMATION",
+      "supportsBackendRendering": false
+    },
+    {
+      "productId": "pro_27e6f768f23748a193",
+      "name": "Shaka Wear Oversized Tie-Dye T-Shirt",
+      "category": "Apparel/T-Shirts",
+      "brand": "Shaka Wear",
+      "productionMethod": "EMBROIDERY",
+      "supportsBackendRendering": false
+    },
+    {
+      "productId": "pro_69TltvBrTfOWxYV3nAy8Qg",
+      "name": "Under Armour® Athletic T-Shirt",
+      "category": "Apparel/T-Shirts",
+      "brand": "Under Armour",
+      "productionMethod": "DTG",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_V950oxDJRvirwipFW1eUTQ",
+      "name": "Independent Trading Co. Unisex Midweight Pigment Dyed Sweatshirt",
+      "category": "Apparel/Sweatshirts",
+      "brand": "Independent Trading Co.",
+      "productionMethod": "DTFX",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_f0e94153a48f4e6fb4",
+      "name": "Flexfit Structured Fitted Cap",
+      "category": "Accessories/Hats",
+      "brand": "Flexfit",
+      "productionMethod": "EMBROIDERY",
+      "supportsBackendRendering": false
+    },
+    {
+      "productId": "pro_1f46aeeb877742278c",
+      "name": "All-Over Print Basic Pillow Case",
+      "category": "Home & Living/Pillows",
+      "brand": "Sublicolor",
+      "productionMethod": "SUBLIMATION",
+      "supportsBackendRendering": false
+    },
+    {
+      "productId": "pro_L6qBCFlHQgi87sDTCMNAXQ",
+      "name": "Bella+Canvas Women's Relaxed V-Neck T-Shirt ",
+      "category": "Apparel/T-Shirts",
+      "brand": "Bella+Canvas",
+      "productionMethod": "DTG",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_6AanP-RRS1mRYvvJZkaQ5A",
+      "name": "Bella+Canvas Women's Supersoft Relaxed-fit T-Shirt",
+      "category": "Apparel/T-Shirts",
+      "brand": "Bella+Canvas",
+      "productionMethod": "EMBROIDERY",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_oky8t1iCRJS5CVBJAIrNgA",
+      "name": "Bella+Canvas Unisex Oversized Midweight Hoodie",
+      "category": "Apparel/Hoodies",
+      "brand": "Bella+Canvas",
+      "productionMethod": "DTG",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_094123c3de2846919f",
+      "name": "Husky Denim T-Shirt",
+      "category": "Apparel/T-Shirts",
+      "brand": "Husky",
+      "productionMethod": "EMBROIDERY",
+      "supportsBackendRendering": false
+    },
+    {
+      "productId": "pro_5b687f51cd014cbdb8",
+      "name": "Bella+Canvas Muscle Tank",
+      "category": "Apparel/Tank Tops",
+      "brand": "Bella+Canvas",
+      "productionMethod": "DTG",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_oj4ARjXxT8u9BOBznfLeTA",
+      "name": "Stanley/Stella Women's Organic Ribbed Neck T-Shirt",
+      "category": "Apparel/T-Shirts",
+      "brand": "Stanley/Stella",
+      "productionMethod": "EMBROIDERY",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_PpTzovAMQWC_bvGw0IHh4w",
+      "name": "AS Colour French Terry Hoodie",
+      "category": "Apparel/Hoodies",
+      "brand": "AS Colour",
+      "productionMethod": "DTG",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_jr_YKdtKQbGMyhoVG1JsGQ",
+      "name": "Rabbit Skins Toddler Pullover Fleece Hoodie ",
+      "category": "Apparel/Kids Clothing",
+      "brand": "Rabbit Skins",
+      "productionMethod": "EMBROIDERY",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_ZCv5wljzTgeAp4w-Mw3uuQ",
+      "name": "Adidas Lightweight Quarter-Zip Pullover",
+      "category": "Apparel/Sweatshirts",
+      "brand": "Adidas",
+      "productionMethod": "EMBROIDERY",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_mRyOrJImQbqtk8eXfevjrQ",
+      "name": "Yupoong Trucker Cap",
+      "category": "Accessories/Hats",
+      "brand": "Yupoong",
+      "productionMethod": "DTFX",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_b510WoZLQmSUrHUU1gOc_w",
+      "name": "AS Colour Unisex Relax Crew Neck Sweatshirt",
+      "category": "Apparel/Sweatshirts",
+      "brand": "AS Colour",
+      "productionMethod": "DTG",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_38fYCFwWQGKz3ZTgDTRrYg",
+      "name": "Otto Cap Mid-Profile Baseball Cap",
+      "category": "Accessories/Hats",
+      "brand": "Otto Cap",
+      "productionMethod": "EMBROIDERY",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_bRhuU6RIQl6Z6eB535UD5g",
+      "name": "Women's Athletic Shoes",
+      "category": "Accessories/Shoes",
+      "brand": "Allcolor",
+      "productionMethod": "SUBLIMATION",
+      "supportsBackendRendering": false
+    },
+    {
+      "productId": "pro_MU1fPCPZQcewBg5kEkdOOA",
+      "name": "Lane Seven Urban Sweatpants",
+      "category": "Apparel/Bottoms",
+      "brand": "Lane Seven",
+      "productionMethod": "DTG",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_zMlLaKnVTmqQO7ZMMwH_8A",
+      "name": "Gildan Ultra Cotton Long Sleeve T-Shirt",
+      "category": "Apparel/Long Sleeve Tees",
+      "brand": "Gildan",
+      "productionMethod": "DTFX",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_xYaNa8GoT5-LgPB4ObOiIg",
+      "name": "AS Colour Women's Classic Long Sleeve Tee",
+      "category": "Apparel/Long Sleeve Tees",
+      "brand": "AS Colour",
+      "productionMethod": "DTG",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_yvuWMqUzSICCQFx7MDIWUw",
+      "name": "Bella+Canvas Women's Fleece Crop Hoodie",
+      "category": "Apparel/Crop Tops",
+      "brand": "Bella+Canvas",
+      "productionMethod": "DTFX",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_yyIfskT9RJK4Nzd3mFcz9Q",
+      "name": "AS Colour Youth Classic Tee",
+      "category": "Apparel/Kids Clothing",
+      "brand": "AS Colour",
+      "productionMethod": "DTG",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_s_PNYCavSJujkRqidgnbJA",
+      "name": "Bella+Canvas Women's Relaxed V-Neck T-Shirt",
+      "category": "Apparel/T-Shirts",
+      "brand": "Bella+Canvas",
+      "productionMethod": "EMBROIDERY",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_FZD2mAbLTLaGckQjmYi-6Q",
+      "name": "Knitted V-Neck Vest",
+      "category": "Apparel/Sweaters",
+      "brand": "Knitwise",
+      "productionMethod": "KNITTING",
+      "supportsBackendRendering": false
+    },
+    {
+      "productId": "pro_2HOe2JR0R0STSEs600GLXQ",
+      "name": "Bella+Canvas Women's Relaxed V-Neck T-Shirt",
+      "category": "Apparel/T-Shirts",
+      "brand": "Bella+Canvas",
+      "productionMethod": "DTFX",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_Evll-pjOShWJUUk8AW5cVw",
+      "name": "Gildan Unisex Softstyle T-Shirt",
+      "category": "Apparel/T-Shirts",
+      "brand": "Gildan",
+      "productionMethod": "DTFX",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_moPcvJ-TSIK2KiHUp2c3AQ",
+      "name": "AS Colour French Terry Crewneck",
+      "category": "Apparel/Sweatshirts",
+      "brand": "AS Colour",
+      "productionMethod": "DTG",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_d58f08763bd641e7bd",
+      "name": "Bella+Canvas Toddler T-Shirt",
+      "category": "Apparel/Kids Clothing",
+      "brand": "Bella+Canvas",
+      "productionMethod": "DTG",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_akBtRBr3QJe_F9srWrhXCQ",
+      "name": "All-Over Print Recycled Unisex Track Jacket",
+      "category": "Apparel/Jackets",
+      "brand": "Sublicolor",
+      "productionMethod": "SUBLIMATION",
+      "supportsBackendRendering": false
+    },
+    {
+      "productId": "pro_zynN-e8yRbOveJBiz10Hxw",
+      "name": "Knitted Crewneck Sweater Relaxed Fit",
+      "category": "Apparel/Sweaters",
+      "brand": "Knitwise",
+      "productionMethod": "KNITTING",
+      "supportsBackendRendering": false
+    },
+    {
+      "productId": "pro_wbwrbdEjQMCKxV0nHA9-fg",
+      "name": "Big Accessories Golf Rope Cap",
+      "category": "Accessories/Hats",
+      "brand": "Big Accessories",
+      "productionMethod": "EMBROIDERY",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_ZUOYt-04ToOgL7V03qNIYg",
+      "name": "Poker Playing Cards",
+      "category": "Home & Living/Gaming",
+      "brand": "Allcolor",
+      "productionMethod": "PRINTED",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_dfj8YGtrTWKCUTkb6YUbLg",
+      "name": "Stanley/Stella Unisex Organic Sweatshirt",
+      "category": "Apparel/Sweatshirts",
+      "brand": "Stanley/Stella",
+      "productionMethod": "DTG",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_Lb6UCK4GSZG78aY5iN4cFQ",
+      "name": "Die-Cut Stickers",
+      "category": "Accessories/Stickers",
+      "brand": "Allcolor",
+      "productionMethod": "STICKER",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_6ZGxApdMR9qmkO-yiIowNQ",
+      "name": "Thor Copper Vacuum Insulated Bottle 22oz",
+      "category": "Drinkware/Water Bottles",
+      "brand": "Spoke",
+      "productionMethod": "UV",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_pi3PYsMUSWSDWVcMMYMvcg",
+      "name": "Lane Seven Premium Pullover Hoodie",
+      "category": "Apparel/Hoodies",
+      "brand": "Lane Seven",
+      "productionMethod": "DTFX",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_rzL9B-YlS0SS7Fe0UJ8GsQ",
+      "name": "AS Colour Relax Faded Crew",
+      "category": "Apparel/Sweatshirts",
+      "brand": "AS Colour",
+      "productionMethod": "DTG",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_nUCaI_VvRmaLxPvx_V6c4A",
+      "name": "All-Over Print Shopping Bag",
+      "category": "Accessories/Bags",
+      "brand": "Allcolor",
+      "productionMethod": "SUBLIMATION",
+      "supportsBackendRendering": false
+    },
+    {
+      "productId": "pro_g-yu12tUQZCQI59ec6NGzQ",
+      "name": "Bella+Canvas Unisex Heavyweight Garment-Dyed Tee",
+      "category": "Apparel/T-Shirts",
+      "brand": "Bella+Canvas",
+      "productionMethod": "DTG",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_8be1acca2fe7403f89",
+      "name": "Comfort Colors Garment-Dyed Heavyweight T-Shirt",
+      "category": "Apparel/T-Shirts",
+      "brand": "Comfort Colors",
+      "productionMethod": "DTG",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_B5CJM1GgTLar30hvHl3vYw",
+      "name": "Stanley/Stella Unisex Organic Ribbed Neck T-Shirt",
+      "category": "Apparel/T-Shirts",
+      "brand": "Stanley/Stella",
+      "productionMethod": "DTFX",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_CjkJ9w72RPyiUNebTJV2Fw",
+      "name": "Comfort Colors Youth Garment-Dyed Fleece Hooded Sweatshirt",
+      "category": "Apparel/Kids Clothing",
+      "brand": "Comfort Colors",
+      "productionMethod": "DTG",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_9LaSyDgPT0es5HU1eaZt-Q",
+      "name": "AS Colour Women's Relaxed Hoodie",
+      "category": "Apparel/Hoodies",
+      "brand": "AS Colour",
+      "productionMethod": "DTG",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_olwS9NvGSjOXzS646WN0KQ",
+      "name": "AS Colour Unisex Premium Heavyweight Long Sleeve Shirt",
+      "category": "Apparel/Long Sleeve Tees",
+      "brand": "AS Colour",
+      "productionMethod": "EMBROIDERY",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_d0e6b02bd9c940cc95",
+      "name": "All-Over Print Recycled Unisex Hoodie",
+      "category": "Apparel/Hoodies",
+      "brand": "Sublicolor",
+      "productionMethod": "ALL_OVER_PRINT",
+      "supportsBackendRendering": false
+    },
+    {
+      "productId": "pro_6df4f9b3f9214e08ac",
+      "name": "All-Over Print Headband",
+      "category": "Accessories/Hats",
+      "brand": "Sublicolor",
+      "productionMethod": "SUBLIMATION",
+      "supportsBackendRendering": false
+    },
+    {
+      "productId": "pro_ac3b9cf06529431aae",
+      "name": "Independent Trading Co. Pigment Dyed Hoodie",
+      "category": "Apparel/Hoodies",
+      "brand": "Independent Trading Co.",
+      "productionMethod": "EMBROIDERY",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_rwwnZkpiQhi7HTbh-b3UkQ",
+      "name": "Bella+Canvas Youth Short Sleeve T-Shirt",
+      "category": "Apparel/Kids Clothing",
+      "brand": "Bella+Canvas",
+      "productionMethod": "DTFX",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_a038818c39564a89a3",
+      "name": "All-Over Print Athletic T-Shirt",
+      "category": "Apparel/T-Shirts",
+      "brand": "Sublicolor",
+      "productionMethod": "ALL_OVER_PRINT",
+      "supportsBackendRendering": false
+    },
+    {
+      "productId": "pro_fbc574b15d42494081",
+      "name": "All-Over Print Athletic Long Shorts",
+      "category": "Apparel/Bottoms",
+      "brand": "Sublicolor",
+      "productionMethod": "ALL_OVER_PRINT",
+      "supportsBackendRendering": false
+    },
+    {
+      "productId": "pro_Lmt59F6TQWS2n62-UzTuMQ",
+      "name": "Stanley/Stella Unisex Organic Oversized Sweatshirt",
+      "category": "Apparel/Sweatshirts",
+      "brand": "Stanley/Stella",
+      "productionMethod": "EMBROIDERY",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_d0bcb10a7a53410283",
+      "name": "Port Authority Polo Shirt ",
+      "category": "Apparel/Polo Shirts",
+      "brand": "Port Authority",
+      "productionMethod": "EMBROIDERY",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_d6cdcc76a68f456181",
+      "name": "All-Over Print Plus Size Leggings",
+      "category": "Apparel/Bottoms",
+      "brand": "Sublicolor",
+      "productionMethod": "SUBLIMATION",
+      "supportsBackendRendering": false
+    },
+    {
+      "productId": "pro_CtiuJfN7SQ6yz3onTOAL1Q",
+      "name": "Port Authority Polo Shirt",
+      "category": "Apparel/Polo Shirts",
+      "brand": "Port Authority",
+      "productionMethod": "DTFX",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_22456d0504af4ae38f",
+      "name": "All-Over Print Fanny Pack",
+      "category": "Accessories/Bags",
+      "brand": "Sublicolor",
+      "productionMethod": "ALL_OVER_PRINT",
+      "supportsBackendRendering": false
+    },
+    {
+      "productId": "pro_24d46afb47894141ac",
+      "name": "SOL'S Organic Cotton Apron",
+      "category": "Home & Living/Aprons",
+      "brand": "SOL'S",
+      "productionMethod": "EMBROIDERY",
+      "supportsBackendRendering": false
+    },
+    {
+      "productId": "pro_X1k0vo6XSLOZOXcHwSAe8A",
+      "name": "Independent Trading Co. Fleece Zip Up Hoodie",
+      "category": "Apparel/Hoodies",
+      "brand": "Independent Trading Co.",
+      "productionMethod": "DTG",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_Kopn6rWCSha3TZHQyN1H2Q",
+      "name": "Men's Lace-Up Canvas Shoes",
+      "category": "Accessories/Shoes",
+      "brand": "Allcolor",
+      "productionMethod": "SUBLIMATION",
+      "supportsBackendRendering": false
+    },
+    {
+      "productId": "pro_1a2e46bb4e47400da4",
+      "name": "All-Over Print Youth Rash Guard",
+      "category": "Apparel/Kids Clothing",
+      "brand": "Sublicolor",
+      "productionMethod": "ALL_OVER_PRINT",
+      "supportsBackendRendering": false
+    },
+    {
+      "productId": "pro_ydmlwrSpSWK7L_T_0rXpFg",
+      "name": "Champion Relaxed-Fit T-Shirt",
+      "category": "Apparel/T-Shirts",
+      "brand": "Champion",
+      "productionMethod": "DTG",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_839d603f3d004932aa",
+      "name": "Champion Long Sleeve Shirt",
+      "category": "Apparel/Long Sleeve Tees",
+      "brand": "Champion",
+      "productionMethod": "EMBROIDERY",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_5a4e01c344354b4691",
+      "name": "All-Over Print Youth Crew Neck T-Shirt",
+      "category": "Apparel/Kids Clothing",
+      "brand": "Sublicolor",
+      "productionMethod": "ALL_OVER_PRINT",
+      "supportsBackendRendering": false
+    },
+    {
+      "productId": "pro_f5fdfe4ae25248499e",
+      "name": "All-Over Print Minimalist Backpack",
+      "category": "Accessories/Bags",
+      "brand": "Sublicolor",
+      "productionMethod": "ALL_OVER_PRINT",
+      "supportsBackendRendering": false
+    },
+    {
+      "productId": "pro_af4a13c2ae9143b3ad",
+      "name": "All-Over Print Women's Joggers",
+      "category": "Apparel/Bottoms",
+      "brand": "Sublicolor",
+      "productionMethod": "ALL_OVER_PRINT",
+      "supportsBackendRendering": false
+    },
+    {
+      "productId": "pro_8d6f583046aa433f93",
+      "name": "Gildan Heavyweight T-Shirt",
+      "category": "Apparel/T-Shirts",
+      "brand": "Gildan",
+      "productionMethod": "EMBROIDERY",
+      "supportsBackendRendering": false
+    },
+    {
+      "productId": "pro_2e72c3fc0a18466baf",
+      "name": "Independent Trading Co. Men's Fleece Shorts",
+      "category": "Apparel/Bottoms",
+      "brand": "Independent Trading Co.",
+      "productionMethod": "DTG",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_4cb50ea9e50d4f83be",
+      "name": "All-Over Print Duffle Bag ",
+      "category": "Accessories/Bags",
+      "brand": "Sublicolor",
+      "productionMethod": "SUBLIMATION",
+      "supportsBackendRendering": false
+    },
+    {
+      "productId": "pro_c87c16ed132449e68f",
+      "name": "All-Over Print Recycled High Waisted Bikini",
+      "category": "Apparel/Swimwear",
+      "brand": "Sublicolor",
+      "productionMethod": "ALL_OVER_PRINT",
+      "supportsBackendRendering": false
+    },
+    {
+      "productId": "pro_rTVMQkroR1C07yeqWB5eyg",
+      "name": "All-Over Print Recycled Longline Sports Bra",
+      "category": "Apparel/Activewear",
+      "brand": "Sublicolor",
+      "productionMethod": "ALL_OVER_PRINT",
+      "supportsBackendRendering": false
+    },
+    {
+      "productId": "pro_k7DhwZejQxOozR4L4b21LQ",
+      "name": "Stanley/Stella Organic Cotton Kids T-Shirt",
+      "category": "Apparel/Kids Clothing",
+      "brand": "Stanley/Stella",
+      "productionMethod": "EMBROIDERY",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_327d59c5edf3474f8b",
+      "name": "All-Over Print Recycled High Waisted Bikini Bottom",
+      "category": "Apparel/Swimwear",
+      "brand": "Sublicolor",
+      "productionMethod": "ALL_OVER_PRINT",
+      "supportsBackendRendering": false
+    },
+    {
+      "productId": "pro_b2f26769820c438a95",
+      "name": "Cotton Heritage Men's Premium Heavyweight Tee",
+      "category": "Apparel/T-Shirts",
+      "brand": "Cotton Heritage",
+      "productionMethod": "EMBROIDERY",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_0a6e6486e8e540b89a",
+      "name": "Bella+Canvas Youth Long Sleeve T-Shirt",
+      "category": "Apparel/Kids Clothing",
+      "brand": "Bella+Canvas",
+      "productionMethod": "DTG",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_xakbEXykR7W1MHzq9LAR8A",
+      "name": "Bella+Canvas Youth Long Sleeve T-Shirt",
+      "category": "Apparel/Kids Clothing",
+      "brand": "Bella+Canvas",
+      "productionMethod": "EMBROIDERY",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_a93a9a4eccd94b7cb6",
+      "name": "Embroidered Patches",
+      "category": "Accessories/Patches",
+      "brand": "Allcolor",
+      "productionMethod": "EMBROIDERY",
+      "supportsBackendRendering": false
+    },
+    {
+      "productId": "pro_f1e4620e17d64915b6",
+      "name": "All-Over Print Scrunchie",
+      "category": "Accessories/Hair Accessories",
+      "brand": "Sublicolor",
+      "productionMethod": "ALL_OVER_PRINT",
+      "supportsBackendRendering": false
+    },
+    {
+      "productId": "pro_OJY6MToERs-eWVF43kIEbA",
+      "name": "Beechfield Corduroy Dad Hat",
+      "category": "Accessories/Hats",
+      "brand": "Beechfield",
+      "productionMethod": "DTFX",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_a9ca89d53a3a4f8886",
+      "name": "Beechfield Corduroy Dad Hat",
+      "category": "Accessories/Hats",
+      "brand": "Beechfield",
+      "productionMethod": "EMBROIDERY",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_qNudZcUDRb6bwV4IK3GxBA",
+      "name": "Men's Slides",
+      "category": "Accessories/Shoes",
+      "brand": "Allcolor",
+      "productionMethod": "SUBLIMATION",
+      "supportsBackendRendering": false
+    },
+    {
+      "productId": "pro_FlZ4ZFgTQT2rBz_nqGwx7g",
+      "name": "Tough Case for iPhone®",
+      "category": "Accessories/Phone Accessories",
+      "brand": "Allcolor",
+      "productionMethod": "SUBLIMATION",
+      "supportsBackendRendering": false
+    },
+    {
+      "productId": "pro_vOSpTmgoToWgITljhqomog",
+      "name": "Women's Slides",
+      "category": "Accessories/Shoes",
+      "brand": "Allcolor",
+      "productionMethod": "SUBLIMATION",
+      "supportsBackendRendering": false
+    },
+    {
+      "productId": "pro_i5KAb0LiTo2y4xMrB2JORA",
+      "name": "Glossed Cork Coaster",
+      "category": "Home & Living/Accessories",
+      "brand": "Allcolor",
+      "productionMethod": "SUBLIMATION",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_20aAvMMERQGgO2e-mQ-rHg",
+      "name": "All-Over Print Unisex Track Pants",
+      "category": "Apparel/Bottoms",
+      "brand": "Sublicolor",
+      "productionMethod": "ALL_OVER_PRINT",
+      "supportsBackendRendering": false
+    },
+    {
+      "productId": "pro_aW78feKfQ96-Rck7PsAM7Q",
+      "name": "All-Over Print Windbreaker",
+      "category": "Apparel/Jackets",
+      "brand": "Sublicolor",
+      "productionMethod": "SUBLIMATION",
+      "supportsBackendRendering": false
+    },
+    {
+      "productId": "pro_7N9YvQIBSSavluOVj3VAfQ",
+      "name": "All-Over Print Bandana",
+      "category": "Accessories/Hair Accessories",
+      "brand": "Sublicolor",
+      "productionMethod": "SUBLIMATION",
+      "supportsBackendRendering": false
+    },
+    {
+      "productId": "pro_W-ZbH8_mT8WV3zxWetcq4w",
+      "name": "All-Over Print Recycled Unisex Sports Jersey",
+      "category": "Apparel/T-Shirts",
+      "brand": "Sublicolor",
+      "productionMethod": "ALL_OVER_PRINT",
+      "supportsBackendRendering": false
+    },
+    {
+      "productId": "pro_jVG-XzjkQXKNEsKdfunEFQ",
+      "name": "All-Over Print Reversible Bucket Hat",
+      "category": "Accessories/Hats",
+      "brand": "Allcolor",
+      "productionMethod": "ALL_OVER_PRINT",
+      "supportsBackendRendering": false
+    },
+    {
+      "productId": "pro_ViqUJu3STUSa5AcLUI1u9Q",
+      "name": " Gildan Unisex Pique Polo Shirt",
+      "category": "Apparel/Polo Shirts",
+      "brand": "Gildan",
+      "productionMethod": "EMBROIDERY",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_KLKGnobKR0u-aO6RghFzxA",
+      "name": "Shaker Pint Glass",
+      "category": "Drinkware/Glasses",
+      "brand": "Allcolor",
+      "productionMethod": "UV",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_b1Ai8ULES4a98y1gcMqc6w",
+      "name": "Die-Cut Magnets",
+      "category": "Accessories/Magnets",
+      "brand": "Allcolor",
+      "productionMethod": "SUBLIMATION",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_epSQe0OWTeKpZRUuxRIG8g",
+      "name": "Cotton Heritage Women's High-Waisted Tee",
+      "category": "Apparel/T-Shirts",
+      "brand": "Cotton Heritage",
+      "productionMethod": "EMBROIDERY",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_mhj6IdQNRa2krlkm06lecg",
+      "name": "All-Over Print Recycled Padded String Bikini Top",
+      "category": "Apparel/Swimwear",
+      "brand": "Sublicolor",
+      "productionMethod": "ALL_OVER_PRINT",
+      "supportsBackendRendering": false
+    },
+    {
+      "productId": "pro_kugNDCWqTAWO8l1Nta7tbQ",
+      "name": " Gildan Unisex Pique Polo Shirt",
+      "category": "Apparel/Polo Shirts",
+      "brand": "Gildan",
+      "productionMethod": "DTFX",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_e25ZKMLjSGa_FCzF8D_z_Q",
+      "name": "Next Level Unisex T-shirt",
+      "category": "Apparel/T-Shirts",
+      "brand": "Next Level",
+      "productionMethod": "DTG",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_roBQm9LDSc2I9vFcGleuvA",
+      "name": "All-Over Print Recycled Unisex Basketball Jersey",
+      "category": "Apparel/Tank Tops",
+      "brand": "Sublicolor",
+      "productionMethod": "ALL_OVER_PRINT",
+      "supportsBackendRendering": false
+    },
+    {
+      "productId": "pro_Yxjw00veSLqZF9ERjt0GmQ",
+      "name": "Yoga Mat",
+      "category": "Accessories/Yoga Mats",
+      "brand": "Allcolor",
+      "productionMethod": "SUBLIMATION",
+      "supportsBackendRendering": false
+    },
+    {
+      "productId": "pro_Clm3iXjoStSjIrSfumYuQA",
+      "name": "Pet Bowl",
+      "category": "Accessories/Pet Accessories",
+      "brand": "Sublicolor",
+      "productionMethod": "SUBLIMATION",
+      "supportsBackendRendering": false
+    },
+    {
+      "productId": "pro_DsivUutdTiOI28xVKDHBpQ",
+      "name": "Gildan Youth Crew Neck Sweatshirt",
+      "category": "Apparel/Kids Clothing",
+      "brand": "Gildan",
+      "productionMethod": "EMBROIDERY",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_5zlGgpmnQXKDccJxtqH4Jg",
+      "name": "Otto Cap Camouflage Trucker Hat",
+      "category": "Accessories/Hats",
+      "brand": "Otto Cap",
+      "productionMethod": "EMBROIDERY",
+      "supportsBackendRendering": false
+    },
+    {
+      "productId": "pro_400",
+      "name": "All-Over Print Recycled Men's Joggers",
+      "category": "Apparel/Bottoms",
+      "brand": "Sublicolor",
+      "productionMethod": "ALL_OVER_PRINT",
+      "supportsBackendRendering": false
+    },
+    {
+      "productId": "pro_fur0cz31TDC0tRUiYzJXXw",
+      "name": "Snap Case for iPhone®",
+      "category": "Accessories/Phone Accessories",
+      "brand": "Allcolor",
+      "productionMethod": "SUBLIMATION",
+      "supportsBackendRendering": false
+    },
+    {
+      "productId": "pro_rwY4MtJUTxSBb8_7r0V2yg",
+      "name": "Table Runner",
+      "category": "Home & Living/Holiday",
+      "brand": "Allcolor",
+      "productionMethod": "SUBLIMATION",
+      "supportsBackendRendering": false
+    },
+    {
+      "productId": "pro_nDWdUcweQTaLc4RWjsACFA",
+      "name": "All-Over Print Recycled Unisex Zip Hoodie",
+      "category": "Apparel/Hoodies",
+      "brand": "Sublicolor",
+      "productionMethod": "ALL_OVER_PRINT",
+      "supportsBackendRendering": false
+    },
+    {
+      "productId": "pro_GOXfR9Q0QkyTcaH6lW0GMw",
+      "name": "Wrapping Paper Sheets (3)",
+      "category": "Home & Living/Holiday",
+      "brand": "Allcolor",
+      "productionMethod": "PRINTED",
+      "supportsBackendRendering": false
+    },
+    {
+      "productId": "pro_N5AoSUPYR02t-KHfllNdrQ",
+      "name": "Christmas Stocking",
+      "category": "Home & Living/Holiday",
+      "brand": "Allcolor",
+      "productionMethod": "SUBLIMATION",
+      "supportsBackendRendering": false
+    },
+    {
+      "productId": "pro_RpzI1gR0SiqSUhlQ_xMYTQ",
+      "name": "SOL'S Unisex Sports Jersey",
+      "category": "Apparel/T-Shirts",
+      "brand": "SOL'S",
+      "productionMethod": "EMBROIDERY",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_HFDBXZyxRou7uyx6B-wWAA",
+      "name": "AS Colour Unisex Premium Relaxed Hoodie",
+      "category": "Apparel/Hoodies",
+      "brand": "AS Colour",
+      "productionMethod": "EMBROIDERY",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_367",
+      "name": "Econscious Eco-Friendly Tote Bag",
+      "category": "Accessories/Bags",
+      "brand": "Econscious",
+      "productionMethod": "DTG",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_6a8bdd4fd14d4cf687",
+      "name": "Kiss Cut Sticker Sheet with Custom Background",
+      "category": "Accessories/Stickers",
+      "brand": "Allcolor",
+      "productionMethod": "STICKER",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_auD0xiKtSymB5pwBrrCc3A",
+      "name": "Econscious Eco-Friendly Tote Bag",
+      "category": "Accessories/Bags",
+      "brand": "Econscious",
+      "productionMethod": "DTFX",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_P7bmVXXyT86aViXjM4aTQQ",
+      "name": "Pet Collar & Leash",
+      "category": "Accessories/Pet Accessories",
+      "brand": "Sublicolor",
+      "productionMethod": "SUBLIMATION",
+      "supportsBackendRendering": false
+    },
+    {
+      "productId": "pro_vvYMmaDLR8Cls1bzyAIKFQ",
+      "name": "Snap Case for Samsung®",
+      "category": "Accessories/Phone Accessories",
+      "brand": "Allcolor",
+      "productionMethod": "SUBLIMATION",
+      "supportsBackendRendering": false
+    },
+    {
+      "productId": "pro_HzA8JsVySNi3NUkIfmCB6g",
+      "name": "All-Over Print Utility Crossbody Bag",
+      "category": "Accessories/Bags",
+      "brand": "Allcolor",
+      "productionMethod": "SUBLIMATION",
+      "supportsBackendRendering": false
+    },
+    {
+      "productId": "pro_1gvCBQcGTHKvxcvxq8y9nA",
+      "name": "Bella+Canvas Unisex Hooded Long Sleeve Tee",
+      "category": "Apparel/Long Sleeve Tees",
+      "brand": "Bella+Canvas",
+      "productionMethod": "EMBROIDERY",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_oEH9q7C-T2uYRwekI8XCSg",
+      "name": "AS Colour Unisex Premium Relaxed Hoodie",
+      "category": "Apparel/Hoodies",
+      "brand": "AS Colour",
+      "productionMethod": "DTG",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_dYdJWPXgROCj0IaEHR8VPA",
+      "name": "Comfort Colors Unisex Garment-Dyed Long Sleeve Shirt",
+      "category": "Apparel/Long Sleeve Tees",
+      "brand": "Comfort Colors",
+      "productionMethod": "DTG",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_rkWo0swHRROhNgJEeNQR_A",
+      "name": "LAT Unisex Fine Jersey Tee",
+      "category": "Apparel/T-Shirts",
+      "brand": "LAT",
+      "productionMethod": "DTG",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_PIN1yafrRmq_vi-ukVBXcg",
+      "name": "Richardson Waffle Beanie",
+      "category": "Accessories/Hats",
+      "brand": "Richardson",
+      "productionMethod": "EMBROIDERY",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_HHCW1ImeR_GGNmZEP9Gknw",
+      "name": "All-Over Print Case for AirPods®",
+      "category": "Accessories/Phone Accessories",
+      "brand": "Allcolor",
+      "productionMethod": "SUBLIMATION",
+      "supportsBackendRendering": false
+    },
+    {
+      "productId": "pro_606c3460ee07410a83",
+      "name": "Cotton Heritage Men's Premium Tank Top",
+      "category": "Apparel/Tank Tops",
+      "brand": "Cotton Heritage",
+      "productionMethod": "DTG",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_hcWASkSHTi6S6vmNYqhsWQ",
+      "name": "Under Armour® Women's Polo Shirt",
+      "category": "Apparel/Polo Shirts",
+      "brand": "Under Armour",
+      "productionMethod": "EMBROIDERY",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_ol-LjJvbQH2gwnx9J8hLzg",
+      "name": "Bella+Canvas Women's Micro-Rib Tank Top",
+      "category": "Apparel/Tank Tops",
+      "brand": "Bella+Canvas",
+      "productionMethod": "EMBROIDERY",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_jsr5O7oDSh2gNRQ8EmV8Vw",
+      "name": "All-Over Print Unisex Wide-Leg Joggers",
+      "category": "Apparel/Bottoms",
+      "brand": "Sublicolor",
+      "productionMethod": "SUBLIMATION",
+      "supportsBackendRendering": false
+    },
+    {
+      "productId": "pro_TQ6DXO1UQiCanVVG3xBt3g",
+      "name": "Matte Paper Framed Poster With Mat",
+      "category": "Home & Living/Wall Art",
+      "brand": "Allcolor",
+      "productionMethod": "UV",
+      "supportsBackendRendering": false
+    },
+    {
+      "productId": "pro__z-oosgJRLyvcwmHVScXGw",
+      "name": "Stainless Steel Water Bottle with a Straw Lid",
+      "category": "Drinkware/Water Bottles",
+      "brand": "Allcolor",
+      "productionMethod": "SUBLIMATION",
+      "supportsBackendRendering": false
+    },
+    {
+      "productId": "pro_skuDRY4HQPayrypKpuErBw",
+      "name": "All-Over Print Men's Slim Fit Polo Shirt",
+      "category": "Apparel/Polo Shirts",
+      "brand": "Sublicolor",
+      "productionMethod": "SUBLIMATION",
+      "supportsBackendRendering": false
+    },
+    {
+      "productId": "pro_glxNguymSgC0O619XcWWYA",
+      "name": "Wall Calendar (Blank)",
+      "category": "Home & Living/Calendars",
+      "brand": "Allcolor",
+      "productionMethod": "PRINTED",
+      "supportsBackendRendering": false
+    },
+    {
+      "productId": "pro_J0pgzSYpSZOCcOY-GrO8Bg",
+      "name": "All-Over Print Recycled Unisex Mesh Shorts",
+      "category": "Apparel/Bottoms",
+      "brand": "Sublicolor",
+      "productionMethod": "SUBLIMATION",
+      "supportsBackendRendering": false
+    },
+    {
+      "productId": "pro_2fd801a1877f4ebc83",
+      "name": "Cotton Heritage Unisex Fleece Joggers",
+      "category": "Apparel/Bottoms",
+      "brand": "Cotton Heritage",
+      "productionMethod": "DTG",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_tLnrYVZ6T0mDGcUGFqe7Pg",
+      "name": "AS Colour Fisherman Beanie",
+      "category": "Accessories/Hats",
+      "brand": "AS Colour",
+      "productionMethod": "EMBROIDERY",
+      "supportsBackendRendering": false
+    },
+    {
+      "productId": "pro_xSk0YVxhSnmFM76o8yOiVA",
+      "name": "Classic Unisex Crew Neck Sweatshirt",
+      "category": "Apparel/Sweatshirts",
+      "brand": "Jerzees",
+      "productionMethod": "DTG",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_7eff6f9b20aa4edb83",
+      "name": "Ceramic Mug with Color Inside",
+      "category": "Drinkware/Coffee Mugs",
+      "brand": "Mugz",
+      "productionMethod": "SUBLIMATION",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_yGJPEae6RBCGe4XCiAXmgQ",
+      "name": "All-Over Print Crossbody Bag",
+      "category": "Accessories/Bags",
+      "brand": "Generic",
+      "productionMethod": "SUBLIMATION",
+      "supportsBackendRendering": false
+    },
+    {
+      "productId": "pro_STPsbnZuTlyjzeJPJKtufg",
+      "name": "SOL'S Unisex Premium Pique Polo Shirt",
+      "category": "Apparel/Polo Shirts",
+      "brand": "SOL'S",
+      "productionMethod": "EMBROIDERY",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_2rGgEOJ6QHO-K_OPKVielA",
+      "name": "Stanley/Stella Unisex Organic Oversized Sweatshirt",
+      "category": "Apparel/Sweatshirts",
+      "brand": "Stanley/Stella",
+      "productionMethod": "DTG",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_er0JiWjzS22uauZb_67b3g",
+      "name": "Stanley/Stella Unisex Organic Oversized Sweatshirt",
+      "category": "Apparel/Sweatshirts",
+      "brand": "Stanley/Stella",
+      "productionMethod": "DTFX",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_VPp3DJGEQfKTMzWHZByRpw",
+      "name": "Stanley/Stella Unisex Heavyweight Sweatshirt",
+      "category": "Apparel/Sweatshirts",
+      "brand": "Stanley/Stella",
+      "productionMethod": "EMBROIDERY",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_VLxtTji-Q-WAj2ktKgVadg",
+      "name": "Stanley/Stella Unisex Heavyweight Sweatshirt",
+      "category": "Apparel/Sweatshirts",
+      "brand": "Stanley/Stella",
+      "productionMethod": "DTG",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_ZdlBhuysRKSxpV4fnf9VlQ",
+      "name": "All-Over Print Women's Pajama Pants",
+      "category": "Apparel/Sleepwear",
+      "brand": "Sublicolor",
+      "productionMethod": "SUBLIMATION",
+      "supportsBackendRendering": false
+    },
+    {
+      "productId": "pro_MM5b96z_SmuzWjmL8hmSOw",
+      "name": "Stanley/Stella Unisex Organic Side Pocket Hoodie",
+      "category": "Apparel/Hoodies",
+      "brand": "Stanley/Stella",
+      "productionMethod": "DTG",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_d-bhtbreQqGwflHOgHUsbA",
+      "name": "All-Over Print Women's Pajama Shorts",
+      "category": "Apparel/Sleepwear",
+      "brand": "Sublicolor",
+      "productionMethod": "SUBLIMATION",
+      "supportsBackendRendering": false
+    },
+    {
+      "productId": "pro_uIj7bXeOQjKKeTtpGY3a5g",
+      "name": "Cotton Heritage Youth Pullover Fleece ",
+      "category": "Apparel/Kids Clothing",
+      "brand": "Cotton Heritage",
+      "productionMethod": "EMBROIDERY",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_P7b01IqxTie9MPJRo16ftg",
+      "name": "Champion Unisex Hoodie",
+      "category": "Apparel/Hoodies",
+      "brand": "Champion",
+      "productionMethod": "EMBROIDERY",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_6c19c15a7ef340eca6",
+      "name": "SOL'S Organic Cotton Apron",
+      "category": "Home & Living/Aprons",
+      "brand": "SOL'S",
+      "productionMethod": "DTG",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_KzN7L-YbSTa3lK2SyO_WWA",
+      "name": "Men's Slip-On Canvas Shoes",
+      "category": "Accessories/Shoes",
+      "brand": "Allcolor",
+      "productionMethod": "SUBLIMATION",
+      "supportsBackendRendering": false
+    },
+    {
+      "productId": "pro_5wvPkh6JQXy-kwNFpRWnfg",
+      "name": "SOL'S Unisex Windbreaker",
+      "category": "Apparel/Jackets",
+      "brand": "SOL'S",
+      "productionMethod": "EMBROIDERY",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_nncKtxfKQzar4Q-3ZoPtng",
+      "name": "Under Armour® Backpack",
+      "category": "Accessories/Bags",
+      "brand": "Under Armour",
+      "productionMethod": "EMBROIDERY",
+      "supportsBackendRendering": false
+    },
+    {
+      "productId": "pro_hsPrz9kkQKe1J-gbr_kGqA",
+      "name": "Gildan Women's Basic Softstyle T-Shirt",
+      "category": "Apparel/T-Shirts",
+      "brand": "Gildan",
+      "productionMethod": "DTFX",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_BimRc2bnSPGhw1mHQcRnIA",
+      "name": "Gildan Women's Basic Softstyle T-Shirt ",
+      "category": "Apparel/T-Shirts",
+      "brand": "Gildan",
+      "productionMethod": "DTG",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_ce1007d39ab84161b7",
+      "name": "All-Over Print Women's Athletic T-Shirt",
+      "category": "Apparel/T-Shirts",
+      "brand": "Sublicolor",
+      "productionMethod": "ALL_OVER_PRINT",
+      "supportsBackendRendering": false
+    },
+    {
+      "productId": "pro_bfN-Hm-wRzK3LBjAZVQJIw",
+      "name": "Next Level Women's Racerback Tank Top",
+      "category": "Apparel/Tank Tops",
+      "brand": "Next Level",
+      "productionMethod": "DTG",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_bd2e2b0d02e04dd8b4",
+      "name": "Otto Distressed Dad Hat",
+      "category": "Accessories/Hats",
+      "brand": "Otto Cap",
+      "productionMethod": "EMBROIDERY",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_6z4GUurATC2-mwQ_hms_5g",
+      "name": "Bella+Canvas Supersoft Long Sleeve T-Shirt",
+      "category": "Apparel/Long Sleeve Tees",
+      "brand": "Bella+Canvas",
+      "productionMethod": "DTFX",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_a7441f1041474b6ab2",
+      "name": "All-Over Print Padded Sports Bra",
+      "category": "Apparel/Activewear",
+      "brand": "Sublicolor",
+      "productionMethod": "ALL_OVER_PRINT",
+      "supportsBackendRendering": false
+    },
+    {
+      "productId": "pro_HhrNrjtxSgimmFYjfMgeEw",
+      "name": "Stanley/Stella Unisex Organic Hoodie",
+      "category": "Apparel/Hoodies",
+      "brand": "Stanley/Stella",
+      "productionMethod": "DTG",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_6VB0qAOWR42Kwu5TnYEZuw",
+      "name": "Travel Mug with a Handle",
+      "category": "Drinkware/Coffee Mugs",
+      "brand": "Allcolor",
+      "productionMethod": "SUBLIMATION",
+      "supportsBackendRendering": false
+    },
+    {
+      "productId": "pro_f7422bc5acc14a318c",
+      "name": "Cotton Heritage Youth Pullover Fleece",
+      "category": "Apparel/Kids Clothing",
+      "brand": "Cotton Heritage",
+      "productionMethod": "DTG",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_AvzhD5W1SC2haQOqD1JJww",
+      "name": "Comfort Colors Unisex Garment-Dyed Tank Top",
+      "category": "Apparel/Tank Tops",
+      "brand": "Comfort Colors",
+      "productionMethod": "DTG",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_dJgqxAvjROmnEouxN0jiDw",
+      "name": "Comfort Colors Unisex Garment-Dyed Fleece Sweatpants",
+      "category": "Apparel/Bottoms",
+      "brand": "Comfort Colors",
+      "productionMethod": "EMBROIDERY",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_lLYMnccJTqOijMduWMT-fA",
+      "name": "Area Rug",
+      "category": "Home & Living/Accessories",
+      "brand": "Allcolor",
+      "productionMethod": "SUBLIMATION",
+      "supportsBackendRendering": false
+    },
+    {
+      "productId": "pro_Cr1QEtEHQgu-ycYFRRhDCA",
+      "name": "Cloth Napkin Set (4)",
+      "category": "Home & Living/Holiday",
+      "brand": "Allcolor",
+      "productionMethod": "SUBLIMATION",
+      "supportsBackendRendering": false
+    },
+    {
+      "productId": "pro_f4d2c03a52ef440e95",
+      "name": "Throw Blanket",
+      "category": "Home & Living/Blankets",
+      "brand": "Allcolor",
+      "productionMethod": "SUBLIMATION",
+      "supportsBackendRendering": false
+    },
+    {
+      "productId": "pro_20fbecd2f2914d29ba",
+      "name": "Laptop Sleeve",
+      "category": "Accessories/Laptop Sleeve",
+      "brand": "Allcolor",
+      "productionMethod": "SUBLIMATION",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_XTFPkdAUQFm0oKzYTnssLQ",
+      "name": "Rabbit Skins Toddler Pullover Fleece Hoodie ",
+      "category": "Apparel/Kids Clothing",
+      "brand": "Rabbit Skins",
+      "productionMethod": "DTG",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_b651e4747029439e88",
+      "name": "All-Over Print Swim Trunks",
+      "category": "Apparel/Swimwear",
+      "brand": "Sublicolor",
+      "productionMethod": "ALL_OVER_PRINT",
+      "supportsBackendRendering": false
+    },
+    {
+      "productId": "pro_pUZxZCZNQZy1QFowPVwcJQ",
+      "name": "Cotton Heritage Men's Heavyweight Long Sleeve",
+      "category": "Apparel/Long Sleeve Tees",
+      "brand": "Cotton Heritage",
+      "productionMethod": "EMBROIDERY",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_L8kqaFXRRpGfc4GDlplbZQ",
+      "name": "Cotton Heritage Men's Heavyweight Long Sleeve ",
+      "category": "Apparel/Long Sleeve Tees",
+      "brand": "Cotton Heritage",
+      "productionMethod": "DTFX",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_5c5SsTWySS-NqLM0vDiPoQ",
+      "name": "Next Level  Unisex Ringer T-Shirt",
+      "category": "Apparel/T-Shirts",
+      "brand": "Next Level",
+      "productionMethod": "EMBROIDERY",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_QiPpIT8dSZWI-PWG72lKIQ",
+      "name": "Rabbit Skins Kids Crew Neck Sweatshirt",
+      "category": "Apparel/Kids Clothing",
+      "brand": "Rabbit Skins",
+      "productionMethod": "DTG",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_Ri9lA3dTTniAulI2lzsTOg",
+      "name": "Softcover Journal with Inside Prints",
+      "category": "Accessories/Notebooks",
+      "brand": "Sublicolor",
+      "productionMethod": "PRINTED",
+      "supportsBackendRendering": false
+    },
+    {
+      "productId": "pro_2ASanCB9QcmAuVHyVqp4fQ",
+      "name": "Comfort Colors Unisex Garment-Dyed Fleece Hooded Sweatshirt",
+      "category": "Apparel/Hoodies",
+      "brand": "Comfort Colors",
+      "productionMethod": "EMBROIDERY",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_9nyijnrVQleeD-IEZELKig",
+      "name": "Comfort Colors Unisex Garment-Dyed Fleece Hooded Sweatshirt",
+      "category": "Apparel/Hoodies",
+      "brand": "Comfort Colors",
+      "productionMethod": "DTG",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_FPfWLV5wSiSgx8tneTwaHQ",
+      "name": "Comfort Colors Unisex Garment-Dyed Hooded Sweatshirt",
+      "category": "Apparel/Hoodies",
+      "brand": "Comfort Colors",
+      "productionMethod": "DTG",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_PZpWnq4mR_SexU7xCOMf7A",
+      "name": "AS Colour Unisex Relax Crew Neck Sweatshirt",
+      "category": "Apparel/Sweatshirts",
+      "brand": "AS Colour",
+      "productionMethod": "EMBROIDERY",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_PK7ASfRrTMWRS0oUlOjwMw",
+      "name": "All-Over Print Men’s Cotton Crew Neck T-Shirt",
+      "category": "Apparel/T-Shirts",
+      "brand": "Sublicolor",
+      "productionMethod": "SUBLIMATION",
+      "supportsBackendRendering": false
+    },
+    {
+      "productId": "pro_ODjU1rQgRXeWk2tt9rXB0w",
+      "name": "Bella+Canvas Women's Micro-Rib Tank Top",
+      "category": "Apparel/Tank Tops",
+      "brand": "Bella+Canvas",
+      "productionMethod": "DTG",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_339e20ee1a0d4fbf90",
+      "name": "Port Authority Embroidered Premium Sherpa Blanket",
+      "category": "Home & Living/Blankets",
+      "brand": "Port Authority",
+      "productionMethod": "EMBROIDERY",
+      "supportsBackendRendering": false
+    },
+    {
+      "productId": "pro_XpYSISIMSxOlRh4grbfjzQ",
+      "name": "All-Over Print Recycled V-Cut Bikini Bottom",
+      "category": "Apparel/Swimwear",
+      "brand": "Sublicolor",
+      "productionMethod": "ALL_OVER_PRINT",
+      "supportsBackendRendering": false
+    },
+    {
+      "productId": "pro_sq5I26VeQnyWVNLOtra97w",
+      "name": "Comfort Colors Youth Garment-Dyed Fleece Hooded Sweatshirt",
+      "category": "Apparel/Kids Clothing",
+      "brand": "Comfort Colors",
+      "productionMethod": "EMBROIDERY",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_mvJQo8uPTqiWMNNWABid1g",
+      "name": "Golf Towel",
+      "category": "Accessories/Towels",
+      "brand": "Allcolor",
+      "productionMethod": "SUBLIMATION",
+      "supportsBackendRendering": false
+    },
+    {
+      "productId": "pro_CknYQ_PZSjmcWbpvmwPUfA",
+      "name": "LAT Unisex Fine Jersey Tee",
+      "category": "Apparel/T-Shirts",
+      "brand": "LAT",
+      "productionMethod": "EMBROIDERY",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_tvdnfxVeQXSiK9cFuJ6mJw",
+      "name": "Comfort Colors Youth Garment-Dyed Heavyweight T-Shirt",
+      "category": "Apparel/Kids Clothing",
+      "brand": "Comfort Colors",
+      "productionMethod": "DTFX",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_17PsFKJxRfmdgOA5htEg3A",
+      "name": "Bella+Canvas Unisex Garment Dye Heavyweight Long Sleeve Tee ",
+      "category": "Apparel/Long Sleeve Tees",
+      "brand": "Bella+Canvas",
+      "productionMethod": "DTFX",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_pg1s-2xPRNa4s_WMYSulSw",
+      "name": "BagBase Urban Crossbody Bag",
+      "category": "Accessories/Bags",
+      "brand": "BagBase",
+      "productionMethod": "EMBROIDERY",
+      "supportsBackendRendering": false
+    },
+    {
+      "productId": "pro_tm8d4qRXTX-v8IX-TAlbYg",
+      "name": " AS Colour Surf Cap",
+      "category": "Accessories/Hats",
+      "brand": "AS Colour",
+      "productionMethod": "DTFX",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_MOOJjZS4R4q_jzbhXpu6Pw",
+      "name": " Lane Seven Unisex Super Heavyweight Hoodie ",
+      "category": "Apparel/Hoodies",
+      "brand": "Lane Seven",
+      "productionMethod": "DTFX",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_MwGEQkplQayg_ZD9jlLYCA",
+      "name": "BagBase Everyday Crossbody Bag ",
+      "category": "Accessories/Bags",
+      "brand": "BagBase",
+      "productionMethod": "EMBROIDERY",
+      "supportsBackendRendering": false
+    },
+    {
+      "productId": "pro_fd6Ey6H3SUSAZMvwH1AA6A",
+      "name": "BagBase Everyday Crossbody Bag ",
+      "category": "Accessories/Bags",
+      "brand": "BagBase",
+      "productionMethod": "DTFX",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_1wD3FeF5R6Cl_EvMehNlfQ",
+      "name": "Stanley/Stella Unisex Relaxed Mid-Weight Chaser Hooded Sweatshirt",
+      "category": "Apparel/Hoodies",
+      "brand": "Stanley/Stella",
+      "productionMethod": "EMBROIDERY",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_ubIefCuZQNuovzeRNKh3Pg",
+      "name": "Stanley/Stella Unisex Freestyler Heavy T-shirt",
+      "category": "Apparel/T-Shirts",
+      "brand": "Stanley/Stella",
+      "productionMethod": "EMBROIDERY",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro__xPZ4ufxSDejZW70y73ZLQ",
+      "name": "Wall Calendar (2027)",
+      "category": "Home & Living/Calendars",
+      "brand": "Allcolor",
+      "productionMethod": "PRINTED",
+      "supportsBackendRendering": false
+    },
+    {
+      "productId": "pro_TbMeWKnAQu-hCF63ve-s6Q",
+      "name": "American Apparel Unisex Garment-Dyed Heavyweight Cotton Tee",
+      "category": "Apparel/T-Shirts",
+      "brand": "American Apparel",
+      "productionMethod": "DTG",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_lypeb3sGQXmbGpSVUwCKnA",
+      "name": "Stanley/Stella Unisex Sculpted Heavyweight Hoodie",
+      "category": "Apparel/Hoodies",
+      "brand": "Stanley/Stella",
+      "productionMethod": "EMBROIDERY",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_m58IIQBNRA2_bbYLZbaPdA",
+      "name": "Bella+Canvas Unisex Midweight Sweatpants",
+      "category": "Apparel/Bottoms",
+      "brand": "Bella+Canvas",
+      "productionMethod": "EMBROIDERY",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_1s7gYHiTStKJWTlEZlOW9A",
+      "name": "Cotton Heritage Men's Box Tee",
+      "category": "Apparel/T-Shirts",
+      "brand": "Cotton Heritage",
+      "productionMethod": "EMBROIDERY",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_V7qS5M2SQheH2blj_fACEQ",
+      "name": "Bella+Canvas Unisex Midweight Sweatpants",
+      "category": "Apparel/Bottoms",
+      "brand": "Bella+Canvas",
+      "productionMethod": "DTFX",
+      "supportsBackendRendering": true
+    },
+    {
+      "productId": "pro_B4HEEGR_TAeHjMAWo4QdXQ",
+      "name": "Rabbit Skins Baby Jersey Bodysuit",
+      "category": "Apparel/Kids Clothing",
+      "brand": "Rabbit Skins",
+      "productionMethod": "DTG",
+      "supportsBackendRendering": true
+    }
+  ]
+}

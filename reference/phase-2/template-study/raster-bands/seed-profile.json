@@ -1,0 +1,92 @@
+{
+  "product": "Printful 320, experimental guide midpoint",
+  "canvas_px": [
+    5037,
+    6600
+  ],
+  "dpi": 150,
+  "seams": [
+    {
+      "id": "body-side",
+      "parts": {
+        "front": {
+          "points": [
+            [
+              0.91757719,
+              0.63173701
+            ],
+            [
+              0.91508047,
+              0.78326314
+            ]
+          ],
+          "normal": -1
+        },
+        "back": {
+          "points": [
+            [
+              0.08177338,
+              0.63173899
+            ],
+            [
+              0.08465314,
+              0.78326116
+            ]
+          ],
+          "normal": -1
+        }
+      },
+      "order": [
+        "front",
+        "back"
+      ],
+      "target_s": 0.5,
+      "width_s": 0.18,
+      "depth_px": 900,
+      "slope": 0,
+      "offset_part": "back",
+      "offset_s": 0.36
+    },
+    {
+      "id": "left-armhole",
+      "parts": {
+        "front": {
+          "points": [
+            [
+              0.88236492,
+              0.20767883
+            ],
+            [
+              0.88521768,
+              0.3592013
+            ]
+          ],
+          "normal": -1
+        },
+        "left_sleeve": {
+          "points": [
+            [
+              0.40749522,
+              0.12707139
+            ],
+            [
+              0.22758461,
+              0.19120441
+            ]
+          ],
+          "normal": -1
+        }
+      },
+      "order": [
+        "front",
+        "left_sleeve"
+      ],
+      "target_s": 0.5,
+      "width_s": 0.18,
+      "depth_px": 900,
+      "slope": 0,
+      "offset_part": "left_sleeve",
+      "offset_s": 0.36
+    }
+  ]
+}

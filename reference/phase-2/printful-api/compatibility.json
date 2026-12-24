@@ -1,0 +1,415 @@
+{
+  "checked_at_utc": "2026-11-30T12:19:05+00:00",
+  "method": "anonymous read-only GET; no token, cookies, store ID, or POST",
+  "user_agent_note": "Requests set a normal browser-style User-Agent; default Python urllib was rejected by the edge on first trial.",
+  "sources": {
+    "v1_docs": "https://developers.printful.com/docs/",
+    "v2_beta_docs": "https://developers.printful.com/docs/v2-beta/",
+    "sweatshirt_page": "https://www.printful.com/custom/mens/sweatshirts/all-over-print-recycled-unisex-sweatshirt?productId=320",
+    "hoodie_page": "https://www.printful.com/custom/mens/hoodies/all-over-print-recycled-unisex-hoodie?productId=388"
+  },
+  "fourthwall_observation": {
+    "sweatshirt": {
+      "url": "https://api.fourthwall.com/open-api/v1.0/product-templates/pro_320",
+      "status": 200,
+      "product_id": "pro_320",
+      "slug": "all-over-print-recycled-unisex-sweatshirt-all-over-print",
+      "name": "All-Over Print Recycled Unisex Sweatshirt",
+      "brand": "Sublicolor",
+      "production_method": "ALL_OVER_PRINT",
+      "customizable_areas": [
+        {
+          "name": "Back",
+          "region_id": null,
+          "dimensions": null
+        },
+        {
+          "name": "Front",
+          "region_id": null,
+          "dimensions": null
+        },
+        {
+          "name": "Inside Label",
+          "region_id": null,
+          "dimensions": null
+        },
+        {
+          "name": "Label Panel",
+          "region_id": null,
+          "dimensions": null
+        },
+        {
+          "name": "Left Sleeve",
+          "region_id": null,
+          "dimensions": null
+        },
+        {
+          "name": "Right Sleeve",
+          "region_id": null,
+          "dimensions": null
+        }
+      ],
+      "size_variant_fields_present": []
+    },
+    "hoodie": {
+      "url": "https://api.fourthwall.com/open-api/v1.0/product-templates/pro_d0e6b02bd9c940cc95",
+      "status": 200,
+      "product_id": "pro_d0e6b02bd9c940cc95",
+      "slug": "all-over-print-recycled-unisex-hoodie-all-over-print",
+      "name": "All-Over Print Recycled Unisex Hoodie",
+      "brand": "Sublicolor",
+      "production_method": "ALL_OVER_PRINT",
+      "customizable_areas": [
+        {
+          "name": "Back",
+          "region_id": "back",
+          "dimensions": {
+            "dpi": 300,
+            "pixelsWidth": 900,
+            "pixelsHeight": 900,
+            "inchesWidth": 3,
+            "inchesHeight": 3
+          }
+        },
+        {
+          "name": "Front",
+          "region_id": "front",
+          "dimensions": {
+            "dpi": 300,
+            "pixelsWidth": 900,
+            "pixelsHeight": 900,
+            "inchesWidth": 3,
+            "inchesHeight": 3
+          }
+        },
+        {
+          "name": "Hood",
+          "region_id": "hood",
+          "dimensions": {
+            "dpi": 300,
+            "pixelsWidth": 900,
+            "pixelsHeight": 900,
+            "inchesWidth": 3,
+            "inchesHeight": 3
+          }
+        },
+        {
+          "name": "Inside Label",
+          "region_id": "label_inside",
+          "dimensions": {
+            "dpi": 300,
+            "pixelsWidth": 900,
+            "pixelsHeight": 900,
+            "inchesWidth": 3,
+            "inchesHeight": 3
+          }
+        },
+        {
+          "name": "Label Panel",
+          "region_id": "label_panel",
+          "dimensions": {
+            "dpi": 300,
+            "pixelsWidth": 900,
+            "pixelsHeight": 900,
+            "inchesWidth": 3,
+            "inchesHeight": 3
+          }
+        },
+        {
+          "name": "Pocket",
+          "region_id": "pocket",
+          "dimensions": {
+            "dpi": 300,
+            "pixelsWidth": 900,
+            "pixelsHeight": 900,
+            "inchesWidth": 3,
+            "inchesHeight": 3
+          }
+        },
+        {
+          "name": "Left Sleeve",
+          "region_id": "sleeve_left",
+          "dimensions": {
+            "dpi": 300,
+            "pixelsWidth": 900,
+            "pixelsHeight": 900,
+            "inchesWidth": 3,
+            "inchesHeight": 3
+          }
+        },
+        {
+          "name": "Right Sleeve",
+          "region_id": "sleeve_right",
+          "dimensions": {
+            "dpi": 300,
+            "pixelsWidth": 900,
+            "pixelsHeight": 900,
+            "inchesWidth": 3,
+            "inchesHeight": 3
+          }
+        }
+      ],
+      "size_variant_fields_present": []
+    }
+  },
+  "public_catalog_list": {
+    "url": "https://api.printful.com/products",
+    "status": 200
+  },
+  "catalog_product_count_returned": 591,
+  "products": {
+    "All-Over Print Recycled Unisex Sweatshirt": {
+      "api_product_id": 320,
+      "title": "All-Over Print Recycled Unisex Sweatshirt",
+      "type": "CUT-SEW",
+      "type_name": "All-Over Print Recycled Unisex Sweatshirt",
+      "model": "All-Over Print Recycled Unisex Sweatshirt",
+      "is_discontinued": false,
+      "techniques": [
+        {
+          "key": "CUT-SEW",
+          "display_name": "All-over synthetic",
+          "is_default": true
+        }
+      ],
+      "placements": [
+        "front",
+        "back",
+        "sleeve_right",
+        "sleeve_left",
+        "label_panel",
+        "label_inside"
+      ],
+      "api_dimensions_field": null,
+      "variant_count": 11,
+      "size_m_variant": {
+        "id": 9732,
+        "name": "All-Over Print Unisex Sweatshirt (M)",
+        "size": "M",
+        "color": "White"
+      },
+      "found_in_public_catalog": true,
+      "product_detail_status": 200,
+      "product_code_on_printful_page": 141,
+      "printful_product_page": "https://www.printful.com/custom/mens/sweatshirts/all-over-print-recycled-unisex-sweatshirt?productId=320"
+    },
+    "All-Over Print Recycled Unisex Hoodie": {
+      "api_product_id": 388,
+      "title": "All-Over Print Recycled Unisex Hoodie",
+      "type": "CUT-SEW",
+      "type_name": "All-Over Print Recycled Unisex Hoodie",
+      "model": "All-Over Print Recycled Unisex Hoodie",
+      "is_discontinued": false,
+      "techniques": [
+        {
+          "key": "CUT-SEW",
+          "display_name": "All-over synthetic",
+          "is_default": true
+        }
+      ],
+      "placements": [
+        "front",
+        "back",
+        "sleeve_right",
+        "sleeve_left",
+        "pocket",
+        "hood",
+        "label_panel",
+        "label_inside"
+      ],
+      "api_dimensions_field": null,
+      "variant_count": 11,
+      "size_m_variant": {
+        "id": 10871,
+        "name": "All-Over Print Unisex Hoodie (M)",
+        "size": "M",
+        "color": "White"
+      },
+      "found_in_public_catalog": true,
+      "product_detail_status": 200,
+      "product_code_on_printful_page": 140,
+      "printful_product_page": "https://www.printful.com/custom/mens/hoodies/all-over-print-recycled-unisex-hoodie?productId=388"
+    }
+  },
+  "numeric_id_controls": {
+    "140": {
+      "status": 200,
+      "title": "Closed-Back Structured Cap | Flexfit 6277",
+      "type": "EMBROIDERY",
+      "type_name": "Flexfit 6277 | Wooly Combed Cap",
+      "api_id": 140
+    },
+    "141": {
+      "status": 404,
+      "title": null,
+      "type": null,
+      "type_name": null,
+      "api_id": null
+    },
+    "257": {
+      "status": 200,
+      "title": "All-Over Print Men's Crew Neck T-Shirt",
+      "type": "CUT-SEW",
+      "type_name": "All-Over Print Men's Crew Neck T-Shirt",
+      "api_id": 257
+    }
+  },
+  "endpoint_probes": [
+    {
+      "url": "https://api.printful.com/mockup-generator/printfiles/320?technique=CUT-SEW",
+      "status": 401,
+      "response_message": "Unauthorized",
+      "returned_printfile_or_template_dimensions": null
+    },
+    {
+      "url": "https://api.printful.com/mockup-generator/templates/320?technique=CUT-SEW",
+      "status": 401,
+      "response_message": "Unauthorized",
+      "returned_printfile_or_template_dimensions": null
+    },
+    {
+      "url": "https://api.printful.com/v2/catalog-products/320",
+      "status": 401,
+      "response_message": "This endpoint requires Oauth authentication!",
+      "returned_printfile_or_template_dimensions": null
+    },
+    {
+      "url": "https://api.printful.com/v2/catalog-products/320/mockup-templates",
+      "status": 401,
+      "response_message": "This endpoint requires Oauth authentication!",
+      "returned_printfile_or_template_dimensions": null
+    },
+    {
+      "url": "https://api.printful.com/mockup-generator/printfiles/388?technique=CUT-SEW",
+      "status": 401,
+      "response_message": "Unauthorized",
+      "returned_printfile_or_template_dimensions": null
+    },
+    {
+      "url": "https://api.printful.com/mockup-generator/templates/388?technique=CUT-SEW",
+      "status": 401,
+      "response_message": "Unauthorized",
+      "returned_printfile_or_template_dimensions": null
+    },
+    {
+      "url": "https://api.printful.com/v2/catalog-products/388",
+      "status": 401,
+      "response_message": "This endpoint requires Oauth authentication!",
+      "returned_printfile_or_template_dimensions": null
+    },
+    {
+      "url": "https://api.printful.com/v2/catalog-products/388/mockup-templates",
+      "status": 401,
+      "response_message": "This endpoint requires Oauth authentication!",
+      "returned_printfile_or_template_dimensions": null
+    }
+  ],
+  "dimension_comparison": {
+    "fourthwall_native_sweatshirt_canvas_px": [
+      5037,
+      6600
+    ],
+    "printful_official_sweatshirt_guide_pngs": {
+      "allover_print_unisex_sweatshirt_front_template.png": [
+        5037,
+        6600
+      ],
+      "allover_print_unisex_sweatshirt_back_template.png": [
+        5037,
+        6600
+      ],
+      "allover_print_unisex_sweatshirt_left_sleeve_template.png": [
+        5037,
+        6600
+      ],
+      "allover_print_unisex_sweatshirt_right_sleeve_template.png": [
+        5037,
+        6600
+      ]
+    },
+    "guide_canvas_matches_native_px": true,
+    "printful_api_printfiles_dimensions": "unknown without OAuth; documented v1 printfiles GET returned 401",
+    "hoodie_native_canvas_px": [
+      6000,
+      6000
+    ],
+    "hoodie_official_guide": {
+      "url": "https://printful.s3-accelerate.amazonaws.com/upload/guideline/AOP_Hoodie_customer_template.zip",
+      "status": 206,
+      "content_length": 27234763,
+      "last_modified": "Thu, 18 Jan 2024 11:50:39 GMT",
+      "etag": "\"8e3de8f9189b909d6626df539931174a\"",
+      "range_supported": true,
+      "inspection_method": "HTTP range reads of EOCD, central directory and PNG prefixes; ZIP not downloaded or retained",
+      "entry_count": 30,
+      "pngs": [
+        {
+          "name": "hoodie_back_template.png",
+          "size_px": [
+            6000,
+            6000
+          ],
+          "uncompressed_size": 447123
+        },
+        {
+          "name": "hoodie_front_pocket_template.png",
+          "size_px": [
+            6000,
+            6000
+          ],
+          "uncompressed_size": 315035
+        },
+        {
+          "name": "hoodie_label_panel_template.png",
+          "size_px": [
+            6000,
+            6000
+          ],
+          "uncompressed_size": 318767
+        },
+        {
+          "name": "hoodie_front_template.png",
+          "size_px": [
+            6000,
+            6000
+          ],
+          "uncompressed_size": 534527
+        },
+        {
+          "name": "hoodie_hood_template.png",
+          "size_px": [
+            6000,
+            6000
+          ],
+          "uncompressed_size": 891096
+        },
+        {
+          "name": "hoodie_right_sleeve_template.png",
+          "size_px": [
+            6000,
+            6000
+          ],
+          "uncompressed_size": 525070
+        },
+        {
+          "name": "hoodie_left_sleeve_template.png",
+          "size_px": [
+            6000,
+            6000
+          ],
+          "uncompressed_size": 521349
+        }
+      ]
+    },
+    "hoodie_guide_canvas_matches_native_px": true,
+    "hoodie_guide_missing_regions": [
+      "label_inside"
+    ],
+    "printful_api_printfiles_dimensions_status": "unknown without OAuth; documented v1 printfiles GET returned 401"
+  },
+  "technique_query_spelling": {
+    "v1_printfiles_and_templates": "technique=CUT-SEW (singular key; documented enum uppercase)",
+    "v2_catalog_product_list_filter": "techniques=cut-sew (plural key; lowercase enum)",
+    "v2_mockup_templates": "No technique filter documented on this endpoint; its query parameters are placements, selling_region_name, limit, offset."
+  }
+}

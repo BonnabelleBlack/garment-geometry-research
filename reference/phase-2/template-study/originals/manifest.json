@@ -1,0 +1,1356 @@
+{
+  "generated_at_utc": "2026-11-30T21:50:09+00:00",
+  "method": "One streamed GET per public ZIP, public catalog size records for the two garments, and per-member checksums. Repeated default verification is offline.",
+  "archives": [
+    {
+      "product": "All-Over Print Recycled Unisex Sweatshirt",
+      "fourthwall_product_id": "pro_320",
+      "printful_api_product_id": 320,
+      "printful_product_code": 141,
+      "product_url": "https://www.printful.com/custom/collections/bestsellers/all-over-print-recycled-unisex-sweatshirt",
+      "download_url": "https://printful.s3-accelerate.amazonaws.com/upload/guideline/AOP_Sweatshirt_guideline.zip",
+      "filename": "320-sweatshirt.zip",
+      "native_canvas_px": [
+        5037,
+        6600
+      ],
+      "native_canvas_evidence": "Fourthwall native designer accepted 5037x6600; see phase-2/printful-api/compatibility.json",
+      "guide_size_coverage": "The retained guide source says the four outer panel sheets apply across all offered sizes, but gives no explicit named size range; it is one shared artwork canvas per outer placement, not size-specific pattern geometry.",
+      "retrieved_at_utc": "2026-11-30T21:50:11+00:00",
+      "http_status": 200,
+      "http_last_modified": "Tue, 09 Jul 2024 07:12:43 GMT",
+      "http_etag": "\"9357378eedb1c32d6ac18dde225109ce\"",
+      "archive_bytes": 10201974,
+      "sha256": "7839be537ff5d7f5e8894bf90beb9fdc37b9832e99621fcec40f212bda2bc71b",
+      "local_file": "320-sweatshirt.zip",
+      "zip_member_count": 26,
+      "vendor_revision": null,
+      "members": [
+        {
+          "name": "allover_print_unisex_sweatshirt_back_template.png",
+          "uncompressed_bytes": 592145,
+          "compressed_bytes": 458522,
+          "modified_zip_timestamp": [
+            2024,
+            4,
+            24,
+            13,
+            54,
+            2
+          ],
+          "crc32_hex": "3cd9d794",
+          "image": {
+            "format": "PNG",
+            "width_px": 5037,
+            "height_px": 6600
+          },
+          "sha256": "a7bc8849d1dac15537670d34a7995197b4970711fbdaa7eb3d35cd867852f808"
+        },
+        {
+          "name": "__MACOSX/._allover_print_unisex_sweatshirt_back_template.png",
+          "uncompressed_bytes": 406,
+          "compressed_bytes": 277,
+          "modified_zip_timestamp": [
+            2024,
+            4,
+            24,
+            13,
+            54,
+            2
+          ],
+          "crc32_hex": "18c98a85",
+          "image": null,
+          "sha256": "aeaa09410c70dab1c340ec6baa91ab5e5ea72c8109ed674b948364e3971ce7de"
+        },
+        {
+          "name": "allover_print_unisex_sweatshirt_back_template.psd",
+          "uncompressed_bytes": 7135682,
+          "compressed_bytes": 1273539,
+          "modified_zip_timestamp": [
+            2024,
+            4,
+            24,
+            13,
+            53,
+            50
+          ],
+          "crc32_hex": "be5adf7b",
+          "image": {
+            "format": "PSD",
+            "width_px": 5037,
+            "height_px": 6600,
+            "channels": 4,
+            "depth_bits": 8,
+            "version": 1
+          },
+          "sha256": "c5eba531948c10ddb1aacb9fc9ec1d70c909db4b81ced12b6e131b64792ad038"
+        },
+        {
+          "name": "__MACOSX/._allover_print_unisex_sweatshirt_back_template.psd",
+          "uncompressed_bytes": 349,
+          "compressed_bytes": 231,
+          "modified_zip_timestamp": [
+            2024,
+            4,
+            24,
+            13,
+            53,
+            50
+          ],
+          "crc32_hex": "7a11db4a",
+          "image": null,
+          "sha256": "e14150f25d48fc3a1c61e7feda909877136d367fdac0ece8dece0d831d16afcd"
+        },
+        {
+          "name": "allover_print_unisex_sweatshirt_front_template.png",
+          "uncompressed_bytes": 619700,
+          "compressed_bytes": 486682,
+          "modified_zip_timestamp": [
+            2024,
+            4,
+            24,
+            13,
+            54,
+            54
+          ],
+          "crc32_hex": "0b560aca",
+          "image": {
+            "format": "PNG",
+            "width_px": 5037,
+            "height_px": 6600
+          },
+          "sha256": "dbfe12b3d15187e1d882ad3855fd67a816737884eb6b172151510660bdad969f"
+        },
+        {
+          "name": "__MACOSX/._allover_print_unisex_sweatshirt_front_template.png",
+          "uncompressed_bytes": 399,
+          "compressed_bytes": 282,
+          "modified_zip_timestamp": [
+            2024,
+            4,
+            24,
+            13,
+            54,
+            54
+          ],
+          "crc32_hex": "482b0566",
+          "image": null,
+          "sha256": "694d331cf6f004128db9111abfed621e072836300871822489cae8472698cacd"
+        },
+        {
+          "name": "allover_print_unisex_sweatshirt_front_template.psd",
+          "uncompressed_bytes": 7241523,
+          "compressed_bytes": 1342635,
+          "modified_zip_timestamp": [
+            2024,
+            4,
+            24,
+            13,
+            54,
+            42
+          ],
+          "crc32_hex": "6421a4e9",
+          "image": {
+            "format": "PSD",
+            "width_px": 5037,
+            "height_px": 6600,
+            "channels": 4,
+            "depth_bits": 8,
+            "version": 1
+          },
+          "sha256": "159149034e019b33d2957cebb901eadb4ce9574c33ac88edba1918ce5a3bca4c"
+        },
+        {
+          "name": "__MACOSX/._allover_print_unisex_sweatshirt_front_template.psd",
+          "uncompressed_bytes": 349,
+          "compressed_bytes": 230,
+          "modified_zip_timestamp": [
+            2024,
+            4,
+            24,
+            13,
+            54,
+            42
+          ],
+          "crc32_hex": "a4d054ed",
+          "image": null,
+          "sha256": "871d5b1347cf16caaf0911b6cad9846c51821458a810e1b34a219905025c9d53"
+        },
+        {
+          "name": "allover_print_unisex_sweatshirt_label_panel_template.png",
+          "uncompressed_bytes": 456673,
+          "compressed_bytes": 302812,
+          "modified_zip_timestamp": [
+            2024,
+            4,
+            24,
+            13,
+            57,
+            36
+          ],
+          "crc32_hex": "e38100ef",
+          "image": {
+            "format": "PNG",
+            "width_px": 5037,
+            "height_px": 6600
+          },
+          "sha256": "1d44181e7553a7160bd9af05f2b69f54f7366faeafbeb752e315bfc82a66c59c"
+        },
+        {
+          "name": "__MACOSX/._allover_print_unisex_sweatshirt_label_panel_template.png",
+          "uncompressed_bytes": 399,
+          "compressed_bytes": 264,
+          "modified_zip_timestamp": [
+            2024,
+            4,
+            24,
+            13,
+            57,
+            36
+          ],
+          "crc32_hex": "f3ef27bf",
+          "image": null,
+          "sha256": "31387cc31e75c5a04f79b688f7f1af5990c05c1c6e0f6eef360faa1fa2abaec1"
+        },
+        {
+          "name": "allover_print_unisex_sweatshirt_label_panel_template.psd",
+          "uncompressed_bytes": 6196822,
+          "compressed_bytes": 822659,
+          "modified_zip_timestamp": [
+            2024,
+            4,
+            24,
+            13,
+            57,
+            30
+          ],
+          "crc32_hex": "dd0eb7a2",
+          "image": {
+            "format": "PSD",
+            "width_px": 5037,
+            "height_px": 6600,
+            "channels": 4,
+            "depth_bits": 8,
+            "version": 1
+          },
+          "sha256": "6db1f0b25e161f777d1a6d0d41ab97e47bda44bc3e879772308ea1fd1deb95db"
+        },
+        {
+          "name": "__MACOSX/._allover_print_unisex_sweatshirt_label_panel_template.psd",
+          "uncompressed_bytes": 249,
+          "compressed_bytes": 172,
+          "modified_zip_timestamp": [
+            2024,
+            4,
+            24,
+            13,
+            57,
+            30
+          ],
+          "crc32_hex": "90f4d60c",
+          "image": null,
+          "sha256": "e2554c67cdcbf0f6aac3121972f18ad8ce13e79fa0ca35b54354a4831f8dfbff"
+        },
+        {
+          "name": "allover_print_unisex_sweatshirt_left_sleeve_template.png",
+          "uncompressed_bytes": 618403,
+          "compressed_bytes": 483446,
+          "modified_zip_timestamp": [
+            2024,
+            4,
+            24,
+            13,
+            56,
+            40
+          ],
+          "crc32_hex": "8eed907f",
+          "image": {
+            "format": "PNG",
+            "width_px": 5037,
+            "height_px": 6600
+          },
+          "sha256": "a281a318831914347e08e9089c765270002291434d769b4abe310d9b78b689ab"
+        },
+        {
+          "name": "__MACOSX/._allover_print_unisex_sweatshirt_left_sleeve_template.png",
+          "uncompressed_bytes": 399,
+          "compressed_bytes": 246,
+          "modified_zip_timestamp": [
+            2024,
+            4,
+            24,
+            13,
+            56,
+            40
+          ],
+          "crc32_hex": "0f2c3c8c",
+          "image": null,
+          "sha256": "1e0758050b11da1f6e6920016c356b09473274315a78eb9638977b6d5aee5462"
+        },
+        {
+          "name": "allover_print_unisex_sweatshirt_left_sleeve_template.psd",
+          "uncompressed_bytes": 6869496,
+          "compressed_bytes": 1322985,
+          "modified_zip_timestamp": [
+            2024,
+            4,
+            24,
+            13,
+            56,
+            28
+          ],
+          "crc32_hex": "e5c4b807",
+          "image": {
+            "format": "PSD",
+            "width_px": 5037,
+            "height_px": 6600,
+            "channels": 4,
+            "depth_bits": 8,
+            "version": 1
+          },
+          "sha256": "a3c65b5a46dcc86022db660fd667c064b9dc71a84a010ed05eac88d0cb7b3615"
+        },
+        {
+          "name": "__MACOSX/._allover_print_unisex_sweatshirt_left_sleeve_template.psd",
+          "uncompressed_bytes": 249,
+          "compressed_bytes": 172,
+          "modified_zip_timestamp": [
+            2024,
+            4,
+            24,
+            13,
+            56,
+            28
+          ],
+          "crc32_hex": "7493c546",
+          "image": null,
+          "sha256": "18a4f9c5abc12d067c1aaaf457c34c387c3f3e4a5d28b8d59cd64fee1bc05a4e"
+        },
+        {
+          "name": "allover_print_unisex_sweatshirt_right_sleeve_template.png",
+          "uncompressed_bytes": 622553,
+          "compressed_bytes": 486836,
+          "modified_zip_timestamp": [
+            2024,
+            4,
+            24,
+            13,
+            55,
+            46
+          ],
+          "crc32_hex": "9219fa6d",
+          "image": {
+            "format": "PNG",
+            "width_px": 5037,
+            "height_px": 6600
+          },
+          "sha256": "b52b330172fdcc410e4122be1bf2d6edd546b154a2d8d353437b23f22fb9bd06"
+        },
+        {
+          "name": "__MACOSX/._allover_print_unisex_sweatshirt_right_sleeve_template.png",
+          "uncompressed_bytes": 349,
+          "compressed_bytes": 212,
+          "modified_zip_timestamp": [
+            2024,
+            4,
+            24,
+            13,
+            55,
+            46
+          ],
+          "crc32_hex": "9ab23b99",
+          "image": null,
+          "sha256": "075040678f732a9355dfffbde150d0693ccb4d45b889a2c0823c6c783ea45af3"
+        },
+        {
+          "name": "allover_print_unisex_sweatshirt_right_sleeve_template.psd",
+          "uncompressed_bytes": 6886700,
+          "compressed_bytes": 1334609,
+          "modified_zip_timestamp": [
+            2024,
+            4,
+            24,
+            13,
+            55,
+            30
+          ],
+          "crc32_hex": "23e56f63",
+          "image": {
+            "format": "PSD",
+            "width_px": 5037,
+            "height_px": 6600,
+            "channels": 4,
+            "depth_bits": 8,
+            "version": 1
+          },
+          "sha256": "7fb491a8a9e56af1e53332c74c9b36304dda75cdfc7b05f309a2cb347b9d5605"
+        },
+        {
+          "name": "__MACOSX/._allover_print_unisex_sweatshirt_right_sleeve_template.psd",
+          "uncompressed_bytes": 249,
+          "compressed_bytes": 172,
+          "modified_zip_timestamp": [
+            2024,
+            4,
+            24,
+            13,
+            55,
+            30
+          ],
+          "crc32_hex": "c8d8dd58",
+          "image": null,
+          "sha256": "549b70494d8bae00979b9de0037f8200a396b815e49d5c8d37fa39fad9f15799"
+        },
+        {
+          "name": "logo_template.png",
+          "uncompressed_bytes": 24098,
+          "compressed_bytes": 22240,
+          "modified_zip_timestamp": [
+            2024,
+            4,
+            24,
+            13,
+            40,
+            38
+          ],
+          "crc32_hex": "3c5a7e55",
+          "image": {
+            "format": "PNG",
+            "width_px": 375,
+            "height_px": 150
+          },
+          "sha256": "a48dde7e766502aa3c374251b63e92c556f03aff8f7cc47e8720981818950121"
+        },
+        {
+          "name": "__MACOSX/._logo_template.png",
+          "uncompressed_bytes": 349,
+          "compressed_bytes": 230,
+          "modified_zip_timestamp": [
+            2024,
+            4,
+            24,
+            13,
+            40,
+            38
+          ],
+          "crc32_hex": "9af3c233",
+          "image": null,
+          "sha256": "47826f51a460ad458304ac7b7eec01ad63a3768a89d7b83944882fea4c2174c3"
+        },
+        {
+          "name": "logo_template.psd",
+          "uncompressed_bytes": 135420,
+          "compressed_bytes": 87371,
+          "modified_zip_timestamp": [
+            2024,
+            4,
+            24,
+            13,
+            40,
+            38
+          ],
+          "crc32_hex": "0a4ae4d5",
+          "image": {
+            "format": "PSD",
+            "width_px": 375,
+            "height_px": 150,
+            "channels": 4,
+            "depth_bits": 8,
+            "version": 1
+          },
+          "sha256": "1da7ffa4baf44b5b75b66c086f65babcb1226896369d514f128e34998a987aaf"
+        },
+        {
+          "name": "__MACOSX/._logo_template.psd",
+          "uncompressed_bytes": 349,
+          "compressed_bytes": 212,
+          "modified_zip_timestamp": [
+            2024,
+            4,
+            24,
+            13,
+            40,
+            38
+          ],
+          "crc32_hex": "229bf753",
+          "image": null,
+          "sha256": "b9776a2690d4a22203e6020fc5f33475c6583689567c0d7f9ab28262c01a59a7"
+        },
+        {
+          "name": "Sweatshirt_GUIDELINE.pdf",
+          "uncompressed_bytes": 1871612,
+          "compressed_bytes": 1767979,
+          "modified_zip_timestamp": [
+            2024,
+            7,
+            9,
+            10,
+            11,
+            0
+          ],
+          "crc32_hex": "837c1684",
+          "sha256": "e982dfd861e528a312243126bb7684955dae0b099969e1acf7dd0a00309bb3e2",
+          "pdf_metadata": {
+            "creationdate": "D:20200109154528+03'00'",
+            "moddate": "D:20200109154528+02'00'",
+            "title": "Layer 1",
+            "vendor_revision": null,
+            "note": "PDF creation/modification timestamps and title metadata are not version identifiers."
+          }
+        },
+        {
+          "name": "__MACOSX/._Sweatshirt_GUIDELINE.pdf",
+          "uncompressed_bytes": 349,
+          "compressed_bytes": 219,
+          "modified_zip_timestamp": [
+            2024,
+            7,
+            9,
+            10,
+            11,
+            0
+          ],
+          "crc32_hex": "24d5263e",
+          "sha256": "e4a985ae1ab551e81972f6d89d373eb78bbd7fa93ab664b80121e84150791d2c"
+        }
+      ],
+      "printful_m_variant_id": 9732,
+      "catalog_sizes": {
+        "source": "https://api.printful.com/products/320",
+        "checked_at_utc": "2026-11-30T22:07:56+00:00",
+        "variants": [
+          {
+            "id": 19769,
+            "size": "2XS",
+            "color": "White"
+          },
+          {
+            "id": 19770,
+            "size": "4XL",
+            "color": "White"
+          },
+          {
+            "id": 19771,
+            "size": "5XL",
+            "color": "White"
+          },
+          {
+            "id": 19772,
+            "size": "6XL",
+            "color": "White"
+          },
+          {
+            "id": 9735,
+            "size": "2XL",
+            "color": "White"
+          },
+          {
+            "id": 9736,
+            "size": "3XL",
+            "color": "White"
+          },
+          {
+            "id": 9733,
+            "size": "L",
+            "color": "White"
+          },
+          {
+            "id": 9732,
+            "size": "M",
+            "color": "White"
+          },
+          {
+            "id": 9731,
+            "size": "S",
+            "color": "White"
+          },
+          {
+            "id": 9734,
+            "size": "XL",
+            "color": "White"
+          },
+          {
+            "id": 9730,
+            "size": "XS",
+            "color": "White"
+          }
+        ],
+        "scope": "Sizes offered in the catalog at capture. Native frame tests selected M only."
+      }
+    },
+    {
+      "product": "All-Over Print Recycled Unisex Hoodie",
+      "fourthwall_product_id": "pro_d0e6b02bd9c940cc95",
+      "printful_api_product_id": 388,
+      "printful_product_code": 140,
+      "product_url": "https://www.printful.com/custom/mens/hoodies/all-over-print-recycled-unisex-hoodie?productId=388",
+      "download_url": "https://printful.s3-accelerate.amazonaws.com/upload/guideline/AOP_Hoodie_customer_template.zip",
+      "filename": "388-hoodie.zip",
+      "native_canvas_px": [
+        6000,
+        6000
+      ],
+      "native_canvas_evidence": "Fourthwall native M accepted 6000x6000 on six outer regions; see phase-2/printful-api/compatibility.json",
+      "guide_size_coverage": "AOP_Hoodie_guideline.pdf page 1 explicitly states SIZE RANGE 2XS–6XL. It provides one shared 6000x6000 artwork canvas per outer placement; this does not mean physical garment pieces are ungraded. Native Fourthwall canvas validation was M only.",
+      "retrieved_at_utc": "2026-11-30T21:50:13+00:00",
+      "http_status": 200,
+      "http_last_modified": "Thu, 18 Jan 2024 11:50:39 GMT",
+      "http_etag": "\"8e3de8f9189b909d6626df539931174a\"",
+      "archive_bytes": 27234763,
+      "sha256": "bb70c84ce0c60713e733ab6da2f3bd653bf27ea22d4e3822ed202eddd77c2a22",
+      "local_file": "388-hoodie.zip",
+      "zip_member_count": 30,
+      "vendor_revision": null,
+      "members": [
+        {
+          "name": "hoodie_back_template.png",
+          "uncompressed_bytes": 447123,
+          "compressed_bytes": 311494,
+          "modified_zip_timestamp": [
+            2023,
+            8,
+            8,
+            15,
+            34,
+            36
+          ],
+          "crc32_hex": "edcf2bb8",
+          "image": {
+            "format": "PNG",
+            "width_px": 6000,
+            "height_px": 6000
+          },
+          "sha256": "8a2c1d70c9bf90ab0b55cf6617b1617ca13811450357b1f98289ed78ca26dfea"
+        },
+        {
+          "name": "__MACOSX/._hoodie_back_template.png",
+          "uncompressed_bytes": 406,
+          "compressed_bytes": 277,
+          "modified_zip_timestamp": [
+            2023,
+            8,
+            8,
+            15,
+            34,
+            36
+          ],
+          "crc32_hex": "a1467c6d",
+          "image": null,
+          "sha256": "94eed8ec0a39b356f185368a533bcbab640ad75615c7a8801bd3f52cd08e9c2d"
+        },
+        {
+          "name": "AOP_Hoodie_guideline.pdf",
+          "uncompressed_bytes": 18989982,
+          "compressed_bytes": 17719540,
+          "modified_zip_timestamp": [
+            2023,
+            12,
+            18,
+            10,
+            50,
+            14
+          ],
+          "crc32_hex": "36c1597d",
+          "sha256": "39b3f899054574d5862fc1a2aff05d21e53b56c53a0eed9f51f5830d931e88bb",
+          "pdf_metadata": {
+            "creationdate": "D:20231218105013+02'00'",
+            "moddate": "D:20231218105015+02'00'",
+            "title": "AOP_Hoodie_guideline",
+            "vendor_revision": null,
+            "note": "PDF creation/modification timestamps and title metadata are not version identifiers."
+          }
+        },
+        {
+          "name": "__MACOSX/._AOP_Hoodie_guideline.pdf",
+          "uncompressed_bytes": 120,
+          "compressed_bytes": 57,
+          "modified_zip_timestamp": [
+            2023,
+            12,
+            18,
+            10,
+            50,
+            14
+          ],
+          "crc32_hex": "1f0dadda",
+          "sha256": "43421f1432ad8aa7fda84032b25fa648da353a30bf26dff579f81e3d051fc500"
+        },
+        {
+          "name": "hoodie_back_template.psd",
+          "uncompressed_bytes": 6310827,
+          "compressed_bytes": 858414,
+          "modified_zip_timestamp": [
+            2023,
+            8,
+            8,
+            15,
+            34,
+            18
+          ],
+          "crc32_hex": "6b5c0b9b",
+          "image": {
+            "format": "PSD",
+            "width_px": 6000,
+            "height_px": 6000,
+            "channels": 4,
+            "depth_bits": 8,
+            "version": 1
+          },
+          "sha256": "c91d62be86f51907eba3eeb18b3b87420f3c02c58d91a437b1c79b925c2f2386"
+        },
+        {
+          "name": "__MACOSX/._hoodie_back_template.psd",
+          "uncompressed_bytes": 349,
+          "compressed_bytes": 211,
+          "modified_zip_timestamp": [
+            2023,
+            8,
+            8,
+            15,
+            34,
+            18
+          ],
+          "crc32_hex": "ba098b61",
+          "image": null,
+          "sha256": "0e23245dada3850516e84157a0ebd02dfbf4214c80f9057e0f16b24206fda3cf"
+        },
+        {
+          "name": "hoodie_front_pocket_template.png",
+          "uncompressed_bytes": 315035,
+          "compressed_bytes": 165974,
+          "modified_zip_timestamp": [
+            2023,
+            8,
+            8,
+            15,
+            40,
+            4
+          ],
+          "crc32_hex": "4dfebcee",
+          "image": {
+            "format": "PNG",
+            "width_px": 6000,
+            "height_px": 6000
+          },
+          "sha256": "dc7b20c8b098f5e626130e27dcb00d4e6f7ded9f853d0455df2beb469ceb2a99"
+        },
+        {
+          "name": "__MACOSX/._hoodie_front_pocket_template.png",
+          "uncompressed_bytes": 249,
+          "compressed_bytes": 172,
+          "modified_zip_timestamp": [
+            2023,
+            8,
+            8,
+            15,
+            40,
+            4
+          ],
+          "crc32_hex": "3a89e22e",
+          "image": null,
+          "sha256": "144288e0a00ae3880647892bab88994cf6a162ffe6d54fbde374c02d7ad66303"
+        },
+        {
+          "name": "hoodie_label_panel_template.png",
+          "uncompressed_bytes": 318767,
+          "compressed_bytes": 170420,
+          "modified_zip_timestamp": [
+            2023,
+            8,
+            8,
+            15,
+            38,
+            30
+          ],
+          "crc32_hex": "fc4283c4",
+          "image": {
+            "format": "PNG",
+            "width_px": 6000,
+            "height_px": 6000
+          },
+          "sha256": "1fecc65f38e2298d73fb50693e6e196369ba2de04437dd74794788c8c86c2e80"
+        },
+        {
+          "name": "__MACOSX/._hoodie_label_panel_template.png",
+          "uncompressed_bytes": 349,
+          "compressed_bytes": 211,
+          "modified_zip_timestamp": [
+            2023,
+            8,
+            8,
+            15,
+            38,
+            30
+          ],
+          "crc32_hex": "b249f651",
+          "image": null,
+          "sha256": "cb0ded34d4edb6ea38094974ed82cef1751e6438d5f60528cd342d9f1b34b181"
+        },
+        {
+          "name": "hoodie_front_pocket_template.psd",
+          "uncompressed_bytes": 5469549,
+          "compressed_bytes": 498854,
+          "modified_zip_timestamp": [
+            2023,
+            8,
+            8,
+            15,
+            39,
+            46
+          ],
+          "crc32_hex": "203dc6ae",
+          "image": {
+            "format": "PSD",
+            "width_px": 6000,
+            "height_px": 6000,
+            "channels": 4,
+            "depth_bits": 8,
+            "version": 1
+          },
+          "sha256": "a67629aeb60880b9677b123fc53249caa02260e8e5187a2de06cd8639f436cdd"
+        },
+        {
+          "name": "__MACOSX/._hoodie_front_pocket_template.psd",
+          "uncompressed_bytes": 249,
+          "compressed_bytes": 172,
+          "modified_zip_timestamp": [
+            2023,
+            8,
+            8,
+            15,
+            39,
+            46
+          ],
+          "crc32_hex": "4488b54d",
+          "image": null,
+          "sha256": "3944207c6e3fc5f5f6b92dffdf3ef21f0a78360c878156c6973fa7165555b8e7"
+        },
+        {
+          "name": "hoodie_front_template.png",
+          "uncompressed_bytes": 534527,
+          "compressed_bytes": 401394,
+          "modified_zip_timestamp": [
+            2023,
+            10,
+            18,
+            12,
+            44,
+            46
+          ],
+          "crc32_hex": "924281c7",
+          "image": {
+            "format": "PNG",
+            "width_px": 6000,
+            "height_px": 6000
+          },
+          "sha256": "804dd3ecd3ed5f37e3d2a3d7b5ed1cbea986a2502362354216aa9b0221a58304"
+        },
+        {
+          "name": "__MACOSX/._hoodie_front_template.png",
+          "uncompressed_bytes": 349,
+          "compressed_bytes": 230,
+          "modified_zip_timestamp": [
+            2023,
+            10,
+            18,
+            12,
+            44,
+            46
+          ],
+          "crc32_hex": "893c5ded",
+          "image": null,
+          "sha256": "6bab1db382251455d81e59b5a327187a16dc32a34fc814c4986ee7970223fd23"
+        },
+        {
+          "name": "hoodie_front_template.psd",
+          "uncompressed_bytes": 6474515,
+          "compressed_bytes": 1062904,
+          "modified_zip_timestamp": [
+            2023,
+            10,
+            18,
+            12,
+            43,
+            10
+          ],
+          "crc32_hex": "9a989f72",
+          "image": {
+            "format": "PSD",
+            "width_px": 6000,
+            "height_px": 6000,
+            "channels": 4,
+            "depth_bits": 8,
+            "version": 1
+          },
+          "sha256": "933632814480ff58c8ff466efbd4380109b45a341ed8f19203548ae8ee1854f4"
+        },
+        {
+          "name": "__MACOSX/._hoodie_front_template.psd",
+          "uncompressed_bytes": 349,
+          "compressed_bytes": 212,
+          "modified_zip_timestamp": [
+            2023,
+            10,
+            18,
+            12,
+            43,
+            10
+          ],
+          "crc32_hex": "762f9b7f",
+          "image": null,
+          "sha256": "332902978141a7824d02da72b46a37c775de6dc169b0a0c437c11e3b165a9e39"
+        },
+        {
+          "name": "hoodie_hood_template.png",
+          "uncompressed_bytes": 891096,
+          "compressed_bytes": 759295,
+          "modified_zip_timestamp": [
+            2023,
+            8,
+            8,
+            15,
+            41,
+            10
+          ],
+          "crc32_hex": "9731907a",
+          "image": {
+            "format": "PNG",
+            "width_px": 6000,
+            "height_px": 6000
+          },
+          "sha256": "3faebbf08040a3e40213742b33af7731ee4e8193e747ac1753c7a459faf4b556"
+        },
+        {
+          "name": "__MACOSX/._hoodie_hood_template.png",
+          "uncompressed_bytes": 349,
+          "compressed_bytes": 212,
+          "modified_zip_timestamp": [
+            2023,
+            8,
+            8,
+            15,
+            41,
+            10
+          ],
+          "crc32_hex": "45ec1cfc",
+          "image": null,
+          "sha256": "2120c5ad86d0608093d6ecf01fa942dcb6e26b04431eb753cb2576a9eba5447f"
+        },
+        {
+          "name": "hoodie_hood_template.psd",
+          "uncompressed_bytes": 7537896,
+          "compressed_bytes": 1966423,
+          "modified_zip_timestamp": [
+            2023,
+            8,
+            8,
+            15,
+            40,
+            58
+          ],
+          "crc32_hex": "f5d455af",
+          "image": {
+            "format": "PSD",
+            "width_px": 6000,
+            "height_px": 6000,
+            "channels": 4,
+            "depth_bits": 8,
+            "version": 1
+          },
+          "sha256": "2d6029350af45d9f6071498788c7ea22b6ff5b913c05b58be6a70a6b29de95bd"
+        },
+        {
+          "name": "__MACOSX/._hoodie_hood_template.psd",
+          "uncompressed_bytes": 349,
+          "compressed_bytes": 212,
+          "modified_zip_timestamp": [
+            2023,
+            8,
+            8,
+            15,
+            40,
+            58
+          ],
+          "crc32_hex": "bd212dd5",
+          "image": null,
+          "sha256": "a922253330d40170f3f8d491595be36326eacfd4b49fafb4b6d5d3351b06e6f6"
+        },
+        {
+          "name": "hoodie_label_panel_template.psd",
+          "uncompressed_bytes": 5696356,
+          "compressed_bytes": 474441,
+          "modified_zip_timestamp": [
+            2023,
+            8,
+            8,
+            15,
+            38,
+            16
+          ],
+          "crc32_hex": "92156017",
+          "image": {
+            "format": "PSD",
+            "width_px": 6000,
+            "height_px": 6000,
+            "channels": 4,
+            "depth_bits": 8,
+            "version": 1
+          },
+          "sha256": "392de1e971b8f71ac813a69dd4de0c428b6b875df7bc5357d33b1aaea488b7c2"
+        },
+        {
+          "name": "__MACOSX/._hoodie_label_panel_template.psd",
+          "uncompressed_bytes": 349,
+          "compressed_bytes": 212,
+          "modified_zip_timestamp": [
+            2023,
+            8,
+            8,
+            15,
+            38,
+            16
+          ],
+          "crc32_hex": "3f1b326c",
+          "image": null,
+          "sha256": "9c1112ded8e488bbabb0dd3a44620d71fa7f4aa698a198a5fadb6abf9029bb65"
+        },
+        {
+          "name": "hoodie_left_sleeve_template.psd",
+          "uncompressed_bytes": 6146919,
+          "compressed_bytes": 1034616,
+          "modified_zip_timestamp": [
+            2023,
+            8,
+            8,
+            15,
+            37,
+            10
+          ],
+          "crc32_hex": "c27412d2",
+          "image": {
+            "format": "PSD",
+            "width_px": 6000,
+            "height_px": 6000,
+            "channels": 4,
+            "depth_bits": 8,
+            "version": 1
+          },
+          "sha256": "26b49ea2f6ba534104cbd74a73e14995bf807680e7b19e025c2b78fa16140fb6"
+        },
+        {
+          "name": "__MACOSX/._hoodie_left_sleeve_template.psd",
+          "uncompressed_bytes": 249,
+          "compressed_bytes": 172,
+          "modified_zip_timestamp": [
+            2023,
+            8,
+            8,
+            15,
+            37,
+            10
+          ],
+          "crc32_hex": "8e94da84",
+          "image": null,
+          "sha256": "beff27a8d8d339c49f7c54d2cb1ea101f00ec2f65335519930610eef2e483fb2"
+        },
+        {
+          "name": "hoodie_right_sleeve_template.psd",
+          "uncompressed_bytes": 6161327,
+          "compressed_bytes": 1044260,
+          "modified_zip_timestamp": [
+            2023,
+            8,
+            8,
+            15,
+            36,
+            18
+          ],
+          "crc32_hex": "567016d6",
+          "image": {
+            "format": "PSD",
+            "width_px": 6000,
+            "height_px": 6000,
+            "channels": 4,
+            "depth_bits": 8,
+            "version": 1
+          },
+          "sha256": "0d427f8014c259d4c5d995c1e82c2e010bbf9d88f5c30ca0d640433d469f0d90"
+        },
+        {
+          "name": "__MACOSX/._hoodie_right_sleeve_template.psd",
+          "uncompressed_bytes": 249,
+          "compressed_bytes": 172,
+          "modified_zip_timestamp": [
+            2023,
+            8,
+            8,
+            15,
+            36,
+            18
+          ],
+          "crc32_hex": "f5214564",
+          "image": null,
+          "sha256": "a185378e3ac839a376ba36f60ba9d402f41906079cc832f29a69da8c590dd192"
+        },
+        {
+          "name": "hoodie_right_sleeve_template.png",
+          "uncompressed_bytes": 525070,
+          "compressed_bytes": 380266,
+          "modified_zip_timestamp": [
+            2023,
+            8,
+            8,
+            15,
+            36,
+            32
+          ],
+          "crc32_hex": "a7c5da80",
+          "image": {
+            "format": "PNG",
+            "width_px": 6000,
+            "height_px": 6000
+          },
+          "sha256": "a3f68415d3559e9ed198a1f77bcad3d57e0723e7ea33d47d3fa50a23fb17a377"
+        },
+        {
+          "name": "__MACOSX/._hoodie_right_sleeve_template.png",
+          "uncompressed_bytes": 249,
+          "compressed_bytes": 172,
+          "modified_zip_timestamp": [
+            2023,
+            8,
+            8,
+            15,
+            36,
+            32
+          ],
+          "crc32_hex": "665e163e",
+          "image": null,
+          "sha256": "09b64acb2579d8dfd6586d176f5201e84290b33779135debd8883b2579fb32e6"
+        },
+        {
+          "name": "hoodie_left_sleeve_template.png",
+          "uncompressed_bytes": 521349,
+          "compressed_bytes": 376882,
+          "modified_zip_timestamp": [
+            2023,
+            8,
+            8,
+            15,
+            37,
+            26
+          ],
+          "crc32_hex": "59f18690",
+          "image": {
+            "format": "PNG",
+            "width_px": 6000,
+            "height_px": 6000
+          },
+          "sha256": "3c83e3460a256dd13bc8e67788f41c763d0c836bd60652a595b3a0e2ee853d6f"
+        },
+        {
+          "name": "__MACOSX/._hoodie_left_sleeve_template.png",
+          "uncompressed_bytes": 249,
+          "compressed_bytes": 172,
+          "modified_zip_timestamp": [
+            2023,
+            8,
+            8,
+            15,
+            37,
+            26
+          ],
+          "crc32_hex": "f0982679",
+          "image": null,
+          "sha256": "f1e0706fccc31381d4ccb334ce089f87130888b60a7ec3f23095e522fbfd685e"
+        }
+      ],
+      "printful_m_variant_id": 10871,
+      "catalog_sizes": {
+        "source": "https://api.printful.com/products/388",
+        "checked_at_utc": "2026-11-30T22:07:56+00:00",
+        "variants": [
+          {
+            "id": 18730,
+            "size": "2XS",
+            "color": "White"
+          },
+          {
+            "id": 18731,
+            "size": "4XL",
+            "color": "White"
+          },
+          {
+            "id": 18732,
+            "size": "5XL",
+            "color": "White"
+          },
+          {
+            "id": 18733,
+            "size": "6XL",
+            "color": "White"
+          },
+          {
+            "id": 10874,
+            "size": "2XL",
+            "color": "White"
+          },
+          {
+            "id": 10875,
+            "size": "3XL",
+            "color": "White"
+          },
+          {
+            "id": 10872,
+            "size": "L",
+            "color": "White"
+          },
+          {
+            "id": 10871,
+            "size": "M",
+            "color": "White"
+          },
+          {
+            "id": 10870,
+            "size": "S",
+            "color": "White"
+          },
+          {
+            "id": 10873,
+            "size": "XL",
+            "color": "White"
+          },
+          {
+            "id": 10869,
+            "size": "XS",
+            "color": "White"
+          }
+        ],
+        "scope": "Sizes offered in the catalog at capture. Native frame tests selected M only."
+      }
+    },
+    {
+      "product": "Shared inside-label accessory, 2.5 by 1 inches",
+      "printful_api_product_ids": [
+        320,
+        388
+      ],
+      "fourthwall_product_ids": [
+        "pro_320",
+        "pro_d0e6b02bd9c940cc95"
+      ],
+      "printful_m_variant_ids": [
+        9732,
+        10871
+      ],
+      "product_urls": [
+        "https://www.printful.com/custom/mens/sweatshirts/all-over-print-recycled-unisex-sweatshirt?productId=320",
+        "https://www.printful.com/custom/mens/hoodies/all-over-print-recycled-unisex-hoodie?productId=388"
+      ],
+      "download_url": "https://printful.s3-accelerate.amazonaws.com/upload/guideline/Inside_label_2.5-1.zip",
+      "filename": "shared-inside-label.zip",
+      "guide_size_coverage": "Separate accessory linked by both product pages. No additional native label upload was tested.",
+      "retrieved_at_utc": "2026-11-30T22:00:06+00:00",
+      "http_status": 200,
+      "http_last_modified": "Tue, 07 Dec 2021 13:28:52 GMT",
+      "http_etag": "\"d95062c9171202d32b23f9e5672d4a56\"",
+      "archive_bytes": 69941,
+      "sha256": "9f37b5dcfa9d53f9659998b878a2c318aaaa9f0de5847d2ff853bb08ee0c0e4a",
+      "local_file": "shared-inside-label.zip",
+      "zip_member_count": 5,
+      "vendor_revision": null,
+      "members": [
+        {
+          "name": "custom-logo_2.5x1.psd",
+          "uncompressed_bytes": 119354,
+          "compressed_bytes": 47984,
+          "modified_zip_timestamp": [
+            2017,
+            5,
+            29,
+            16,
+            53,
+            14
+          ],
+          "crc32_hex": "d39061b8",
+          "image": {
+            "format": "PSD",
+            "width_px": 375,
+            "height_px": 150,
+            "channels": 4,
+            "depth_bits": 8,
+            "version": 1
+          },
+          "sha256": "635e1e93a4d16ed60e37b477daebee8b1c0324474a853df9039c19448e0cf893"
+        },
+        {
+          "name": "__MACOSX/",
+          "uncompressed_bytes": 0,
+          "compressed_bytes": 0,
+          "modified_zip_timestamp": [
+            2018,
+            6,
+            20,
+            13,
+            27,
+            16
+          ],
+          "crc32_hex": "00000000",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "name": "__MACOSX/._custom-logo_2.5x1.psd",
+          "uncompressed_bytes": 212,
+          "compressed_bytes": 135,
+          "modified_zip_timestamp": [
+            2017,
+            5,
+            29,
+            16,
+            53,
+            14
+          ],
+          "crc32_hex": "2c0b1806",
+          "image": null,
+          "sha256": "85f238c85783f2ec769406d70c33f845cbd94e5155fc689e8fb17b94e438be3b"
+        },
+        {
+          "name": "custom-logo_2.5x1.png",
+          "uncompressed_bytes": 35770,
+          "compressed_bytes": 20851,
+          "modified_zip_timestamp": [
+            2017,
+            5,
+            29,
+            16,
+            53,
+            14
+          ],
+          "crc32_hex": "7da92f67",
+          "image": {
+            "format": "PNG",
+            "width_px": 375,
+            "height_px": 150
+          },
+          "sha256": "04632043393ba20b13d522aa3fa11c585ad41d8a2810987b2be6033855411635"
+        },
+        {
+          "name": "__MACOSX/._custom-logo_2.5x1.png",
+          "uncompressed_bytes": 212,
+          "compressed_bytes": 135,
+          "modified_zip_timestamp": [
+            2017,
+            5,
+            29,
+            16,
+            53,
+            14
+          ],
+          "crc32_hex": "2c0b1806",
+          "image": null,
+          "sha256": "85f238c85783f2ec769406d70c33f845cbd94e5155fc689e8fb17b94e438be3b"
+        }
+      ]
+    }
+  ]
+}
